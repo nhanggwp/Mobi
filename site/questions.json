@@ -1,0 +1,7510 @@
+[
+ {
+  "n": 1,
+  "ch": 1,
+  "src": [
+   "251.5"
+  ],
+  "q": "What does the \"Short-Duration Activities\" characteristic of mobile applications mean?",
+  "o": [
+   "Applications require results to be delivered immediately.",
+   "The application runs only for a short time before shutting down.",
+   "Activities usually last from a few seconds to a few minutes.",
+   "Users use the application only a few times a day."
+  ],
+  "a": 2,
+  "e": [
+   "Đây là đặc trưng phản hồi nhanh (responsiveness).",
+   "Nói về phiên thao tác của người dùng, không phải app tự tắt.",
+   "Mỗi lần dùng app thường rất ngắn, vài giây đến vài phút: xem mail, quét QR, chuyển tiền.",
+   "Dùng ngắn nhưng rất thường xuyên, không phải vài lần một ngày."
+  ]
+ },
+ {
+  "n": 2,
+  "ch": 1,
+  "src": [
+   "251.6"
+  ],
+  "q": "When should we NOT choose a mobile application as the main business solution?",
+  "o": [
+   "When the budget needs to be balanced.",
+   "When the market is saturated.",
+   "When the organization only has a website.",
+   "When ChatGPT already exists."
+  ],
+  "a": 0,
+  "e": [
+   "Theo key đề: làm và duy trì app khá tốn kém, nên khi phải cân đối ngân sách thì chưa nên chọn app làm giải pháp chính.",
+   "Thị trường bão hòa vẫn có thể cạnh tranh bằng điểm khác biệt.",
+   "Chỉ có website lại là lý do để cân nhắc làm thêm app.",
+   "ChatGPT không liên quan đến quyết định này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 3,
+  "ch": 1,
+  "src": [
+   "251.10"
+  ],
+  "q": "What benefit does compatibility with different devices and platforms bring to a mobile application architecture?",
+  "o": [
+   "It reduces users' need for new feature updates.",
+   "It expands the user base and increases revenue.",
+   "It reduces the organization's mobile application development cost.",
+   "It makes the solution's scalability unlimited."
+  ],
+  "a": 1,
+  "e": [
+   "Người dùng vẫn cần tính năng mới.",
+   "Chạy được trên nhiều thiết bị thì tiếp cận nhiều người hơn, từ đó tăng doanh thu.",
+   "Hỗ trợ nhiều thiết bị thường làm tăng chi phí kiểm thử.",
+   "Không có gì mở rộng được \"không giới hạn\"."
+  ]
+ },
+ {
+  "n": 4,
+  "ch": 1,
+  "src": [
+   "251.11"
+  ],
+  "q": "In React/React Native, what is JSX?",
+  "o": [
+   "An extension of JavaScript that allows UI to be written using HTML/XML-like syntax.",
+   "A template engine that allows variables to be embedded directly in strings.",
+   "A special data type of React/React Native.",
+   "A module of the Hermes Engine used to manage the UI."
+  ],
+  "a": 0,
+  "e": [
+   "JSX là cú pháp mở rộng của JavaScript, cho viết UI giống HTML/XML; khi build được dịch thành lời gọi hàm JS.",
+   "JSX không phải template engine dạng chuỗi.",
+   "JSX là cú pháp, không phải kiểu dữ liệu.",
+   "Hermes là engine chạy JS, không quản lý UI."
+  ],
+  "out": 1
+ },
+ {
+  "n": 5,
+  "ch": 1,
+  "src": [
+   "251.20"
+  ],
+  "q": "What is one of the important reasons for applying a multi-layer architecture to a mobile application?",
+  "o": [
+   "To ensure that UI changes do not affect the business logic.",
+   "To minimize runtime errors.",
+   "In the Backend system.",
+   "Business/Domain Layer."
+  ],
+  "a": 0,
+  "e": [
+   "Tách lớp thì đổi giao diện không phải sửa nghiệp vụ; dễ bảo trì và kiểm thử.",
+   "Chia lớp không trực tiếp làm giảm lỗi runtime.",
+   "Đáp án in nhầm từ câu 22, không phải lý do.",
+   "Đáp án in nhầm từ câu 22, không phải lý do."
+  ]
+ },
+ {
+  "n": 6,
+  "ch": 1,
+  "src": [
+   "251.22"
+  ],
+  "q": "In an e-commerce application, where should the logic that calculates the cart total be placed?",
+  "o": [
+   "Presentation Layer.",
+   "Data Layer (because it is related to data).",
+   "In the Backend system.",
+   "Business/Domain Layer."
+  ],
+  "a": 3,
+  "e": [
+   "Presentation chỉ hiển thị kết quả.",
+   "Data Layer chỉ lấy và lưu dữ liệu, không tính toán nghiệp vụ.",
+   "Câu hỏi nói về lớp trong app; ngoài thực tế backend vẫn nên tính lại khi thanh toán.",
+   "Tính tổng tiền là quy tắc nghiệp vụ nên thuộc Business/Domain Layer."
+  ]
+ },
+ {
+  "n": 7,
+  "ch": 1,
+  "src": [
+   "251.24"
+  ],
+  "q": "Why do mobile applications usually create a higher level of engagement than websites?",
+  "o": [
+   "Mobile applications always require users to remember their login details every time they open them.",
+   "Mobile applications can send personalized push notifications.",
+   "Mobile applications usually have complex interfaces with many screens, requiring more concentration.",
+   "Mobile applications are slower, making users spend more time using them."
+  ],
+  "a": 1,
+  "e": [
+   "App thường giữ đăng nhập; bắt nhập lại chỉ gây khó chịu.",
+   "Push notification cá nhân hóa kéo người dùng quay lại app.",
+   "Giao diện phức tạp làm giảm gắn kết.",
+   "App thường nhanh hơn, và chậm thì người dùng bỏ đi."
+  ]
+ },
+ {
+  "n": 8,
+  "ch": 1,
+  "src": [
+   "251.33"
+  ],
+  "q": "In a ride-hailing application, which task is the Business Layer responsible for?",
+  "o": [
+   "Sending HTTP requests to the server to fetch driver data.",
+   "Holding the state of the map's cache.",
+   "Handling the logic of fares, discounts and promotion conditions.",
+   "Managing interface animations when the map changes."
+  ],
+  "a": 2,
+  "e": [
+   "Gọi HTTP lấy dữ liệu là Data Layer.",
+   "Cache là Data Layer.",
+   "Giá cước, chiết khấu, khuyến mãi là quy tắc nghiệp vụ.",
+   "Hoạt ảnh là Presentation Layer."
+  ]
+ },
+ {
+  "n": 9,
+  "ch": 1,
+  "src": [
+   "251.34"
+  ],
+  "q": "What is the most suitable reason for a business to deploy a web app instead of a mobile application for internal use?",
+  "o": [
+   "Employees do not want to use mobile devices during working hours.",
+   "Users mainly need to work on desktop computers.",
+   "Web apps integrate better with the company's internal data infrastructure.",
+   "Web apps always run faster than mobile applications."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là sở thích, chưa phải lý do nghiệp vụ chính.",
+   "Nhân viên làm việc trên máy tính thì web app mở bằng trình duyệt là hợp nhất.",
+   "Cả web lẫn mobile đều kết nối được hạ tầng nội bộ qua API.",
+   "Web app không phải luôn nhanh hơn."
+  ]
+ },
+ {
+  "n": 10,
+  "ch": 1,
+  "src": [
+   "251.44"
+  ],
+  "q": "A social network application wants to temporarily store posts when the device loses its network connection. Which part of the architecture is responsible for this requirement?",
+  "o": [
+   "Business Logic.",
+   "Presentation Layer.",
+   "Data Layer.",
+   "Navigation Adapter."
+  ],
+  "a": 2,
+  "e": [
+   "Business Logic quyết định quy tắc, không trực tiếp lưu.",
+   "Presentation chỉ hiển thị.",
+   "Lưu tạm trên máy là việc của Data Layer (SQLite, Room, cache).",
+   "Navigation lo chuyển màn hình."
+  ]
+ },
+ {
+  "n": 11,
+  "ch": 1,
+  "src": [
+   "251.48"
+  ],
+  "q": "Which of the following platforms allows programmers to develop mobile applications using C#?",
+  "o": [
+   "React Native.",
+   "Flutter.",
+   "Android Native.",
+   "Xamarin / .NET MAUI."
+  ],
+  "a": 3,
+  "e": [
+   "Dùng JavaScript/TypeScript.",
+   "Dùng Dart.",
+   "Dùng Kotlin/Java.",
+   "Xamarin và bản kế nhiệm .NET MAUI của Microsoft dùng C#."
+  ],
+  "out": 1
+ },
+ {
+  "n": 12,
+  "ch": 1,
+  "src": [
+   "251.54"
+  ],
+  "q": "Why are mobile applications often used in personalized marketing strategies?",
+  "o": [
+   "Because mobile applications can send content directly to users through multiple channels.",
+   "Because mobile applications require users to share all their personal data to personalize content.",
+   "Because mobile applications are not subject to privacy regulations.",
+   "Because mobile applications do not depend on the operating system."
+  ],
+  "a": 0,
+  "e": [
+   "App tiếp cận người dùng trực tiếp qua push, tin trong app, email... nên dễ gửi nội dung riêng cho từng người.",
+   "Không được ép chia sẻ mọi dữ liệu.",
+   "App vẫn phải tuân thủ luật về quyền riêng tư.",
+   "App có phụ thuộc hệ điều hành."
+  ]
+ },
+ {
+  "n": 13,
+  "ch": 1,
+  "src": [
+   "251.61"
+  ],
+  "q": "In a 3-layer architecture, where is \"checking whether the user is logged in before calling the API\" usually located?",
+  "o": [
+   "Presentation Layer.",
+   "Handled by the OS.",
+   "Data Layer.",
+   "Business Layer."
+  ],
+  "a": 3,
+  "e": [
+   "Presentation chỉ hiện màn hình đăng nhập.",
+   "OS không biết trạng thái đăng nhập của app.",
+   "Data Layer chỉ thực hiện gọi API.",
+   "Logic xác thực và phân quyền thuộc Business Layer (slide Chương 1)."
+  ]
+ },
+ {
+  "n": 14,
+  "ch": 1,
+  "src": [
+   "251.62",
+   "242.62",
+   "231.38"
+  ],
+  "q": "Which layer is NOT part of the general architecture of a mobile application?",
+  "o": [
+   "Presentation Layer.",
+   "Business Layer.",
+   "Data Layer.",
+   "AI Layer."
+  ],
+  "a": 3,
+  "e": [
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Kiến trúc chung gồm Presentation, Business, Data; không có AI Layer."
+  ]
+ },
+ {
+  "n": 15,
+  "ch": 1,
+  "src": [
+   "251.80"
+  ],
+  "q": "In mobile application architecture, what is the \"Cross-Cutting Layer\" usually responsible for?",
+  "o": [
+   "Managing resources such as images, videos, fonts or icons.",
+   "Displaying the interface that interacts with users.",
+   "Providing common services such as logging, authentication and error handling.",
+   "Optimizing GPU performance and processing AI models."
+  ],
+  "a": 2,
+  "e": [
+   "Đây là quản lý tài nguyên.",
+   "Đây là Presentation Layer.",
+   "Cross-cutting là phần dùng chung cho mọi lớp: log, xác thực, xử lý lỗi, cấu hình.",
+   "Không phải nhiệm vụ của lớp này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 16,
+  "ch": 1,
+  "src": [
+   "242.3",
+   "231.35"
+  ],
+  "q": "How can mobile applications contribute to brand recognition?",
+  "o": [
+   "By providing a dedicated platform to showcase products and services.",
+   "By consistently incorporating aspects of the brand into the application.",
+   "By using optimization techniques for distribution on app stores.",
+   "By improving the efficiency of the organization's workflow."
+  ],
+  "a": 1,
+  "e": [
+   "Là trưng bày sản phẩm, chưa phải nhận diện.",
+   "Dùng logo, màu, giọng văn nhất quán trong app thì người dùng nhớ thương hiệu.",
+   "Đây là tối ưu cửa hàng (ASO), giúp dễ tìm app.",
+   "Là hiệu quả nội bộ."
+  ]
+ },
+ {
+  "n": 17,
+  "ch": 1,
+  "src": [
+   "242.4"
+  ],
+  "q": "What is the function `(x, y) => { return x + y; }` called in JavaScript?",
+  "o": [
+   "Function Declaration.",
+   "Lambda Function.",
+   "Arrow Function.",
+   "Anonymous Declaration."
+  ],
+  "a": 2,
+  "e": [
+   "Function declaration dùng từ khóa function kèm tên.",
+   "Tên gọi ở ngôn ngữ khác như Python, C#.",
+   "Cú pháp dùng dấu => nên gọi là arrow function.",
+   "Không phải tên chính thức."
+  ],
+  "out": 1
+ },
+ {
+  "n": 18,
+  "ch": 1,
+  "src": [
+   "242.5"
+  ],
+  "q": "For which type of wireless connection should mobile applications mainly be optimized?",
+  "o": [
+   "Bluetooth.",
+   "Wi-Fi.",
+   "Near Field Communication (NFC).",
+   "4G/5G mobile network."
+  ],
+  "a": 3,
+  "e": [
+   "Để nối thiết bị ở gần.",
+   "Wi-Fi thường ổn định hơn nên không phải trường hợp khó.",
+   "NFC chỉ dùng ở khoảng cách vài cm.",
+   "Người dùng di chuyển nên hay dùng mạng di động, vốn chập chờn và tốn data; app phải tối ưu cho trường hợp này."
+  ]
+ },
+ {
+  "n": 19,
+  "ch": 1,
+  "src": [
+   "242.10"
+  ],
+  "q": "What is the main purpose of using cross-platform frameworks such as React Native?",
+  "o": [
+   "To increase application performance on a single platform.",
+   "To reduce development time across multiple platforms.",
+   "To make the application interface the same as the Web version.",
+   "To eliminate the dependence on Native Modules."
+  ],
+  "a": 1,
+  "e": [
+   "Hiệu suất trên một nền tảng là thế mạnh của native.",
+   "Một codebase chạy cả Android và iOS nên đỡ thời gian làm hai lần.",
+   "Không nhằm giống web.",
+   "Vẫn có lúc cần Native Modules."
+  ]
+ },
+ {
+  "n": 20,
+  "ch": 1,
+  "src": [
+   "242.48",
+   "231.31"
+  ],
+  "q": "How can the Flutter platform be classified?",
+  "o": [
+   "Native App.",
+   "Cross-platform App.",
+   "Web App.",
+   "Hybrid App."
+  ],
+  "a": 1,
+  "e": [
+   "Native viết riêng cho từng hệ điều hành.",
+   "Flutter viết một lần bằng Dart, chạy nhiều nền tảng.",
+   "Web app chạy trong trình duyệt.",
+   "Hybrid chạy web trong WebView; Flutter tự vẽ giao diện."
+  ]
+ },
+ {
+  "n": 21,
+  "ch": 1,
+  "src": [
+   "242.50",
+   "231.16"
+  ],
+  "q": "Which of the following is NOT a characteristic of mobile devices?",
+  "o": [
+   "Limited battery life.",
+   "Continuous connectivity.",
+   "Fast updates.",
+   "Diverse screen sizes."
+  ],
+  "a": 1,
+  "e": [
+   "Đúng là đặc trưng.",
+   "Mạng di động hay chập chờn, nên kết nối liên tục không phải đặc trưng.",
+   "OS và app cập nhật thường xuyên.",
+   "Có rất nhiều kích thước."
+  ]
+ },
+ {
+  "n": 22,
+  "ch": 1,
+  "src": [
+   "242.58",
+   "231.47"
+  ],
+  "q": "What is the extension of files written in TypeScript?",
+  "o": [
+   ".jsx",
+   ".rnts",
+   ".ts",
+   ".tsx"
+  ],
+  "a": 2,
+  "e": [
+   "JavaScript kèm JSX.",
+   "Không tồn tại.",
+   "File TypeScript thường có đuôi .ts.",
+   "TypeScript kèm JSX, dùng cho file giao diện."
+  ],
+  "out": 1
+ },
+ {
+  "n": 23,
+  "ch": 1,
+  "src": [
+   "242.61",
+   "231.49"
+  ],
+  "q": "In which layer of the mobile application architecture is the Configuration component located?",
+  "o": [
+   "Business Layer.",
+   "Cross-Cutting Layer.",
+   "Data Layer.",
+   "Presentation Layer."
+  ],
+  "a": 1,
+  "e": [
+   "Chỉ chứa nghiệp vụ.",
+   "Cấu hình được mọi lớp dùng chung nên thuộc Cross-Cutting.",
+   "Chỉ lo dữ liệu.",
+   "Chỉ lo hiển thị."
+  ],
+  "out": 1
+ },
+ {
+  "n": 24,
+  "ch": 1,
+  "src": [
+   "242.63",
+   "232.52"
+  ],
+  "q": "In a mobile application, what is the best way to keep users continuously engaged with the application?",
+  "o": [
+   "Design a complex and unique interface.",
+   "Use push notifications and reminders to attract users.",
+   "Limit features to encourage users to explore more.",
+   "Create an unpredictable user experience."
+  ],
+  "a": 1,
+  "e": [
+   "Phức tạp thì dễ bỏ.",
+   "Nhắc đúng lúc kéo người dùng quay lại.",
+   "Giới hạn gây khó chịu.",
+   "Khó đoán làm người dùng bối rối."
+  ]
+ },
+ {
+  "n": 25,
+  "ch": 1,
+  "src": [
+   "242.64"
+  ],
+  "q": "Why are mobile applications often favored in modern business strategies?",
+  "o": [
+   "Low development cost.",
+   "High security that is safe for users.",
+   "Easy integration with existing business management tools.",
+   "The ability to reach the majority of users."
+  ],
+  "a": 3,
+  "e": [
+   "Chi phí phát triển app không thấp.",
+   "Bảo mật tùy cách làm, không tự có.",
+   "Tích hợp không phải lúc nào cũng dễ.",
+   "Hầu như ai cũng có điện thoại nên tiếp cận được rất nhiều người."
+  ]
+ },
+ {
+  "n": 26,
+  "ch": 1,
+  "src": [
+   "242.76",
+   "232.76"
+  ],
+  "q": "How is the MVP version of an application defined?",
+  "o": [
+   "The first version with the most basic features.",
+   "The complete version with all features.",
+   "The trial version with all features.",
+   "The beta version with some limited features."
+  ],
+  "a": 0,
+  "e": [
+   "MVP (Minimum Viable Product): bản nhỏ nhất đủ dùng để lấy phản hồi.",
+   "Là bản hoàn chỉnh.",
+   "Không cần tất cả tính năng.",
+   "Beta là giai đoạn thử nghiệm, khác MVP."
+  ]
+ },
+ {
+  "n": 27,
+  "ch": 1,
+  "src": [
+   "232.3"
+  ],
+  "q": "Which data type in TypeScript skips type checking of the data assigned to a variable?",
+  "o": [
+   "any.",
+   "object.",
+   "undefined.",
+   "unknown."
+  ],
+  "a": 0,
+  "e": [
+   "any tắt kiểm tra kiểu: gán gì cũng được và gọi gì cũng không báo lỗi.",
+   "object chỉ nhận giá trị không phải kiểu nguyên thủy.",
+   "Chỉ nhận undefined.",
+   "unknown nhận mọi giá trị nhưng phải kiểm tra kiểu trước khi dùng."
+  ],
+  "out": 1
+ },
+ {
+  "n": 28,
+  "ch": 1,
+  "src": [
+   "232.5"
+  ],
+  "q": "Which of the following hardware components of mobile devices has seen little technological change in recent times?",
+  "o": [
+   "Central processing unit (CPU).",
+   "RAM.",
+   "Battery.",
+   "Wireless connectivity (Wi-Fi/mobile network)."
+  ],
+  "a": 2,
+  "e": [
+   "CPU mới mỗi năm.",
+   "Dung lượng và chuẩn RAM tăng đều.",
+   "Pin lithium nhiều năm cải tiến chậm, còn chip, RAM, mạng đổi liên tục.",
+   "4G lên 5G, Wi-Fi 6/7."
+  ]
+ },
+ {
+  "n": 29,
+  "ch": 1,
+  "src": [
+   "232.10",
+   "231.5"
+  ],
+  "q": "What is the purpose of the hybrid mobile application architecture?",
+  "o": [
+   "Optimizing the application's performance for specific devices.",
+   "Providing a consistent user experience across multiple platforms.",
+   "Allowing offline access to application content.",
+   "Implementing complex animations and transitions in the application."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là thế mạnh của native.",
+   "Hybrid dùng một code web chạy trong vỏ app, nên trải nghiệm giống nhau trên các nền tảng.",
+   "Offline không phải mục đích của hybrid.",
+   "Animation phức tạp là điểm yếu của hybrid."
+  ],
+  "out": 1
+ },
+ {
+  "n": 30,
+  "ch": 1,
+  "src": [
+   "232.20",
+   "231.46"
+  ],
+  "q": "Which component of the mobile application architecture handles user interactions?",
+  "o": [
+   "Business Layer.",
+   "Data Layer.",
+   "Presentation Layer.",
+   "Service Layer."
+  ],
+  "a": 2,
+  "e": [
+   "Xử lý nghiệp vụ.",
+   "Lấy và lưu dữ liệu.",
+   "Presentation Layer hiện giao diện và nhận thao tác.",
+   "Cung cấp dịch vụ, không trực tiếp tương tác người dùng."
+  ]
+ },
+ {
+  "n": 31,
+  "ch": 1,
+  "src": [
+   "232.29",
+   "231.14"
+  ],
+  "q": "Which of the following is a characteristic of mobile devices?",
+  "o": [
+   "Short-duration activities.",
+   "Limited responsiveness.",
+   "Focus on many tasks.",
+   "Unlimited battery life."
+  ],
+  "a": 0,
+  "e": [
+   "Mỗi lần dùng ngắn, vài giây đến vài phút.",
+   "App di động phải phản hồi nhanh.",
+   "Tập trung một việc.",
+   "Pin có hạn."
+  ]
+ },
+ {
+  "n": 32,
+  "ch": 1,
+  "src": [
+   "232.45"
+  ],
+  "q": "Which of the following is an advantage of mobile applications over web applications?",
+  "o": [
+   "They can be used without an Internet connection.",
+   "They can run on many different types of devices.",
+   "They can be deployed easily to users.",
+   "They can be integrated easily with online services."
+  ],
+  "a": 0,
+  "e": [
+   "App cài sẵn trên máy nên có thể chạy offline.",
+   "Đây là thế mạnh của web app.",
+   "Web dễ triển khai hơn vì không cần qua cửa hàng.",
+   "Cả hai đều tích hợp được."
+  ]
+ },
+ {
+  "n": 33,
+  "ch": 1,
+  "src": [
+   "232.46"
+  ],
+  "q": "What is the basic difference between mobile applications and desktop applications?",
+  "o": [
+   "Mobile applications usually have more complex interfaces.",
+   "Desktop applications usually use fewer resources.",
+   "Mobile applications require more interaction with users.",
+   "Mobile applications can only operate on one platform."
+  ],
+  "a": 2,
+  "e": [
+   "App di động thường đơn giản hơn.",
+   "Desktop thường dùng nhiều tài nguyên hơn.",
+   "Theo key đề: người dùng chạm, vuốt, nhận thông báo liên tục nên tương tác nhiều hơn.",
+   "App cross-platform chạy được nhiều nền tảng."
+  ]
+ },
+ {
+  "n": 34,
+  "ch": 1,
+  "src": [
+   "232.48",
+   "222.45",
+   "221.45"
+  ],
+  "q": "How can the React Native platform be classified?",
+  "o": [
+   "Native App.",
+   "Cross-platform App.",
+   "Web App.",
+   "Hybrid App."
+  ],
+  "a": 1,
+  "e": [
+   "Native viết riêng từng nền tảng.",
+   "Viết một code JS/TS, chạy cả iOS và Android, dùng component native.",
+   "Không chạy trong trình duyệt.",
+   "Hybrid dùng WebView, RN thì không."
+  ]
+ },
+ {
+  "n": 35,
+  "ch": 1,
+  "src": [
+   "232.58",
+   "222.53"
+  ],
+  "q": "What is the extension of React Native interface files written in TypeScript?",
+  "o": [
+   ".jsx",
+   ".rnts",
+   ".ts",
+   ".tsx"
+  ],
+  "a": 3,
+  "e": [
+   "Là JavaScript kèm JSX.",
+   "Không tồn tại.",
+   "TypeScript không có JSX.",
+   "File giao diện có JSX nên dùng .tsx."
+  ],
+  "out": 1
+ },
+ {
+  "n": 36,
+  "ch": 1,
+  "src": [
+   "232.61",
+   "222.50"
+  ],
+  "q": "In which layer of the mobile application architecture is the Security component located?",
+  "o": [
+   "Business Layer.",
+   "Cross-Cutting Layer.",
+   "Data Layer.",
+   "Presentation Layer."
+  ],
+  "a": 1,
+  "e": [
+   "Chỉ nghiệp vụ.",
+   "Bảo mật cần ở mọi lớp nên thuộc Cross-Cutting.",
+   "Chỉ dữ liệu.",
+   "Chỉ hiển thị."
+  ],
+  "out": 1
+ },
+ {
+  "n": 37,
+  "ch": 1,
+  "src": [
+   "232.62"
+  ],
+  "q": "Which layer is NOT part of the general architecture of a mobile application?",
+  "o": [
+   "Presentation Layer.",
+   "Business Layer.",
+   "Data Layer.",
+   "Service Layer."
+  ],
+  "a": 3,
+  "e": [
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Ba lớp chuẩn là Presentation, Business, Data."
+  ]
+ },
+ {
+  "n": 38,
+  "ch": 1,
+  "src": [
+   "232.64",
+   "231.40"
+  ],
+  "q": "What is Android?",
+  "o": [
+   "A mobile OS.",
+   "A framework.",
+   "A programming language.",
+   "A UI library."
+  ],
+  "a": 0,
+  "e": [
+   "Android là hệ điều hành di động của Google, nhân Linux.",
+   "Không phải framework.",
+   "Ngôn ngữ là Kotlin/Java.",
+   "Không phải thư viện UI."
+  ]
+ },
+ {
+  "n": 39,
+  "ch": 1,
+  "src": [
+   "232.73"
+  ],
+  "q": "What is the advantage of Cross-Platform applications over Hybrid applications?",
+  "o": [
+   "Better performance.",
+   "One codebase for all platforms.",
+   "No installation needed on the device.",
+   "Deep access to the operating system."
+  ],
+  "a": 0,
+  "e": [
+   "Cross-platform dùng giao diện native hoặc engine riêng nên nhanh hơn WebView của hybrid.",
+   "Hybrid cũng có một codebase.",
+   "Cả hai đều phải cài.",
+   "Là thế mạnh của native."
+  ],
+  "out": 1
+ },
+ {
+  "n": 40,
+  "ch": 1,
+  "src": [
+   "222.2"
+  ],
+  "q": "What role does the mobile application play in the architecture of a smart solution?",
+  "o": [
+   "Storing data.",
+   "Coordinating data flow.",
+   "Interacting with end users.",
+   "Authenticating users."
+  ],
+  "a": 2,
+  "e": [
+   "Là việc của server/database.",
+   "Là việc của gateway/server.",
+   "App là điểm người dùng chạm vào hệ thống, như app điều khiển nhà thông minh.",
+   "Server xác thực, app chỉ gửi thông tin."
+  ]
+ },
+ {
+  "n": 41,
+  "ch": 1,
+  "src": [
+   "222.3"
+  ],
+  "q": "Which of the following applications should be developed in parallel on both mobile and smart wearable devices?",
+  "o": [
+   "A social network application.",
+   "A face recognition application.",
+   "A running application.",
+   "A dictionary application."
+  ],
+  "a": 2,
+  "e": [
+   "Đồng hồ quá nhỏ để lướt mạng xã hội.",
+   "Đồng hồ thường không có camera.",
+   "Chạy bộ cần đo nhịp tim, bước chân; đồng hồ đeo tay rất hợp.",
+   "Không cần thiết trên đồng hồ."
+  ],
+  "out": 1
+ },
+ {
+  "n": 42,
+  "ch": 1,
+  "src": [
+   "222.4"
+  ],
+  "q": "Which of the following is NOT a benefit of applications on mobile devices?",
+  "o": [
+   "Fast product deployment.",
+   "Enhanced user experience.",
+   "Easy to charge users.",
+   "Wide promotional reach."
+  ],
+  "a": 0,
+  "e": [
+   "Đưa app lên phải chờ duyệt và làm cho nhiều nền tảng, nên không nhanh.",
+   "Là lợi ích.",
+   "Là lợi ích, thanh toán trong app tiện.",
+   "Là lợi ích."
+  ]
+ },
+ {
+  "n": 43,
+  "ch": 1,
+  "src": [
+   "222.6"
+  ],
+  "q": "What is the biggest difference between Hybrid applications and PWAs (Progressive Web Apps)?",
+  "o": [
+   "The language that creates the interactive interface.",
+   "How the application is packaged and deployed.",
+   "The user experience on the application.",
+   "The underlying technology."
+  ],
+  "a": 1,
+  "e": [
+   "Cả hai dùng HTML/CSS/JS.",
+   "Hybrid đóng gói thành app và lên cửa hàng; PWA chạy từ web, thêm vào màn hình chính.",
+   "Trải nghiệm khá giống nhau.",
+   "Cùng nền công nghệ web."
+  ],
+  "out": 1
+ },
+ {
+  "n": 44,
+  "ch": 1,
+  "src": [
+   "222.11"
+  ],
+  "q": "Why do activities on mobile applications usually have a short duration?",
+  "o": [
+   "Limited accessibility.",
+   "Data is slow to load.",
+   "The mobility of the device.",
+   "Short battery life."
+  ],
+  "a": 2,
+  "e": [
+   "Truy cập di động rất dễ.",
+   "Là vấn đề hiệu năng.",
+   "Người dùng mang theo và tranh thủ dùng lúc đi lại nên mỗi lần rất ngắn.",
+   "Pin có hạn nhưng không phải nguyên nhân chính."
+  ]
+ },
+ {
+  "n": 45,
+  "ch": 1,
+  "src": [
+   "222.38"
+  ],
+  "q": "Which layer is NOT part of the general architecture of a mobile application?",
+  "o": [
+   "Presentation Layer.",
+   "Business Layer.",
+   "Data Layer.",
+   "Middleware Layer."
+  ],
+  "a": 3,
+  "e": [
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Là một trong ba lớp.",
+   "Ba lớp chuẩn là Presentation, Business, Data; không có Middleware."
+  ]
+ },
+ {
+  "n": 46,
+  "ch": 1,
+  "src": [
+   "222.43"
+  ],
+  "q": "Which of the following is NOT a characteristic of mobile devices?",
+  "o": [
+   "Limited battery life.",
+   "Deployment through stores.",
+   "Slow updates.",
+   "Small screen size."
+  ],
+  "a": 2,
+  "e": [
+   "Là đặc trưng.",
+   "Là đặc trưng.",
+   "Di động cập nhật nhanh và thường xuyên, không phải chậm.",
+   "Là đặc trưng."
+  ]
+ },
+ {
+  "n": 47,
+  "ch": 1,
+  "src": [
+   "222.44"
+  ],
+  "q": "What is the advantage of Web View applications over Hybrid applications?",
+  "o": [
+   "Good performance.",
+   "One codebase for all platforms.",
+   "No installation needed on the device.",
+   "Deep access to the operating system."
+  ],
+  "a": 2,
+  "e": [
+   "Cùng nền web nên không nhanh hơn.",
+   "Cả hai đều có.",
+   "Mở bằng trình duyệt, không phải cài.",
+   "Web bị giới hạn hơn."
+  ],
+  "out": 1
+ },
+ {
+  "n": 48,
+  "ch": 1,
+  "src": [
+   "222.56"
+  ],
+  "q": "What is React Native?",
+  "o": [
+   "A mobile OS.",
+   "A framework.",
+   "A programming language.",
+   "A UI library."
+  ],
+  "a": 1,
+  "e": [
+   "Không phải hệ điều hành.",
+   "React Native là framework làm app di động bằng React.",
+   "Ngôn ngữ là JS/TS.",
+   "React mới được gọi là thư viện UI."
+  ]
+ },
+ {
+  "n": 49,
+  "ch": 1,
+  "src": [
+   "222.59"
+  ],
+  "q": "Which of the following is NOT a characteristic of mobile devices?",
+  "o": [
+   "Short-duration activities.",
+   "Fast responsiveness.",
+   "Focus on a single task.",
+   "Unlimited network access."
+  ],
+  "a": 3,
+  "e": [
+   "Là đặc trưng.",
+   "Là đặc trưng.",
+   "Là đặc trưng.",
+   "Mạng di động có giới hạn và không ổn định."
+  ]
+ },
+ {
+  "n": 50,
+  "ch": 1,
+  "src": [
+   "221.3"
+  ],
+  "q": "Which of the following reasons usually makes mobile application development take more time than personal computer application development?",
+  "o": [
+   "System resources.",
+   "The number of devices to be tested.",
+   "The number of users.",
+   "Development tools."
+  ],
+  "a": 1,
+  "e": [
+   "Ảnh hưởng hiệu năng hơn là thời gian.",
+   "Android có hàng nghìn mẫu máy, màn hình, phiên bản OS cần kiểm thử.",
+   "Không trực tiếp làm lâu hơn.",
+   "Công cụ khá đầy đủ ở cả hai."
+  ]
+ },
+ {
+  "n": 51,
+  "ch": 1,
+  "src": [
+   "221.26"
+  ],
+  "q": "What are the 3 main layers in the architecture of mobile applications?",
+  "o": [
+   "Presentation, Data, Model.",
+   "Presentation, Business, Data.",
+   "Data View, Model, Controller.",
+   "Presentation, Controller, Data."
+  ],
+  "a": 1,
+  "e": [
+   "Thiếu lớp Business.",
+   "Giao diện, nghiệp vụ, dữ liệu là ba lớp chuẩn.",
+   "Trộn với MVC.",
+   "Controller thuộc MVC, không phải tên lớp."
+  ]
+ },
+ {
+  "n": 52,
+  "ch": 1,
+  "src": [
+   "221.43"
+  ],
+  "q": "Which of the following factors is NOT used to evaluate the success of a mobile application?",
+  "o": [
+   "User experience.",
+   "Information security.",
+   "Development process.",
+   "Business goals."
+  ],
+  "a": 2,
+  "e": [
+   "Là tiêu chí quan trọng.",
+   "Là tiêu chí quan trọng.",
+   "Người dùng không thấy quy trình phát triển; thành công đo bằng kết quả.",
+   "Là tiêu chí quan trọng."
+  ]
+ },
+ {
+  "n": 53,
+  "ch": 1,
+  "src": [
+   "221.44"
+  ],
+  "q": "What is the advantage of Hybrid applications?",
+  "o": [
+   "Good performance.",
+   "One codebase for all platforms.",
+   "No installation needed.",
+   "Access to system services."
+  ],
+  "a": 1,
+  "e": [
+   "Hiệu năng kém native.",
+   "Một code web dùng cho mọi nền tảng.",
+   "Vẫn phải cài.",
+   "Bị giới hạn, phải qua plugin."
+  ],
+  "out": 1
+ },
+ {
+  "n": 54,
+  "ch": 1,
+  "src": [
+   "221.53"
+  ],
+  "q": "What is the extension of React Native files written in JavaScript?",
+  "o": [
+   ".jsx",
+   ".rnjs",
+   ".js",
+   ".jss"
+  ],
+  "a": 0,
+  "e": [
+   ".jsx là file JavaScript có JSX.",
+   "Không tồn tại.",
+   "Thực tế .js cũng dùng được, nhưng key đề chọn A.",
+   "Không tồn tại."
+  ],
+  "out": 1
+ },
+ {
+  "n": 55,
+  "ch": 1,
+  "src": [
+   "221.59"
+  ],
+  "q": "Which of the following is NOT a strength of mobile devices?",
+  "o": [
+   "Always having a network connection.",
+   "Always being near the user.",
+   "Easy to use.",
+   "Affordable price."
+  ],
+  "a": 0,
+  "e": [
+   "Không phải lúc nào cũng có mạng.",
+   "Là thế mạnh.",
+   "Là thế mạnh.",
+   "Là thế mạnh, có nhiều mức giá."
+  ]
+ },
+ {
+  "n": 56,
+  "ch": 1,
+  "src": [
+   "231.3"
+  ],
+  "q": "What is the main benefit of mobile applications for businesses?",
+  "o": [
+   "Increasing interaction with customers.",
+   "Improving business performance.",
+   "Increasing brand recognition in the market.",
+   "Higher conversion rates."
+  ],
+  "a": 0,
+  "e": [
+   "App là kênh tiếp xúc trực tiếp với khách hàng, gồm cả push notification.",
+   "Là kết quả gián tiếp.",
+   "Có lợi nhưng không phải chính.",
+   "Có thể có, không chắc chắn."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 57,
+  "ch": 1,
+  "src": [
+   "231.9"
+  ],
+  "q": "Which of the following is a significant advantage of mobile applications over desktop applications?",
+  "o": [
+   "Better security measures.",
+   "Faster processing speed.",
+   "More flexible customization.",
+   "A more vivid user experience."
+  ],
+  "a": 3,
+  "e": [
+   "Không chắc an toàn hơn.",
+   "Máy tính thường mạnh hơn.",
+   "Desktop tùy chỉnh được nhiều hơn.",
+   "Có cảm ứng, camera, cảm biến, rung nên trải nghiệm sống động hơn."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 58,
+  "ch": 1,
+  "src": [
+   "231.11"
+  ],
+  "q": "Why are mobile applications considered essential in today's digital landscape?",
+  "o": [
+   "They provide a better user experience than websites.",
+   "They provide seamless integration with social network platforms.",
+   "They provide offline functions for users on the move.",
+   "They provide push notifications to send important information to users."
+  ],
+  "a": 3,
+  "e": [
+   "Không phải lúc nào cũng tốt hơn web.",
+   "Web cũng tích hợp mạng xã hội được.",
+   "Cũng là lợi ích thật, có thể gây tranh cãi.",
+   "Push đưa thông tin quan trọng tới ngay người dùng. Câu này khá mơ hồ, mình chọn ý đặc trưng nhất."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 59,
+  "ch": 1,
+  "src": [
+   "231.42"
+  ],
+  "q": "What is the advantage of Native applications over Cross-Platform applications?",
+  "o": [
+   "Deep access to the operating system.",
+   "No installation needed on the device.",
+   "Good performance.",
+   "One codebase for all platforms."
+  ],
+  "a": 2,
+  "e": [
+   "Cũng là ưu điểm thật của native, có thể là đáp án của thầy.",
+   "Native phải cài.",
+   "Native chạy trực tiếp trên hệ điều hành nên hiệu năng tốt. Câu này mơ hồ.",
+   "Là ưu điểm của cross-platform."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 60,
+  "ch": 2,
+  "src": [
+   "251.23"
+  ],
+  "q": "Why are tools such as Lottie usually used in the prototype stage rather than the wireframe stage?",
+  "o": [
+   "A wireframe has color, while a prototype uses only black and white to test user behavior.",
+   "Because Lottie only runs on real devices.",
+   "Because a wireframe is too heavy to contain animation.",
+   "Because a wireframe does not need animation, whereas a prototype needs to simulate a more realistic experience."
+  ],
+  "a": 3,
+  "e": [
+   "Nói ngược, wireframe mới thường là đen trắng.",
+   "Lottie chạy được cả trên web và máy ảo.",
+   "Wireframe rất nhẹ, không phải quá nặng.",
+   "Lottie tạo animation; wireframe chỉ phác bố cục nên không cần, còn prototype mô phỏng trải nghiệm thật."
+  ],
+  "out": 1
+ },
+ {
+  "n": 61,
+  "ch": 2,
+  "src": [
+   "251.43",
+   "232.43"
+  ],
+  "q": "Which Figma feature is used to manage reusable interface objects?",
+  "o": [
+   "Component.",
+   "Asset.",
+   "Library.",
+   "Symbol."
+  ],
+  "a": 2,
+  "e": [
+   "Component là từng đối tượng dùng lại, không phải nơi quản lý. Đề 242 câu 39 lại chọn Component.",
+   "Asset là bảng hiển thị tài nguyên để kéo vào.",
+   "Library là nơi quản lý và xuất bản các component dùng lại.",
+   "Symbol là thuật ngữ của Sketch."
+  ]
+ },
+ {
+  "n": 62,
+  "ch": 2,
+  "src": [
+   "251.53"
+  ],
+  "q": "What does W in SWOT stand for?",
+  "o": [
+   "Weaknesses.",
+   "Worldwide.",
+   "Web.",
+   "When."
+  ],
+  "a": 0,
+  "e": [
+   "SWOT = Strengths, Weaknesses, Opportunities, Threats.",
+   "Không phải thành phần SWOT.",
+   "Không phải thành phần SWOT.",
+   "Không phải thành phần SWOT."
+  ]
+ },
+ {
+  "n": 63,
+  "ch": 2,
+  "src": [
+   "251.66",
+   "232.66"
+  ],
+  "q": "At which level of interface design is Figma commonly used?",
+  "o": [
+   "Wireframe.",
+   "Sketch.",
+   "Mockup.",
+   "All of the above."
+  ],
+  "a": 3,
+  "e": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Figma vẽ được từ wireframe, sketch đến mockup và cả prototype."
+  ]
+ },
+ {
+  "n": 64,
+  "ch": 2,
+  "src": [
+   "251.67"
+  ],
+  "q": "When designing a prototype for an e-commerce application, which behavior needs to be simulated most accurately?",
+  "o": [
+   "All 3D effects of the products.",
+   "The application opening animation.",
+   "The purchasing process.",
+   "The mode of use without an Internet connection."
+  ],
+  "a": 2,
+  "e": [
+   "Chỉ để đẹp, tốn công.",
+   "Không ảnh hưởng mục tiêu chính.",
+   "Mua hàng là luồng cốt lõi, quyết định doanh thu nên phải mô phỏng kỹ nhất.",
+   "Trường hợp phụ."
+  ]
+ },
+ {
+  "n": 65,
+  "ch": 2,
+  "src": [
+   "251.68"
+  ],
+  "q": "When is a mockup considered \"high fidelity\"?",
+  "o": [
+   "When it uses light gray to describe the layout.",
+   "When it has many complex animations.",
+   "When it is complete and 90--100% similar to the real application.",
+   "When it shows the data flow from the Backend."
+  ],
+  "a": 2,
+  "e": [
+   "Đây là low fidelity (wireframe).",
+   "Animation thuộc prototype.",
+   "High fidelity = đủ màu, font, hình, gần giống sản phẩm thật.",
+   "Mockup là hình tĩnh, không thể hiện luồng backend."
+  ]
+ },
+ {
+  "n": 66,
+  "ch": 2,
+  "src": [
+   "242.29a"
+  ],
+  "q": "In the mobile application design process, what must we do first in order to build a User Persona?",
+  "o": [
+   "Put ourselves in the user's position to understand and empathize.",
+   "Build user profiles based on data and research.",
+   "Identify the steps users go through when interacting with the product.",
+   "Observe and interview users in a real usage context."
+  ],
+  "a": 1,
+  "e": [
+   "Là đồng cảm, gắn với empathy map.",
+   "Persona là hồ sơ người dùng mẫu, dựng từ dữ liệu và nghiên cứu.",
+   "Đây là bước của user journey.",
+   "Là cách thu dữ liệu; hợp lý về thực tế nhưng key đề chọn B."
+  ]
+ },
+ {
+  "n": 67,
+  "ch": 2,
+  "src": [
+   "242.38"
+  ],
+  "q": "Which concept is used to organize content and documents by a specific topic or project in Atlassian Confluence?",
+  "o": [
+   "Space.",
+   "Repository.",
+   "Project.",
+   "Team."
+  ],
+  "a": 0,
+  "e": [
+   "Confluence tổ chức trang tài liệu theo Space.",
+   "Repository thuộc Git/Bitbucket.",
+   "Project là khái niệm của Jira.",
+   "Team là nhóm người."
+  ],
+  "out": 1
+ },
+ {
+  "n": 68,
+  "ch": 2,
+  "src": [
+   "242.39"
+  ],
+  "q": "In Figma, in what form can interface objects be reused across many different projects?",
+  "o": [
+   "Component.",
+   "Asset.",
+   "Library.",
+   "Symbol."
+  ],
+  "a": 0,
+  "e": [
+   "Theo key đề là Component, tức đối tượng dùng lại được.",
+   "Asset là bảng tài nguyên.",
+   "Thực tế muốn dùng chung nhiều dự án phải xuất bản qua Library; đề 251 và 232 câu 43 lại chọn Library.",
+   "Symbol là của Sketch."
+  ]
+ },
+ {
+  "n": 69,
+  "ch": 2,
+  "src": [
+   "242.47",
+   "222.41",
+   "231.7"
+  ],
+  "q": "What does UX stand for?",
+  "o": [
+   "User Express.",
+   "User Experience.",
+   "User Economy.",
+   "User Enhanced."
+  ],
+  "a": 1,
+  "e": [
+   "Không đúng thuật ngữ.",
+   "UX = User Experience, trải nghiệm người dùng.",
+   "Không đúng thuật ngữ.",
+   "Không đúng thuật ngữ."
+  ]
+ },
+ {
+  "n": 70,
+  "ch": 2,
+  "src": [
+   "242.53",
+   "232.53",
+   "231.58"
+  ],
+  "q": "What does O in SWOT stand for?",
+  "o": [
+   "Opportunities.",
+   "Options.",
+   "Overview.",
+   "Opening."
+  ],
+  "a": 0,
+  "e": [
+   "SWOT: Strengths, Weaknesses, Opportunities, Threats.",
+   "Không thuộc SWOT.",
+   "Không thuộc SWOT.",
+   "Không thuộc SWOT."
+  ]
+ },
+ {
+  "n": 71,
+  "ch": 2,
+  "src": [
+   "242.54",
+   "232.54"
+  ],
+  "q": "Which of the following is an example of a Strength of a mobile application?",
+  "o": [
+   "Lack of experience in the field of mobile applications.",
+   "A user-friendly interface.",
+   "A market that does not yet have many competitors.",
+   "Low investment capital and quick payback."
+  ],
+  "a": 1,
+  "e": [
+   "Là điểm yếu (Weakness).",
+   "Giao diện thân thiện là ưu điểm nội tại của app.",
+   "Là yếu tố bên ngoài, tức cơ hội (Opportunity).",
+   "Nói về tài chính dự án, không phải điểm mạnh của app."
+  ]
+ },
+ {
+  "n": 72,
+  "ch": 2,
+  "src": [
+   "242.57",
+   "231.21"
+  ],
+  "q": "In which step of the application interface design process is the Mockup created?",
+  "o": [
+   "Research.",
+   "Create.",
+   "Empathize.",
+   "Test."
+  ],
+  "a": 1,
+  "e": [
+   "Research là nghiên cứu người dùng.",
+   "Mockup là sản phẩm thiết kế nên nằm ở bước Create.",
+   "Empathize là thấu hiểu người dùng.",
+   "Test là kiểm tra sau khi đã tạo."
+  ]
+ },
+ {
+  "n": 73,
+  "ch": 2,
+  "src": [
+   "242.66",
+   "231.59"
+  ],
+  "q": "At which level of interface design is the Lottie tool commonly used?",
+  "o": [
+   "Wireframe.",
+   "Sketch.",
+   "Mockup.",
+   "Prototype."
+  ],
+  "a": 3,
+  "e": [
+   "Chỉ là khung bố cục.",
+   "Chỉ là phác thảo.",
+   "Là hình tĩnh.",
+   "Lottie làm animation, nên dùng ở mức prototype, nơi mô phỏng chuyển động."
+  ],
+  "out": 1
+ },
+ {
+  "n": 74,
+  "ch": 2,
+  "src": [
+   "242.67",
+   "231.55"
+  ],
+  "q": "What is the purpose of creating a prototype in the UI/UX design process?",
+  "o": [
+   "To finalize the visual design of the application.",
+   "To illustrate the functionality of the application.",
+   "To create a marketing campaign for the application.",
+   "To collect feedback and improve the application."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là mockup.",
+   "Prototype bấm thử được nên cho thấy app hoạt động thế nào.",
+   "Không liên quan marketing.",
+   "Cũng là lợi ích thực tế nhưng key đề chọn B."
+  ]
+ },
+ {
+  "n": 75,
+  "ch": 2,
+  "src": [
+   "232.6"
+  ],
+  "q": "For which of the following user groups may prioritizing product development on mobile platforms be unsuitable?",
+  "o": [
+   "Pupils/students.",
+   "Office workers.",
+   "Freelancers.",
+   "Elderly people."
+  ],
+  "a": 1,
+  "e": [
+   "Dùng điện thoại rất nhiều.",
+   "Theo key đề: nhân viên văn phòng chủ yếu làm việc trên máy tính.",
+   "Hay di chuyển nên cần mobile.",
+   "Nhiều người nghĩ là đáp án này, nhưng người lớn tuổi vẫn dùng điện thoại nhiều hơn máy tính."
+  ]
+ },
+ {
+  "n": 76,
+  "ch": 2,
+  "src": [
+   "232.33"
+  ],
+  "q": "What is a User Story in mobile application interface design?",
+  "o": [
+   "A fictional summary of a target user group of the product or service.",
+   "A diagram describing how users interact with the product or service.",
+   "A short description of a user's need or goal in the context of using the product.",
+   "Specific situations in which users interact with the product."
+  ],
+  "a": 2,
+  "e": [
+   "Là persona.",
+   "Là user flow hoặc use case diagram.",
+   "Mẫu: \"Là..., tôi muốn..., để...\", nêu ngắn gọn nhu cầu người dùng.",
+   "Là scenario."
+  ]
+ },
+ {
+  "n": 77,
+  "ch": 2,
+  "src": [
+   "232.42"
+  ],
+  "q": "Which concept is used to organize content and documents by a specific topic or project in Atlassian Jira?",
+  "o": [
+   "Space.",
+   "Repository.",
+   "Project.",
+   "Team."
+  ],
+  "a": 2,
+  "e": [
+   "Space là của Confluence.",
+   "Repository thuộc Git.",
+   "Jira tổ chức công việc theo Project.",
+   "Team là nhóm người."
+  ],
+  "out": 1
+ },
+ {
+  "n": 78,
+  "ch": 2,
+  "src": [
+   "232.50"
+  ],
+  "q": "You are developing a new mobile application and want to choose one of several potential options for displaying information on the interface. Which of the following methods helps you achieve this quickly?",
+  "o": [
+   "Writing the source code and deploying the complete application.",
+   "Using design tools to create static mockups or interactive prototypes.",
+   "Drawing interface sketches by hand on paper.",
+   "Describing the interface in detail in text for potential users."
+  ],
+  "a": 2,
+  "e": [
+   "Lâu và tốn kém nhất.",
+   "Tốt nhưng chậm hơn vẽ tay.",
+   "Phác tay vài phút một bản, so sánh nhiều phương án rất nhanh.",
+   "Chữ khó hình dung giao diện."
+  ]
+ },
+ {
+  "n": 79,
+  "ch": 2,
+  "src": [
+   "232.57"
+  ],
+  "q": "In the mobile application design process, what must we do first in order to build a User Journey?",
+  "o": [
+   "Put ourselves in the user's position to understand and empathize.",
+   "Build user profiles based on data and research.",
+   "Identify the steps users go through when interacting with the product.",
+   "Observe and interview users in a real usage context."
+  ],
+  "a": 2,
+  "e": [
+   "Gắn với empathy map.",
+   "Là cách dựng persona.",
+   "Theo key đề: journey là chuỗi bước người dùng đi qua nên phải xác định các bước đó.",
+   "Là cách thu dữ liệu nghiên cứu."
+  ]
+ },
+ {
+  "n": 80,
+  "ch": 2,
+  "src": [
+   "232.67"
+  ],
+  "q": "What is the purpose of creating a Wireframe in the UI/UX design process?",
+  "o": [
+   "To finalize the visual design of the application.",
+   "To illustrate the functionality of the application.",
+   "To ensure the interface matches the business requirements.",
+   "To collect feedback and improve the application."
+  ],
+  "a": 2,
+  "e": [
+   "Là mockup.",
+   "Là prototype.",
+   "Wireframe chốt bố cục và nội dung, kiểm tra đúng yêu cầu trước khi thiết kế chi tiết.",
+   "Chủ yếu ở bước thử prototype."
+  ]
+ },
+ {
+  "n": 81,
+  "ch": 2,
+  "src": [
+   "222.13"
+  ],
+  "q": "What is the purpose of the User Research step in the UI/UX design process?",
+  "o": [
+   "Understanding user preferences and needs.",
+   "Minimizing testing with users.",
+   "Reducing the complexity of the application.",
+   "Speeding up the development process."
+  ],
+  "a": 0,
+  "e": [
+   "Nghiên cứu để biết người dùng là ai, cần gì.",
+   "Không thay cho kiểm thử.",
+   "Không phải mục đích trực tiếp.",
+   "Không phải mục đích chính."
+  ]
+ },
+ {
+  "n": 82,
+  "ch": 2,
+  "src": [
+   "222.14"
+  ],
+  "q": "At which level is the Balsamiq tool commonly used to design interfaces?",
+  "o": [
+   "Wireframe.",
+   "Sketch.",
+   "Mockup.",
+   "Prototype."
+  ],
+  "a": 0,
+  "e": [
+   "Balsamiq chuyên vẽ wireframe kiểu phác tay.",
+   "Sketch là phác thảo thô bằng tay.",
+   "Mockup cần màu sắc chi tiết, dùng Figma.",
+   "Không chuyên cho prototype."
+  ],
+  "out": 1
+ },
+ {
+  "n": 83,
+  "ch": 2,
+  "src": [
+   "222.15"
+  ],
+  "q": "Which aspect of mobile UI/UX design focuses on creating an emotional connection with users?",
+  "o": [
+   "Building a common Design System for the application.",
+   "Defining metrics to evaluate application performance.",
+   "Studying the user's Experience Map on the application.",
+   "Ensuring compliance with guidelines for people with disabilities."
+  ],
+  "a": 2,
+  "e": [
+   "Để giao diện nhất quán.",
+   "Để đo lường.",
+   "Experience Map ghi lại cảm xúc người dùng ở từng bước.",
+   "Để ai cũng dùng được."
+  ]
+ },
+ {
+  "n": 84,
+  "ch": 2,
+  "src": [
+   "222.48"
+  ],
+  "q": "What does W in SWOT stand for?",
+  "o": [
+   "Weakness.",
+   "World.",
+   "Web.",
+   "Work."
+  ],
+  "a": 0,
+  "e": [
+   "W = Weakness(es), điểm yếu.",
+   "Không thuộc SWOT.",
+   "Không thuộc SWOT.",
+   "Không thuộc SWOT."
+  ]
+ },
+ {
+  "n": 85,
+  "ch": 2,
+  "src": [
+   "222.49"
+  ],
+  "q": "What is the purpose of creating a prototype in the UI/UX design process?",
+  "o": [
+   "To create the final visual design of the product.",
+   "To test the usability and functionality of the design with real users.",
+   "To record technical specifications and design guidelines.",
+   "To collaborate and communicate design ideas with stakeholders."
+  ],
+  "a": 1,
+  "e": [
+   "Là mockup.",
+   "Prototype để người dùng thật thử, phát hiện vấn đề sớm.",
+   "Là tài liệu bàn giao/design system.",
+   "Có ích nhưng không phải mục đích chính."
+  ]
+ },
+ {
+  "n": 86,
+  "ch": 2,
+  "src": [
+   "222.55"
+  ],
+  "q": "In which step of the application interface design process is the Prototype created?",
+  "o": [
+   "Research.",
+   "Create.",
+   "Empathize.",
+   "Test."
+  ],
+  "a": 1,
+  "e": [
+   "Là nghiên cứu.",
+   "Prototype được làm ra ở bước Create, rồi mới đem đi Test.",
+   "Là thấu hiểu người dùng.",
+   "Test dùng prototype, không tạo ra nó."
+  ]
+ },
+ {
+  "n": 87,
+  "ch": 2,
+  "src": [
+   "221.12"
+  ],
+  "q": "What benefit does designing the interface as a Wireframe bring?",
+  "o": [
+   "Increasing the level of detail.",
+   "Testing interaction from users.",
+   "Checking the features of the application.",
+   "All of the above."
+  ],
+  "a": 2,
+  "e": [
+   "Wireframe ít chi tiết.",
+   "Là việc của prototype.",
+   "Wireframe giúp soát xem đủ tính năng, đúng bố cục chưa.",
+   "Sai vì A và B không đúng."
+  ]
+ },
+ {
+  "n": 88,
+  "ch": 2,
+  "src": [
+   "221.14"
+  ],
+  "q": "Which of the following tools is NOT used to design application interfaces?",
+  "o": [
+   "Figma.",
+   "Sketch.",
+   "Angular.",
+   "Adobe XD."
+  ],
+  "a": 2,
+  "e": [
+   "Là công cụ thiết kế.",
+   "Là công cụ thiết kế.",
+   "Angular là framework lập trình web.",
+   "Là công cụ thiết kế."
+  ]
+ },
+ {
+  "n": 89,
+  "ch": 2,
+  "src": [
+   "221.15"
+  ],
+  "q": "Which of the following statements is false?",
+  "o": [
+   "All application interfaces must be fully designed before entering the implementation stage.",
+   "Building a Design System helps reduce update time when requirements change.",
+   "A prototype must be built to ensure that the application works according to requirements.",
+   "Figma plugins help speed up the application interface design process."
+  ],
+  "a": 0,
+  "e": [
+   "Sai vì có thể thiết kế và code song song, lặp dần (Agile).",
+   "Đúng, sửa một nơi là đổi hết.",
+   "Đúng.",
+   "Đúng."
+  ]
+ },
+ {
+  "n": 90,
+  "ch": 2,
+  "src": [
+   "221.31"
+  ],
+  "q": "Which of the following features should be chosen when building the MVP version of a social network application?",
+  "o": [
+   "Friend list.",
+   "Reporting violating users.",
+   "Linking accounts with third-party applications.",
+   "Creating links to personal profiles."
+  ],
+  "a": 0,
+  "e": [
+   "Mạng xã hội phải có bạn bè thì mới có ý nghĩa.",
+   "Làm sau được.",
+   "Tính năng phụ.",
+   "Tính năng phụ."
+  ]
+ },
+ {
+  "n": 91,
+  "ch": 2,
+  "src": [
+   "221.41"
+  ],
+  "q": "What does UI stand for?",
+  "o": [
+   "User Interaction.",
+   "User Investment.",
+   "User Interface.",
+   "User Integration."
+  ],
+  "a": 2,
+  "e": [
+   "Không đúng thuật ngữ.",
+   "Không đúng thuật ngữ.",
+   "UI = User Interface, giao diện người dùng.",
+   "Không đúng thuật ngữ."
+  ]
+ },
+ {
+  "n": 92,
+  "ch": 2,
+  "src": [
+   "221.46",
+   "221.49"
+  ],
+  "q": "Which of the following statements is NOT correct?",
+  "o": [
+   "A prototype can be built from a wireframe or a mockup.",
+   "A prototype should represent the entire behavior of the application.",
+   "Programmers should not take part in testing the prototype.",
+   "We should only move to the implementation step after finishing the basic interface design step."
+  ],
+  "a": 2,
+  "e": [
+   "Đúng.",
+   "Cũng gây tranh cãi, vì prototype thường chỉ cần luồng chính; key đề chọn C.",
+   "Sai vì lập trình viên nên tham gia để đánh giá tính khả thi.",
+   "Đúng."
+  ]
+ },
+ {
+  "n": 93,
+  "ch": 2,
+  "src": [
+   "221.48"
+  ],
+  "q": "What does S in SWOT stand for?",
+  "o": [
+   "Streaks.",
+   "Security.",
+   "Strengths.",
+   "Sanity."
+  ],
+  "a": 2,
+  "e": [
+   "Không thuộc SWOT.",
+   "Không thuộc SWOT.",
+   "S = Strengths, điểm mạnh.",
+   "Không thuộc SWOT."
+  ]
+ },
+ {
+  "n": 94,
+  "ch": 2,
+  "src": [
+   "221.55"
+  ],
+  "q": "In which step of the application interface design process is the Wireframe created?",
+  "o": [
+   "Create.",
+   "Research.",
+   "Empathize.",
+   "Test."
+  ],
+  "a": 0,
+  "e": [
+   "Wireframe được vẽ ra ở bước Create.",
+   "Là nghiên cứu.",
+   "Là thấu hiểu người dùng.",
+   "Là kiểm thử."
+  ]
+ },
+ {
+  "n": 95,
+  "ch": 2,
+  "src": [
+   "251.7"
+  ],
+  "q": "When identifying the \"Use Case\" for SleepWell, which of the following questions helps clarify the goal of the application?",
+  "o": [
+   "Should advertisements be added before the relaxing sounds are played?",
+   "Does the application need to support smart watches in its first version?",
+   "How many settings are necessary for customizing the sleep music?",
+   "Do users really want to improve their health through sleep analysis?"
+  ],
+  "a": 3,
+  "e": [
+   "Hỏi về cách kiếm tiền.",
+   "Hỏi về phạm vi phiên bản đầu.",
+   "Hỏi chi tiết tính năng, chưa phải mục tiêu.",
+   "Use case phải xuất phát từ nhu cầu thật của người dùng; câu này kiểm tra đúng mục tiêu cốt lõi của app."
+  ],
+  "ctx": "The application \"SleepWell\" helps users improve their sleep quality by recording sleep habits, setting bedtimes, listening to relaxing sounds and tracking sleep time."
+ },
+ {
+  "n": 96,
+  "ch": 2,
+  "src": [
+   "251.8"
+  ],
+  "q": "When breaking down the \"Record sleep habits\" feature, which requirement below is the most important to ensure feasibility and fit with real user behavior?",
+  "o": [
+   "The application must analyze sleep time by using the camera to record the user while sleeping.",
+   "The application needs a reward badge system to motivate users to sleep early.",
+   "The feature must have suitable sounds to create a relaxing feeling before sleep.",
+   "The application must allow sleep and wake-up times to be entered in just a few actions or taken from the device."
+  ],
+  "a": 3,
+  "e": [
+   "Quay phim lúc ngủ vừa xâm phạm riêng tư vừa tốn pin.",
+   "Huy hiệu tạo động lực chứ không giúp việc ghi chép khả thi.",
+   "Đây là tính năng âm thanh, không phải ghi chép.",
+   "Lúc buồn ngủ người ta chỉ làm vài thao tác; nhập nhanh hoặc lấy tự động từ thiết bị là khả thi và hợp hành vi nhất."
+  ],
+  "ctx": "The application \"SleepWell\" helps users improve their sleep quality by recording sleep habits, setting bedtimes, listening to relaxing sounds and tracking sleep time."
+ },
+ {
+  "n": 97,
+  "ch": 2,
+  "src": [
+   "251.9"
+  ],
+  "q": "To decide whether the \"Sleep quality analysis\" feature is necessary, which of the following questions correctly reflects the value it brings to users?",
+  "o": [
+   "Does this feature put excessive pressure on scaling the database?",
+   "Does this feature help collect more data from wearable devices?",
+   "Does this feature allow sleep research data to be shared with third parties?",
+   "Does this feature help users understand the factors that affect their sleep?"
+  ],
+  "a": 3,
+  "e": [
+   "Đây là lo ngại kỹ thuật.",
+   "Lợi ích cho bên thu dữ liệu, không phải người dùng.",
+   "Lợi ích cho bên thứ ba và còn rủi ro riêng tư.",
+   "Giá trị với người dùng là hiểu điều gì ảnh hưởng đến giấc ngủ để cải thiện."
+  ],
+  "ctx": "The application \"SleepWell\" helps users improve their sleep quality by recording sleep habits, setting bedtimes, listening to relaxing sounds and tracking sleep time."
+ },
+ {
+  "n": 98,
+  "ch": 2,
+  "src": [
+   "251.38"
+  ],
+  "q": "To make users more likely to record their spending fully, what should be the most important aspect of the feature?",
+  "o": [
+   "Requiring a transaction to be recorded before the application can continue to be used.",
+   "Automatically locking the application if no spending is recorded during the day.",
+   "A fast, simple transaction entry interface with smart suggestions.",
+   "Offering rewards to users who access the application frequently."
+  ],
+  "a": 2,
+  "e": [
+   "Ép buộc gây khó chịu và dễ bị gỡ app.",
+   "Khóa app là trải nghiệm rất tệ.",
+   "Nhập càng nhanh, càng ít thao tác thì người dùng càng chịu ghi đủ.",
+   "Thưởng cho việc truy cập chứ không giúp việc ghi dễ hơn."
+  ],
+  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip."
+ },
+ {
+  "n": 99,
+  "ch": 2,
+  "src": [
+   "251.39"
+  ],
+  "q": "In Agile, which level does the item \"Track the total spending of each trip\" belong to?",
+  "o": [
+   "Product Goal.",
+   "Requirement.",
+   "Task.",
+   "User Story."
+  ],
+  "a": 3,
+  "e": [
+   "Product Goal rộng hơn, là mục tiêu cả sản phẩm.",
+   "Requirement là thuật ngữ chung, không phải cấp trong Agile.",
+   "Task là việc kỹ thuật nhỏ để làm ra story.",
+   "Đây là một nhu cầu cụ thể của người dùng, vừa tầm một User Story."
+  ],
+  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip."
+ },
+ {
+  "n": 100,
+  "ch": 2,
+  "src": [
+   "251.40"
+  ],
+  "q": "Which of the following features is needed in the MVP version of the application above?",
+  "o": [
+   "Recording daily spending.",
+   "Multi-device synchronization.",
+   "Exporting spending reports as PDF/Excel.",
+   "Sharing expenses with travel companions."
+  ],
+  "a": 0,
+  "e": [
+   "Ghi chi tiêu là chức năng cốt lõi, thiếu nó thì app không còn ý nghĩa.",
+   "Hữu ích nhưng làm sau được.",
+   "Tính năng nâng cao.",
+   "Tính năng mở rộng."
+  ],
+  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip."
+ },
+ {
+  "n": 101,
+  "ch": 2,
+  "src": [
+   "242.7"
+  ],
+  "q": "To keep users using TaskMaster in the long term, which requirement must the \"Notification\" feature meet?",
+  "o": [
+   "Notifications must be shown continuously every hour.",
+   "Notifications must come with a default sound that cannot be turned off.",
+   "Notifications only work while the application is running.",
+   "Notifications need to be customizable according to the user's preferences."
+  ],
+  "a": 3,
+  "e": [
+   "Nhắc mỗi giờ là spam, người dùng sẽ tắt.",
+   "Ép âm thanh gây khó chịu.",
+   "Nhắc việc phải đến cả khi app đóng.",
+   "Cho chỉnh giờ, loại, âm thanh thì thông báo hữu ích, không gây phiền."
+  ],
+  "ctx": "The application \"TaskMaster\" is a mobile application that helps users manage their daily tasks. Users can add tasks, set deadlines, receive notifications when tasks are due, and review the list of completed tasks. The application also supports synchronizing data with the cloud for use on multiple devices."
+ },
+ {
+  "n": 102,
+  "ch": 2,
+  "src": [
+   "242.8"
+  ],
+  "q": "When managing the TaskMaster project with Jira, how should \"Synchronize data with the cloud\" be classified?",
+  "o": [
+   "Epic.",
+   "User Story.",
+   "Component.",
+   "Task."
+  ],
+  "a": 0,
+  "e": [
+   "Đồng bộ cloud là hạng mục lớn, gồm nhiều story/task nên là Epic.",
+   "Story là một nhu cầu nhỏ của người dùng.",
+   "Component là nhóm bộ phận của dự án.",
+   "Task là việc nhỏ cụ thể."
+  ],
+  "out": 1,
+  "ctx": "The application \"TaskMaster\" is a mobile application that helps users manage their daily tasks. Users can add tasks, set deadlines, receive notifications when tasks are due, and review the list of completed tasks. The application also supports synchronizing data with the cloud for use on multiple devices."
+ },
+ {
+  "n": 103,
+  "ch": 2,
+  "src": [
+   "242.9"
+  ],
+  "q": "Which of the following features should be in the MVP version of TaskMaster?",
+  "o": [
+   "Adding and managing tasks.",
+   "Integrating an AI virtual assistant.",
+   "Sharing tasks with colleagues.",
+   "Creating statistical charts of work."
+  ],
+  "a": 0,
+  "e": [
+   "Thêm và quản lý nhiệm vụ là chức năng cốt lõi.",
+   "Tính năng nâng cao.",
+   "Mở rộng sau.",
+   "Có cũng tốt nhưng không bắt buộc."
+  ],
+  "ctx": "The application \"TaskMaster\" is a mobile application that helps users manage their daily tasks. Users can add tasks, set deadlines, receive notifications when tasks are due, and review the list of completed tasks. The application also supports synchronizing data with the cloud for use on multiple devices."
+ },
+ {
+  "n": 104,
+  "ch": 2,
+  "src": [
+   "242.34"
+  ],
+  "q": "When managing the project above with Atlassian Jira, which of the following titles is suitable for the Epic level?",
+  "o": [
+   "\"Expand the application to support users in major tourist cities in Southeast Asia\".",
+   "\"As a user, I want to find a companion who shares my interest in exploring cuisine\".",
+   "\"Implement the feature of finding companions based on destination\".",
+   "\"Chat feature\"."
+  ],
+  "a": 2,
+  "e": [
+   "Giống mục tiêu kinh doanh (initiative).",
+   "Viết đúng mẫu User Story.",
+   "Theo key đề: đây là một mảng tính năng lớn, chia được thành nhiều story.",
+   "Quá chung, giống tên component."
+  ],
+  "out": 1,
+  "ctx": "The application \"TravelBuddy\" is a social network application that helps users find companions for trips. It allows users to create profiles and search for companions based on destination, travel interests and schedule. Users can chat, plan trips together, and share their travel experiences after the trip."
+ },
+ {
+  "n": 105,
+  "ch": 2,
+  "src": [
+   "242.35"
+  ],
+  "q": "When managing the project above with Atlassian Jira, which concept is the most suitable for the title \"Travel companion search system\"?",
+  "o": [
+   "Epic.",
+   "User Story.",
+   "Task.",
+   "Component."
+  ],
+  "a": 3,
+  "e": [
+   "Epic là khối công việc cần hoàn thành.",
+   "Story phải nêu nhu cầu người dùng.",
+   "Task là hành động cụ thể.",
+   "Đây là tên một bộ phận của hệ thống, nên hợp với Component trong Jira."
+  ],
+  "out": 1,
+  "ctx": "The application \"TravelBuddy\" is a social network application that helps users find companions for trips. It allows users to create profiles and search for companions based on destination, travel interests and schedule. Users can chat, plan trips together, and share their travel experiences after the trip."
+ },
+ {
+  "n": 106,
+  "ch": 2,
+  "src": [
+   "242.36"
+  ],
+  "q": "Which of the following features is needed in the MVP version of the application above?",
+  "o": [
+   "Creating a user profile.",
+   "Sharing trip photos on social networks.",
+   "Suggesting hotels near the destination.",
+   "Rating companions after the trip."
+  ],
+  "a": 0,
+  "e": [
+   "Phải có hồ sơ thì mới tìm và ghép bạn đồng hành được.",
+   "Tính năng phụ.",
+   "Nằm ngoài giá trị cốt lõi.",
+   "Làm sau khi đã có chuyến đi."
+  ],
+  "ctx": "The application \"TravelBuddy\" is a social network application that helps users find companions for trips. It allows users to create profiles and search for companions based on destination, travel interests and schedule. Users can chat, plan trips together, and share their travel experiences after the trip."
+ },
+ {
+  "n": 107,
+  "ch": 2,
+  "src": [
+   "232.38"
+  ],
+  "q": "When managing the project above with Atlassian Jira, which of the following titles is suitable for the Epic level?",
+  "o": [
+   "\"Expand cooperation with new restaurants\".",
+   "\"As a user, I want to order my favorite dishes from nearby restaurants\".",
+   "\"Integrate multi-platform payment via Momo\".",
+   "\"Ordering feature\"."
+  ],
+  "a": 2,
+  "e": [
+   "Là mục tiêu kinh doanh.",
+   "Viết đúng mẫu User Story.",
+   "Theo key đề: tích hợp thanh toán là khối việc lớn, chia được nhiều story/task.",
+   "Quá chung, giống tên component."
+  ],
+  "out": 1,
+  "ctx": "The problem of building a food ordering application."
+ },
+ {
+  "n": 108,
+  "ch": 2,
+  "src": [
+   "232.39"
+  ],
+  "q": "When managing the project above with Atlassian Jira, which concept is the most suitable for the title \"Big data analysis\"?",
+  "o": [
+   "Epic.",
+   "User Story.",
+   "Task.",
+   "Component."
+  ],
+  "a": 3,
+  "e": [
+   "Epic thường gắn với kết quả cần hoàn thành.",
+   "Không nêu nhu cầu người dùng.",
+   "Quá lớn để là một task.",
+   "Theo key đề: coi đây là một bộ phận của hệ thống nên là Component."
+  ],
+  "out": 1,
+  "ctx": "The problem of building a food ordering application."
+ },
+ {
+  "n": 109,
+  "ch": 2,
+  "src": [
+   "232.40"
+  ],
+  "q": "Which of the following features is needed in the MVP version of the application above?",
+  "o": [
+   "Order tracking.",
+   "Social network login.",
+   "Home delivery.",
+   "Restaurant rating."
+  ],
+  "a": 0,
+  "e": [
+   "Đặt món xong phải biết đơn tới đâu, là phần cốt lõi.",
+   "Đăng nhập thường là đủ.",
+   "Là dịch vụ ngoài đời, không phải tính năng app.",
+   "Làm sau được."
+  ],
+  "ctx": "The problem of building a food ordering application."
+ },
+ {
+  "n": 110,
+  "ch": 3,
+  "src": [
+   "251.2"
+  ],
+  "q": "In Expo React Native, which technique should be used to display a circular avatar image with the correct proportions regardless of screen size?",
+  "o": [
+   "Use the prop `resizeMode=\"contain\"`.",
+   "Use absolute positioning combined with padding.",
+   "Use `transform scaleX`.",
+   "Use `borderRadius = 9999` (or `= width/2`)."
+  ],
+  "a": 3,
+  "e": [
+   "resizeMode chỉ chỉnh cách ảnh vừa khung, không bo tròn.",
+   "Chỉ đổi vị trí và khoảng cách.",
+   "Kéo giãn ngang làm méo ảnh.",
+   "Bo góc bằng nửa chiều rộng (hoặc số rất lớn) thì ảnh vuông thành hình tròn ở mọi kích thước."
+  ],
+  "out": 1
+ },
+ {
+  "n": 111,
+  "ch": 3,
+  "src": [
+   "251.4"
+  ],
+  "q": "In React Native, which prop can be used to render an item at the top of a FlatList?",
+  "o": [
+   "`ListHeaderComponent`.",
+   "`ExtraComponent`.",
+   "`InitialComponent`.",
+   "`StickyComponent`."
+  ],
+  "a": 0,
+  "e": [
+   "ListHeaderComponent là prop của FlatList để hiện một phần ở đầu danh sách (cuối là ListFooterComponent).",
+   "Prop này không tồn tại.",
+   "Prop này không tồn tại.",
+   "Prop này không tồn tại; muốn dính đầu dùng stickyHeaderIndices."
+  ],
+  "out": 1
+ },
+ {
+  "n": 112,
+  "ch": 3,
+  "src": [
+   "251.12"
+  ],
+  "q": "Which type of interaction is more common in UI/UX design for mobile devices?",
+  "o": [
+   "Gesture-based interaction.",
+   "Voice-based interaction.",
+   "Physical button interaction.",
+   "Keyboard- and mouse-based interaction."
+  ],
+  "a": 0,
+  "e": [
+   "Điện thoại dùng màn hình cảm ứng: chạm, vuốt, chụm ngón.",
+   "Giọng nói có dùng nhưng không phổ biến bằng.",
+   "Nút vật lý nay chỉ còn vài nút như nguồn, âm lượng.",
+   "Đây là kiểu tương tác của máy tính."
+  ]
+ },
+ {
+  "n": 113,
+  "ch": 3,
+  "src": [
+   "251.18"
+  ],
+  "q": "Which color is commonly used to indicate a disabled action on the user interface?",
+  "o": [
+   "Green.",
+   "Black.",
+   "Gray.",
+   "Red."
+  ],
+  "a": 2,
+  "e": [
+   "Xanh lá thường báo thành công.",
+   "Đen là màu chữ hoặc nền bình thường.",
+   "Màu xám, nhạt là quy ước cho nút không bấm được.",
+   "Đỏ thường báo lỗi hoặc hành động nguy hiểm."
+  ]
+ },
+ {
+  "n": 114,
+  "ch": 3,
+  "src": [
+   "251.26"
+  ],
+  "q": "In mobile UX design, why is the \"pull-to-refresh\" gesture widely used?",
+  "o": [
+   "Because it is easier to program than a \"Refresh\" button.",
+   "Because mobile users are familiar with swiping and expect to refresh content in a natural way.",
+   "Because app stores require this feature for approval.",
+   "Because mobile devices do not support a refresh button."
+  ],
+  "a": 1,
+  "e": [
+   "Vuốt để làm mới khó lập trình hơn nút bấm.",
+   "Cử chỉ vuốt đã quen thuộc, tự nhiên và không chiếm chỗ trên màn hình.",
+   "Cửa hàng không bắt buộc.",
+   "Điện thoại vẫn có nút refresh được."
+  ]
+ },
+ {
+  "n": 115,
+  "ch": 3,
+  "src": [
+   "251.32"
+  ],
+  "q": "Which of the following Hex color codes corresponds to red?",
+  "o": [
+   "#FFFFFF.",
+   "#FF0000.",
+   "#0000FF.",
+   "#00FF00."
+  ],
+  "a": 1,
+  "e": [
+   "Cả ba kênh tối đa là trắng.",
+   "Mã hex theo thứ tự RR GG BB; FF ở cặp đầu nghĩa là đỏ tối đa.",
+   "FF ở cặp cuối là xanh dương.",
+   "FF ở cặp giữa là xanh lá."
+  ],
+  "out": 1
+ },
+ {
+  "n": 116,
+  "ch": 3,
+  "src": [
+   "251.46"
+  ],
+  "q": "What is the default value of the `flexDirection` property in the React Native View component?",
+  "o": [
+   "row.",
+   "auto.",
+   "column.",
+   "horizontal."
+  ],
+  "a": 2,
+  "e": [
+   "row là mặc định của Flexbox trên web.",
+   "Không có giá trị này.",
+   "React Native mặc định xếp theo cột (column), khác với web.",
+   "Không có giá trị này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 117,
+  "ch": 3,
+  "src": [
+   "251.47"
+  ],
+  "q": "In which of the following cases is ScrollView most suitable instead of FlatList?",
+  "o": [
+   "A product list with 20,000 items.",
+   "A feed of many items loaded from an API with infinite scrolling.",
+   "A long registration form with many input fields.",
+   "A timeline list that requires virtualization."
+  ],
+  "a": 2,
+  "e": [
+   "20.000 mục phải dùng FlatList.",
+   "Cuộn vô hạn cần FlatList với onEndReached.",
+   "Form có số phần tử ít và cố định, nên render hết một lần bằng ScrollView là hợp lý.",
+   "Cần virtualization thì phải dùng FlatList."
+  ],
+  "out": 1
+ },
+ {
+  "n": 118,
+  "ch": 3,
+  "src": [
+   "251.50"
+  ],
+  "q": "What is the purpose of following the \"Visual Hierarchy\" principle in UI/UX design?",
+  "o": [
+   "Optimizing GPU rendering speed on mobile devices.",
+   "Easily implementing many impressive effects without conflicts between them.",
+   "Helping users easily notice the most important content.",
+   "Reducing the number of layers in the UI/UX design process."
+  ],
+  "a": 2,
+  "e": [
+   "Không liên quan GPU.",
+   "Nhiều hiệu ứng nổi bật lại phá phân cấp.",
+   "Dùng kích thước, màu, vị trí để mắt nhìn vào phần quan trọng trước.",
+   "Không liên quan số layer khi thiết kế."
+  ]
+ },
+ {
+  "n": 119,
+  "ch": 3,
+  "src": [
+   "251.51",
+   "242.51",
+   "232.51"
+  ],
+  "q": "When designing a mobile application interface, why is it important to use common design conventions?",
+  "o": [
+   "To create a unique and outstanding interface.",
+   "To avoid violating copyright and intellectual property.",
+   "To help users easily become familiar with and use the application.",
+   "To ensure the application complies with app store regulations."
+  ],
+  "a": 2,
+  "e": [
+   "Quy ước chung thì không phải để độc đáo.",
+   "Không phải vấn đề bản quyền.",
+   "Dùng mẫu quen thuộc thì người dùng không phải học lại cách dùng.",
+   "Không phải mục đích chính."
+  ]
+ },
+ {
+  "n": 120,
+  "ch": 3,
+  "src": [
+   "251.52"
+  ],
+  "q": "When the user opens a form screen, the virtual keyboard appears and covers part of the interface. How should the application handle this to optimize interaction?",
+  "o": [
+   "Lock the virtual keyboard so that users do not type incorrectly.",
+   "Automatically push the form content up so that it is not covered.",
+   "Split the screen into several steps so that the form is no longer covered by the keyboard.",
+   "Shrink the entire layout into a mini-mode."
+  ],
+  "a": 1,
+  "e": [
+   "Khóa bàn phím thì không nhập được.",
+   "Đẩy nội dung lên (KeyboardAvoidingView trong RN) để ô đang nhập luôn thấy được.",
+   "Chia bước không giải quyết việc bị che.",
+   "Thu nhỏ làm khó đọc, khó bấm."
+  ]
+ },
+ {
+  "n": 121,
+  "ch": 3,
+  "src": [
+   "251.57"
+  ],
+  "q": "In mobile application design, which of the following is NOT a reason to use a hamburger menu instead of bottom navigation?",
+  "o": [
+   "When the application has only 1 or 2 important screens.",
+   "When many features need to be displayed but there is not enough space.",
+   "When there are 3 to 5 main functions that need quick access.",
+   "When the most minimal interface possible is desired."
+  ],
+  "a": 2,
+  "e": [
+   "Ít màn hình chính thì không cần thanh dưới.",
+   "Nhiều mục, thiếu chỗ là lý do dùng hamburger.",
+   "Có 3 đến 5 chức năng chính cần truy cập nhanh thì nên dùng bottom navigation.",
+   "Muốn gọn tối đa là lý do dùng hamburger."
+  ]
+ },
+ {
+  "n": 122,
+  "ch": 3,
+  "src": [
+   "251.58"
+  ],
+  "q": "Which of the following choices is the most suitable for a search interface on a mobile device?",
+  "o": [
+   "Move the filters into a modal or bottom sheet.",
+   "Show all detailed filters on the same screen, as on Desktop.",
+   "Automatically fill in all search information using AI.",
+   "Force the user to rotate the screen to landscape to have more space."
+  ],
+  "a": 0,
+  "e": [
+   "Màn hình nhỏ nên giấu bộ lọc vào modal hoặc bottom sheet, cần mới mở.",
+   "Nhồi hết như desktop sẽ rất chật.",
+   "AI không biết chắc người dùng muốn tìm gì.",
+   "Ép xoay màn hình gây khó chịu."
+  ]
+ },
+ {
+  "n": 123,
+  "ch": 3,
+  "src": [
+   "251.65"
+  ],
+  "q": "Why do mobile interfaces usually limit the display of multiple windows as on a PC?",
+  "o": [
+   "Because the operating system does not allow more than one application to be open.",
+   "Because the graphics chip of a mobile device cannot render multiple windows.",
+   "Because of the limited screen size, which makes it hard to follow multiple pieces of content in parallel.",
+   "Because multitasking is considered a bad practice in mobile UX design."
+  ],
+  "a": 2,
+  "e": [
+   "Hệ điều hành vẫn cho mở nhiều app, có cả split view.",
+   "Chip hiện nay đủ sức.",
+   "Màn hình nhỏ, chia nhiều cửa sổ thì rất khó theo dõi.",
+   "Đa nhiệm không phải bad practice, chỉ là thiếu chỗ."
+  ]
+ },
+ {
+  "n": 124,
+  "ch": 3,
+  "src": [
+   "242.12",
+   "231.53"
+  ],
+  "q": "Which type of interaction is more common in UI/UX design for mobile devices?",
+  "o": [
+   "Gesture-based interaction.",
+   "Voice-based interaction.",
+   "Physical button interaction.",
+   "Keyboard-based interaction."
+  ],
+  "a": 0,
+  "e": [
+   "Màn hình cảm ứng nên chạm, vuốt là chính.",
+   "Ít phổ biến hơn.",
+   "Chỉ còn vài nút vật lý.",
+   "Bàn phím ảo chỉ dùng khi nhập chữ."
+  ]
+ },
+ {
+  "n": 125,
+  "ch": 3,
+  "src": [
+   "242.18"
+  ],
+  "q": "Which color on the interface does the Hex color code #FFFFFF correspond to?",
+  "o": [
+   "White.",
+   "Black.",
+   "Blue.",
+   "Red."
+  ],
+  "a": 0,
+  "e": [
+   "FF ở cả ba kênh R, G, B là trắng.",
+   "Đen là #000000.",
+   "Xanh dương là #0000FF.",
+   "Đỏ là #FF0000."
+  ],
+  "out": 1
+ },
+ {
+  "n": 126,
+  "ch": 3,
+  "src": [
+   "242.22",
+   "231.13"
+  ],
+  "q": "Which user interface design principle is emphasized more in mobile applications than in desktop applications?",
+  "o": [
+   "Scalability to different screen sizes.",
+   "Customizability of interface elements.",
+   "Consistency in branding and visual elements.",
+   "Integration with external and peripheral devices."
+  ],
+  "a": 0,
+  "e": [
+   "Điện thoại có rất nhiều kích thước màn hình nên giao diện phải co giãn tốt.",
+   "Tùy biến giao diện phổ biến hơn ở desktop.",
+   "Quan trọng như nhau ở cả hai.",
+   "Thiết bị ngoại vi gắn với desktop nhiều hơn."
+  ]
+ },
+ {
+  "n": 127,
+  "ch": 3,
+  "src": [
+   "242.27"
+  ],
+  "q": "Which of the following color representations allows the transparency of an object to be adjusted?",
+  "o": [
+   "Hex.",
+   "Hex with an Alpha channel.",
+   "HSL.",
+   "Named Colors."
+  ],
+  "a": 1,
+  "e": [
+   "Hex 6 số không có độ trong suốt.",
+   "Thêm hai chữ số alpha: #RRGGBBAA, ví dụ #FF000080 là đỏ trong suốt một nửa.",
+   "Phải là HSLA mới có alpha.",
+   "Tên màu như \"red\" luôn đục."
+  ],
+  "out": 1
+ },
+ {
+  "n": 128,
+  "ch": 3,
+  "src": [
+   "242.28"
+  ],
+  "q": "Which of the following Hex color codes corresponds to red?",
+  "o": [
+   "#FFFFFF.",
+   "#00FF00.",
+   "#FF0000.",
+   "#00FFFF."
+  ],
+  "a": 2,
+  "e": [
+   "Trắng.",
+   "Xanh lá.",
+   "FF ở cặp đầu là đỏ.",
+   "Xanh lơ (cyan)."
+  ],
+  "out": 1
+ },
+ {
+  "n": 129,
+  "ch": 3,
+  "src": [
+   "242.30"
+  ],
+  "q": "Why do some applications not require users to log in before using their features?",
+  "o": [
+   "To reduce the load on the authentication server.",
+   "To reduce the time before users start experiencing the application.",
+   "To increase the security of user data.",
+   "To avoid storing user information on the device."
+  ],
+  "a": 1,
+  "e": [
+   "Không phải mục đích UX chính.",
+   "Cho vào dùng ngay giúp người mới trải nghiệm nhanh, đỡ bỏ app ở màn hình đăng nhập.",
+   "Không đăng nhập không làm tăng bảo mật.",
+   "Vẫn có thể lưu dữ liệu trên máy."
+  ]
+ },
+ {
+  "n": 130,
+  "ch": 3,
+  "src": [
+   "242.44",
+   "231.36"
+  ],
+  "q": "Which React Native component is used to allow characters to be entered from the keyboard?",
+  "o": [
+   "Input.",
+   "ListText.",
+   "TextInput.",
+   "KeyboardInput."
+  ],
+  "a": 2,
+  "e": [
+   "Input là thẻ của web.",
+   "Không tồn tại.",
+   "TextInput là component nhập chữ có sẵn của React Native.",
+   "Không tồn tại."
+  ],
+  "out": 1
+ },
+ {
+  "n": 131,
+  "ch": 3,
+  "src": [
+   "242.52"
+  ],
+  "q": "When shopping online, after the customer presses the \"Checkout\" button, the application shows a new screen asking for payment information. Which interface design principle does this illustrate?",
+  "o": [
+   "Minimize input data.",
+   "Arrange things in order.",
+   "Split tasks into smaller steps.",
+   "Emphasize important actions."
+  ],
+  "a": 2,
+  "e": [
+   "Màn hình mới vẫn yêu cầu nhập.",
+   "Không nói về thứ tự sắp xếp.",
+   "Tách bước thanh toán sang màn hình riêng là chia nhỏ tác vụ.",
+   "Không nói về làm nổi bật nút."
+  ]
+ },
+ {
+  "n": 132,
+  "ch": 3,
+  "src": [
+   "242.65"
+  ],
+  "q": "In mobile application interfaces, which technique is usually prioritized to suit small screens?",
+  "o": [
+   "Interface partitioning and multitasking.",
+   "Prioritizing text over images.",
+   "Using many buttons on the screen.",
+   "Displaying only basic information fields."
+  ],
+  "a": 3,
+  "e": [
+   "Chia vùng làm càng chật.",
+   "Nhiều chữ khó đọc trên màn hình nhỏ.",
+   "Nhiều nút gây rối, dễ bấm nhầm.",
+   "Chỗ ít nên chỉ hiện thông tin chính, chi tiết để màn hình sau."
+  ]
+ },
+ {
+  "n": 133,
+  "ch": 3,
+  "src": [
+   "242.68",
+   "231.33"
+  ],
+  "q": "Which of the following factors needs to be considered when designing the user experience (UX) of a mobile application?",
+  "o": [
+   "The cost of buying the device.",
+   "The status of Internet access.",
+   "The processing power of the device.",
+   "The number of available sensors."
+  ],
+  "a": 1,
+  "e": [
+   "Giá máy không phải yếu tố thiết kế.",
+   "Mạng có thể yếu hoặc mất, UX phải tính đến loading, lỗi, offline.",
+   "Thuộc về tối ưu kỹ thuật hơn.",
+   "Ít ảnh hưởng UX chung."
+  ]
+ },
+ {
+  "n": 134,
+  "ch": 3,
+  "src": [
+   "242.70",
+   "231.12"
+  ],
+  "q": "How is data entry usually performed on mobile devices?",
+  "o": [
+   "Numeric keypad.",
+   "Trackpad.",
+   "Physical buttons.",
+   "Virtual keyboard."
+  ],
+  "a": 3,
+  "e": [
+   "Chỉ là một kiểu của bàn phím ảo.",
+   "Có ở laptop.",
+   "Gần như không còn dùng để nhập chữ.",
+   "Điện thoại hiện bàn phím ảo trên màn hình khi nhập."
+  ]
+ },
+ {
+  "n": 135,
+  "ch": 3,
+  "src": [
+   "232.4"
+  ],
+  "q": "In React Native, how should TextInput be configured to hide sensitive characters such as passwords?",
+  "o": [
+   "`secureTextEntry = {true}`.",
+   "`type = \"password\"`.",
+   "`keyboardType = \"password\"`.",
+   "`contentBlur = {true}`."
+  ],
+  "a": 0,
+  "e": [
+   "secureTextEntry={true} biến ký tự thành dấu chấm.",
+   "Đây là cách của HTML.",
+   "keyboardType không có giá trị này, và chỉ đổi loại bàn phím.",
+   "Prop này không tồn tại."
+  ],
+  "out": 1
+ },
+ {
+  "n": 136,
+  "ch": 3,
+  "src": [
+   "232.12"
+  ],
+  "q": "Which type of interaction is more common in UI/UX design for computers?",
+  "o": [
+   "Gesture-based interaction.",
+   "Voice-based interaction.",
+   "Physical button interaction.",
+   "Keyboard- and mouse-based interaction."
+  ],
+  "a": 3,
+  "e": [
+   "Phổ biến trên di động.",
+   "Ít dùng.",
+   "Quá chung, không phải kiểu tương tác chính.",
+   "Máy tính dùng chuột và bàn phím là chính."
+  ]
+ },
+ {
+  "n": 137,
+  "ch": 3,
+  "src": [
+   "232.18"
+  ],
+  "q": "Which color on the interface does the Hex color code #000000 correspond to?",
+  "o": [
+   "White.",
+   "Black.",
+   "Blue.",
+   "Red."
+  ],
+  "a": 1,
+  "e": [
+   "Trắng là #FFFFFF.",
+   "00 ở cả ba kênh là không có ánh sáng, tức đen.",
+   "Xanh dương là #0000FF.",
+   "Đỏ là #FF0000."
+  ],
+  "out": 1
+ },
+ {
+  "n": 138,
+  "ch": 3,
+  "src": [
+   "232.22",
+   "231.20"
+  ],
+  "q": "How do mobile devices and wearable devices differ in user input methods?",
+  "o": [
+   "Wearable devices rely mainly on voice input.",
+   "Mobile devices rely mainly on touch input.",
+   "Both mobile and wearable devices rely mainly on physical buttons.",
+   "Mobile and wearable devices use the same input method."
+  ],
+  "a": 1,
+  "e": [
+   "Đồng hồ dùng kết hợp chạm, nút xoay, cảm biến, không chủ yếu là giọng nói.",
+   "Điện thoại nhập chủ yếu bằng cảm ứng.",
+   "Không còn chủ yếu dùng nút.",
+   "Hai loại có cách nhập khác nhau."
+  ],
+  "out": 1
+ },
+ {
+  "n": 139,
+  "ch": 3,
+  "src": [
+   "232.23",
+   "231.10"
+  ],
+  "q": "Which aspect of mobile UI/UX design focuses on maximizing support for all users?",
+  "o": [
+   "Building a common Design System for the application.",
+   "Defining metrics to evaluate application performance.",
+   "Studying the user's Experience Map on the application.",
+   "Ensuring compliance with guidelines for people with disabilities."
+  ],
+  "a": 3,
+  "e": [
+   "Design System để nhất quán.",
+   "Để đo lường.",
+   "Để hiểu cảm xúc, hành trình người dùng.",
+   "Accessibility: làm app dùng được cho cả người khuyết tật, tức mọi người."
+  ]
+ },
+ {
+  "n": 140,
+  "ch": 3,
+  "src": [
+   "232.26",
+   "231.26"
+  ],
+  "q": "Showing only the main information and hiding secondary information belongs to which of the following mobile interface design guidelines?",
+  "o": [
+   "Introduce the application's features on first use.",
+   "Remove everything unnecessary from the application design.",
+   "Minimize the input data required from users.",
+   "Split tasks into several steps."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là onboarding.",
+   "Ẩn bớt thứ phụ là decluttering, dọn giao diện.",
+   "Nói về việc nhập liệu.",
+   "Nói về chia bước."
+  ]
+ },
+ {
+  "n": 141,
+  "ch": 3,
+  "src": [
+   "232.30",
+   "231.27"
+  ],
+  "q": "Which of the following tasks should be split into several steps when implemented in a mobile application?",
+  "o": [
+   "Checking the latest notifications.",
+   "Editing account information.",
+   "Calculating the total cost of an order.",
+   "Creating a business (company) profile."
+  ],
+  "a": 3,
+  "e": [
+   "Chỉ xem, một bước là đủ.",
+   "Thường chỉ sửa vài trường.",
+   "Hệ thống tự tính.",
+   "Hồ sơ doanh nghiệp có nhiều trường nên chia bước cho đỡ ngợp."
+  ]
+ },
+ {
+  "n": 142,
+  "ch": 3,
+  "src": [
+   "232.31",
+   "221.22"
+  ],
+  "q": "Which is the basic component for building layouts in React Native?",
+  "o": [
+   "View.",
+   "Div.",
+   "FlexBox.",
+   "Container."
+  ],
+  "a": 0,
+  "e": [
+   "View là khối chứa cơ bản để bố trí giao diện, giống div của web.",
+   "Div là của HTML.",
+   "Flexbox là cơ chế bố cục, không phải component.",
+   "Không có component này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 143,
+  "ch": 3,
+  "src": [
+   "232.32"
+  ],
+  "q": "Which of the following Hex color codes corresponds to green?",
+  "o": [
+   "#FFFFFF.",
+   "#00FF00.",
+   "#FF0000.",
+   "#00FFFF."
+  ],
+  "a": 1,
+  "e": [
+   "Trắng.",
+   "FF ở cặp giữa (G) là xanh lá.",
+   "Đỏ.",
+   "Xanh lơ (cyan)."
+  ],
+  "out": 1
+ },
+ {
+  "n": 144,
+  "ch": 3,
+  "src": [
+   "232.34"
+  ],
+  "q": "Why do some applications not require users to log in before using their features?",
+  "o": [
+   "To protect privacy by not collecting user data.",
+   "Some features can be used without being tied to the user's authentication information.",
+   "To reduce the application's complexity, since no token needs to be checked after start-up.",
+   "To increase the likelihood that users register for paid plans in the application."
+  ],
+  "a": 1,
+  "e": [
+   "Không đăng nhập vẫn có thể bị thu thập dữ liệu.",
+   "Xem tin, xem sản phẩm thì không cần biết bạn là ai.",
+   "Không phải lý do chính về trải nghiệm.",
+   "Không trực tiếp tăng gói trả phí."
+  ]
+ },
+ {
+  "n": 145,
+  "ch": 3,
+  "src": [
+   "232.65"
+  ],
+  "q": "In mobile application interfaces, which technique is usually prioritized to suit small screens?",
+  "o": [
+   "Interface partitioning and multitasking.",
+   "Prioritizing text over images.",
+   "Using few buttons on the screen.",
+   "Displaying information fields in detail."
+  ],
+  "a": 2,
+  "e": [
+   "Chia vùng càng chật.",
+   "Nhiều chữ khó đọc.",
+   "Ít nút thì đỡ rối, đỡ bấm nhầm trên màn hình nhỏ.",
+   "Hiện chi tiết gây quá tải."
+  ]
+ },
+ {
+  "n": 146,
+  "ch": 3,
+  "src": [
+   "232.68"
+  ],
+  "q": "Which of the following factors needs to be considered when designing the user experience (UX) of a mobile application?",
+  "o": [
+   "The cost of the mobile device.",
+   "The processing power of the device.",
+   "Network access capability.",
+   "The number of available sensors."
+  ],
+  "a": 2,
+  "e": [
+   "Không phải yếu tố thiết kế.",
+   "Thuộc tối ưu kỹ thuật hơn.",
+   "Mạng chập chờn nên UX phải tính đến loading và offline.",
+   "Ít ảnh hưởng UX chung."
+  ]
+ },
+ {
+  "n": 147,
+  "ch": 3,
+  "src": [
+   "232.75"
+  ],
+  "q": "Which is the basic component for displaying a processing (loading) state in React Native?",
+  "o": [
+   "LoadingIndicator.",
+   "ActivityIndicator.",
+   "Spinner.",
+   "Circular."
+  ],
+  "a": 1,
+  "e": [
+   "Không có sẵn.",
+   "ActivityIndicator là vòng xoay loading có sẵn của RN.",
+   "Không có sẵn trong RN.",
+   "Không có sẵn."
+  ],
+  "out": 1
+ },
+ {
+  "n": 148,
+  "ch": 3,
+  "src": [
+   "222.7"
+  ],
+  "q": "What is the interface of applications on mobile devices usually optimized for?",
+  "o": [
+   "Small screens and keyboards.",
+   "Large screens and keyboards.",
+   "Large screens and touch.",
+   "Small screens and touch."
+  ],
+  "a": 3,
+  "e": [
+   "Không dùng bàn phím vật lý.",
+   "Là máy tính.",
+   "Màn hình điện thoại không lớn.",
+   "Điện thoại có màn hình nhỏ và dùng cảm ứng."
+  ]
+ },
+ {
+  "n": 149,
+  "ch": 3,
+  "src": [
+   "222.8"
+  ],
+  "q": "On mobile devices, what usually replaces the navigation keys?",
+  "o": [
+   "A numeric keypad.",
+   "A trackpad.",
+   "A fingerprint sensor.",
+   "A touch screen."
+  ],
+  "a": 3,
+  "e": [
+   "Dùng để nhập số.",
+   "Có ở laptop.",
+   "Dùng để xác thực.",
+   "Chạm, vuốt thay cho phím mũi tên."
+  ]
+ },
+ {
+  "n": 150,
+  "ch": 3,
+  "src": [
+   "222.9"
+  ],
+  "q": "What makes application interfaces for computers different from interfaces on mobile devices?",
+  "o": [
+   "Larger buttons and icons.",
+   "Access to a numeric keypad.",
+   "More information displayed on one screen.",
+   "All of the above."
+  ],
+  "a": 3,
+  "e": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Cả ba ý đều là khác biệt, theo key đề."
+  ]
+ },
+ {
+  "n": 151,
+  "ch": 3,
+  "src": [
+   "222.10"
+  ],
+  "q": "Which functions do desktop application interfaces usually provide that mobile interfaces do not?",
+  "o": [
+   "Drag and drop.",
+   "Multitasking windows.",
+   "Multi-touch interaction.",
+   "Keyboard shortcuts."
+  ],
+  "a": 3,
+  "e": [
+   "Di động cũng kéo thả được.",
+   "Di động có split view, dù hạn chế.",
+   "Đa điểm là thế mạnh của di động.",
+   "Phím tắt như Ctrl+C cần bàn phím vật lý."
+  ]
+ },
+ {
+  "n": 152,
+  "ch": 3,
+  "src": [
+   "222.12"
+  ],
+  "q": "Which of the following factors needs to be considered when designing the user interface (UI) of a mobile application?",
+  "o": [
+   "Screen size and display resolution.",
+   "Internet access speed.",
+   "The processing power of the device.",
+   "The number of available sensors."
+  ],
+  "a": 0,
+  "e": [
+   "UI phải vừa và rõ trên nhiều kích thước, độ phân giải.",
+   "Ảnh hưởng UX hơn là UI.",
+   "Là vấn đề hiệu năng.",
+   "Không quyết định bố cục."
+  ]
+ },
+ {
+  "n": 153,
+  "ch": 3,
+  "src": [
+   "222.22"
+  ],
+  "q": "Which is the basic component for shaping the interface in React Native?",
+  "o": [
+   "Container.",
+   "TouchableOpacity.",
+   "Div.",
+   "View."
+  ],
+  "a": 3,
+  "e": [
+   "Không có component này.",
+   "Để tạo vùng bấm.",
+   "Là của HTML.",
+   "View là khối cơ bản để dựng giao diện."
+  ],
+  "out": 1
+ },
+ {
+  "n": 154,
+  "ch": 3,
+  "src": [
+   "222.29"
+  ],
+  "q": "How can style properties be defined for components in React Native?",
+  "o": [
+   "Inline style using the `style` prop.",
+   "Using a separate external CSS file.",
+   "Defining and using CSS classes as in a Web application.",
+   "Using CSS preprocessors such as SASS or LESS."
+  ],
+  "a": 0,
+  "e": [
+   "Truyền style qua prop style, viết trực tiếp hoặc dùng StyleSheet.",
+   "RN không đọc file CSS.",
+   "RN không có class CSS mặc định.",
+   "Không hỗ trợ mặc định."
+  ],
+  "out": 1
+ },
+ {
+  "n": 155,
+  "ch": 3,
+  "src": [
+   "222.31"
+  ],
+  "q": "Can View components be nested inside each other in React Native?",
+  "o": [
+   "Yes. There is no limit on the number of nesting levels.",
+   "No. View components can have at most one level of nesting.",
+   "Yes. But this is not recommended because of application performance issues.",
+   "No. View components can only be nested inside other components."
+  ],
+  "a": 0,
+  "e": [
+   "View lồng nhau bao nhiêu cấp cũng được.",
+   "Không có giới hạn một cấp.",
+   "Lồng quá sâu có ảnh hưởng hiệu năng, nhưng key đề chọn A.",
+   "View lồng trong View bình thường."
+  ],
+  "out": 1
+ },
+ {
+  "n": 156,
+  "ch": 3,
+  "src": [
+   "222.36"
+  ],
+  "q": "Which React Native component is used to display a scrollable list of objects?",
+  "o": [
+   "ScrollView.",
+   "ListView.",
+   "FlatList.",
+   "Information Components."
+  ],
+  "a": 2,
+  "e": [
+   "Cuộn được nhưng render hết, không chuyên cho danh sách.",
+   "Đã bị bỏ.",
+   "FlatList hiện danh sách cuộn, chỉ render phần đang thấy.",
+   "Không phải component."
+  ],
+  "out": 1
+ },
+ {
+  "n": 157,
+  "ch": 3,
+  "src": [
+   "222.37"
+  ],
+  "q": "Removing unnecessary fields during account registration belongs to which of the following mobile interface design guidelines?",
+  "o": [
+   "Introduce the application's features on first use.",
+   "Remove everything unnecessary from the application design.",
+   "Minimize the input data required from users.",
+   "Split tasks into several steps."
+  ],
+  "a": 2,
+  "e": [
+   "Là onboarding.",
+   "Dễ nhầm, nhưng ở đây nói riêng về trường nhập liệu.",
+   "Bỏ trường thừa để người dùng nhập ít hơn.",
+   "Là chia bước."
+  ]
+ },
+ {
+  "n": 158,
+  "ch": 3,
+  "src": [
+   "222.42"
+  ],
+  "q": "Which design techniques have been used in the interface below?",
+  "o": [
+   "1 and 2.",
+   "1 and 3.",
+   "2 and 4.",
+   "All of the above."
+  ],
+  "a": 2,
+  "e": [
+   "Thiếu giảm nhập liệu, là điểm chính của màn hình này.",
+   "Mọi thứ nằm trên một màn hình, không chia bước.",
+   "Nút Apple Pay/Google Pay nổi bật (nhấn mạnh); quét thẻ và thanh toán nhanh giúp nhập ít hơn.",
+   "Không có chia bước."
+  ],
+  "s": [
+   "Decluttering.",
+   "Emphasizing important information.",
+   "Splitting the process into smaller steps.",
+   "Minimizing user input."
+  ],
+  "img": "img/hk222-q42.png"
+ },
+ {
+  "n": 159,
+  "ch": 3,
+  "src": [
+   "222.46"
+  ],
+  "q": "What makes a mobile application interface easier for users to use?",
+  "o": [
+   "Providing a lot of information on one screen.",
+   "Using a mouse and keyboard for interaction.",
+   "A large display size.",
+   "A simple and intuitive interactive interface."
+  ],
+  "a": 3,
+  "e": [
+   "Quá nhiều thông tin gây rối.",
+   "Là của máy tính.",
+   "Màn hình di động vốn nhỏ.",
+   "Đơn giản, trực quan thì dùng được ngay."
+  ]
+ },
+ {
+  "n": 160,
+  "ch": 3,
+  "src": [
+   "222.47"
+  ],
+  "q": "What is the name of the interface component below?",
+  "o": [
+   "Toggle.",
+   "Checker.",
+   "Swiper.",
+   "Check Box."
+  ],
+  "a": 0,
+  "e": [
+   "Công tắc gạt bật/tắt là Toggle (Switch).",
+   "Không phải tên component.",
+   "Swiper là khung vuốt ngang các slide.",
+   "Check Box là ô vuông có dấu tích."
+  ],
+  "img": "img/hk222-q47.png"
+ },
+ {
+  "n": 161,
+  "ch": 3,
+  "src": [
+   "222.58"
+  ],
+  "q": "Which of the following tasks should be split into several steps when implemented in a mobile application?",
+  "o": [
+   "Order payment.",
+   "Account registration.",
+   "Account logout.",
+   "Product list search."
+  ],
+  "a": 0,
+  "e": [
+   "Thanh toán gồm địa chỉ, cách trả, xác nhận nên cần chia bước.",
+   "Nên giữ ngắn gọn, theo key đề.",
+   "Chỉ một nút.",
+   "Chỉ một ô tìm."
+  ]
+ },
+ {
+  "n": 162,
+  "ch": 3,
+  "src": [
+   "221.7"
+  ],
+  "q": "What is the major difference between designing interfaces for computer applications and for mobile applications?",
+  "o": [
+   "The number of screens.",
+   "The screen ratio.",
+   "The interface-building process.",
+   "All of the above are wrong."
+  ],
+  "a": 3,
+  "e": [
+   "Không phải khác biệt bản chất.",
+   "Có khác nhưng key đề không chọn.",
+   "Quy trình thiết kế giống nhau.",
+   "Theo key đề: cả ba ý không phải khác biệt lớn; khác biệt chính là cách tương tác và ngữ cảnh dùng."
+  ]
+ },
+ {
+  "n": 163,
+  "ch": 3,
+  "src": [
+   "221.8"
+  ],
+  "q": "What is the purpose of the principle of splitting a task into several steps?",
+  "o": [
+   "To ensure the accuracy of tasks related to important data.",
+   "To help reduce feature implementation time.",
+   "To help users complete tasks quickly.",
+   "All of the above."
+  ],
+  "a": 0,
+  "e": [
+   "Theo key đề: chia bước giúp kiểm tra từng phần, dữ liệu quan trọng ít sai.",
+   "Làm nhiều màn hình còn tốn công hơn.",
+   "Nhiều bước không hẳn nhanh hơn.",
+   "Sai vì B và C không đúng."
+  ]
+ },
+ {
+  "n": 164,
+  "ch": 3,
+  "src": [
+   "221.9"
+  ],
+  "q": "For which of the following types of data can a customized keyboard be used on mobile devices?",
+  "o": [
+   "Text data.",
+   "Email data.",
+   "Image data.",
+   "List data."
+  ],
+  "a": 1,
+  "e": [
+   "Văn bản dùng bàn phím thường.",
+   "Bàn phím email có sẵn phím @ và dấu chấm.",
+   "Hình ảnh không gõ phím.",
+   "Danh sách thì chọn, không gõ."
+  ]
+ },
+ {
+  "n": 165,
+  "ch": 3,
+  "src": [
+   "221.10"
+  ],
+  "q": "What is the difference between user interaction with desktop applications and with mobile applications?",
+  "o": [
+   "Touch operations.",
+   "Response speed.",
+   "Display capability.",
+   "Physical feedback."
+  ],
+  "a": 3,
+  "e": [
+   "Máy tính cũng có màn hình cảm ứng.",
+   "Không phải khác biệt bản chất.",
+   "Không thuộc về tương tác.",
+   "Theo key đề: phím, chuột có cảm giác bấm thật; màn hình cảm ứng thì không, phải nhờ rung."
+  ]
+ },
+ {
+  "n": 166,
+  "ch": 3,
+  "src": [
+   "221.11"
+  ],
+  "q": "Which of the following events needs special attention when designing the UI/UX of a mobile application?",
+  "o": [
+   "Unstable network connection.",
+   "Data that has not been downloaded yet.",
+   "The first installation of the application.",
+   "All of the above."
+  ],
+  "a": 0,
+  "e": [
+   "Theo key đề: di động hay mất mạng nên phải xử lý riêng.",
+   "Cũng cần xử lý (loading, empty state).",
+   "Cũng cần xử lý (onboarding).",
+   "Hợp lý hơn trên thực tế, nhưng key đề chọn A."
+  ]
+ },
+ {
+  "n": 167,
+  "ch": 3,
+  "src": [
+   "221.13"
+  ],
+  "q": "What is the advantage of displaying icons with vector fonts over image files (jpeg/png)?",
+  "o": [
+   "A rich quantity.",
+   "Quick installation.",
+   "Consistency within the application.",
+   "Fast display speed."
+  ],
+  "a": 3,
+  "e": [
+   "Ảnh cũng phong phú.",
+   "Không phải ưu điểm chính.",
+   "Ảnh cũng đồng bộ được nếu thiết kế tốt.",
+   "Theo key đề: font vector nhẹ, nạp một lần nên hiện nhanh."
+  ]
+ },
+ {
+  "n": 168,
+  "ch": 3,
+  "src": [
+   "221.29"
+  ],
+  "q": "What advantage does displaying a list with paging have over infinite scrolling?",
+  "o": [
+   "Better application performance.",
+   "A more intuitive user experience.",
+   "More objects can be displayed.",
+   "Quick data search and filtering."
+  ],
+  "a": 0,
+  "e": [
+   "Mỗi lần chỉ tải một trang nên nhẹ bộ nhớ hơn.",
+   "Cuộn vô hạn mượt và tự nhiên hơn.",
+   "Cuộn vô hạn hiện được nhiều hơn.",
+   "Tìm và lọc là chức năng khác."
+  ]
+ },
+ {
+  "n": 169,
+  "ch": 3,
+  "src": [
+   "221.36"
+  ],
+  "q": "How can the CheckBox interface object be classified?",
+  "o": [
+   "Navigation Components.",
+   "Containers.",
+   "Input Controls.",
+   "Information Components."
+  ],
+  "a": 2,
+  "e": [
+   "Như tab, menu.",
+   "Như card, accordion.",
+   "CheckBox nhận lựa chọn của người dùng nên là Input Control.",
+   "Như thông báo, thanh tiến trình."
+  ]
+ },
+ {
+  "n": 170,
+  "ch": 3,
+  "src": [
+   "221.37"
+  ],
+  "q": "What problem does an Onboarding screen help solve?",
+  "o": [
+   "Helping users grasp the core features of the application.",
+   "Reducing the content users need to process when performing tasks.",
+   "Increasing the rate of new users installing the application from the store.",
+   "Increasing the application's processing speed for tabular data."
+  ],
+  "a": 0,
+  "e": [
+   "Onboarding giới thiệu nhanh tính năng chính cho người mới.",
+   "Là chia bước hoặc decluttering.",
+   "Onboarding chỉ thấy sau khi đã cài.",
+   "Không liên quan hiệu năng."
+  ]
+ },
+ {
+  "n": 171,
+  "ch": 3,
+  "src": [
+   "221.42"
+  ],
+  "q": "Which design techniques have been used in the interface below?",
+  "o": [
+   "1 and 2.",
+   "1 and 3.",
+   "2 and 4.",
+   "All of the above."
+  ],
+  "a": 0,
+  "e": [
+   "Màn hình gọn, tỉ số in to ở giữa: tối giản và nhấn mạnh.",
+   "Không có chia bước.",
+   "Không có phần nhập liệu.",
+   "Không có chia bước và nhập liệu."
+  ],
+  "s": [
+   "Decluttering.",
+   "Emphasizing important information.",
+   "Splitting the process into smaller steps.",
+   "Minimizing user input."
+  ],
+  "img": "img/hk221-q42.png"
+ },
+ {
+  "n": 172,
+  "ch": 3,
+  "src": [
+   "221.47"
+  ],
+  "q": "What is the name of the interface component below?",
+  "o": [
+   "Calendar View.",
+   "Date Picker.",
+   "Date View.",
+   "Date Selector."
+  ],
+  "a": 1,
+  "e": [
+   "Calendar View chỉ để xem lịch.",
+   "Bấm vào ô rồi hiện lịch để chọn ngày là Date Picker.",
+   "Không phải tên chuẩn.",
+   "Không phải tên chuẩn."
+  ],
+  "img": "img/hk221-q47.png"
+ },
+ {
+  "n": 173,
+  "ch": 3,
+  "src": [
+   "221.58"
+  ],
+  "q": "Which of the following information should we suggest to users when they enter data on mobile devices?",
+  "o": [
+   "Delivery address.",
+   "Date of birth.",
+   "Delivery content.",
+   "Full name of the recipient."
+  ],
+  "a": 0,
+  "e": [
+   "Địa chỉ dài, dễ gõ sai; gợi ý từ bản đồ hoặc địa chỉ cũ rất tiện.",
+   "Nên dùng Date Picker.",
+   "Mỗi đơn mỗi khác.",
+   "Ngắn, tự gõ nhanh."
+  ]
+ },
+ {
+  "n": 174,
+  "ch": 3,
+  "src": [
+   "231.15"
+  ],
+  "q": "Which is the basic component for displaying characters in React Native?",
+  "o": [
+   "Label.",
+   "View.",
+   "TextView.",
+   "Text."
+  ],
+  "a": 3,
+  "e": [
+   "Không có sẵn trong RN.",
+   "View là khối chứa, đặt chữ trực tiếp sẽ lỗi.",
+   "Là của Android native.",
+   "Trong RN mọi chữ phải nằm trong component Text."
+  ],
+  "out": 1,
+  "guess": 1
+ },
+ {
+  "n": 175,
+  "ch": 3,
+  "src": [
+   "231.43"
+  ],
+  "q": "Can ScrollView components be nested inside each other in React Native?",
+  "o": [
+   "Yes. There is no limit on the number of nesting levels.",
+   "No. ScrollView components can have at most one level of nesting.",
+   "Yes. But this is not recommended because of application performance issues.",
+   "No. ScrollView components can only be nested inside other components."
+  ],
+  "a": 2,
+  "e": [
+   "Không nên lồng thoải mái.",
+   "Không có giới hạn một cấp.",
+   "Lồng được, nhưng dễ xung đột cuộn và chậm.",
+   "Lồng trong ScrollView khác vẫn được."
+  ],
+  "out": 1,
+  "guess": 1
+ },
+ {
+  "n": 176,
+  "ch": 3,
+  "src": [
+   "231.44"
+  ],
+  "q": "Which design techniques have been used in the interface below?",
+  "o": [
+   "1 and 2.",
+   "1 and 3.",
+   "All of the above.",
+   "2 and 4."
+  ],
+  "a": 2,
+  "e": [
+   "Thiếu chia bước và giảm nhập liệu.",
+   "Thiếu nhấn mạnh và giảm nhập liệu.",
+   "Giao diện gọn, nút và tổng tiền nổi bật, tách bước xác nhận, thẻ và địa chỉ đã lưu sẵn: có cả bốn.",
+   "Thiếu tối giản và chia bước."
+  ],
+  "guess": 1,
+  "s": [
+   "Decluttering.",
+   "Emphasizing important information.",
+   "Splitting the process into smaller steps.",
+   "Minimizing user input."
+  ],
+  "img": "img/hk231-q44.png"
+ },
+ {
+  "n": 177,
+  "ch": 3,
+  "src": [
+   "231.48"
+  ],
+  "q": "What is the name of the interface component below?",
+  "o": [
+   "Check List.",
+   "Radio Button.",
+   "Toggle.",
+   "Check Box."
+  ],
+  "a": 1,
+  "e": [
+   "Không phải tên component chuẩn.",
+   "Nút tròn, chỉ chọn một trong nhiều lựa chọn.",
+   "Là công tắc gạt.",
+   "Ô vuông, chọn được nhiều."
+  ],
+  "guess": 1,
+  "img": "img/hk231-q48.png"
+ },
+ {
+  "n": 178,
+  "ch": 3,
+  "src": [
+   "231.50"
+  ],
+  "q": "Which type of user interface component is more commonly used in mobile applications?",
+  "o": [
+   "Button.",
+   "Dropdown menu.",
+   "Slider.",
+   "Toolbar."
+  ],
+  "a": 0,
+  "e": [
+   "Nút là thành phần cơ bản, màn hình nào cũng có.",
+   "Khó bấm trên màn hình nhỏ.",
+   "Chỉ dùng cho giá trị liên tục như âm lượng.",
+   "Gắn với desktop hơn."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 179,
+  "ch": 4,
+  "src": [
+   "251.3"
+  ],
+  "q": "In the offline-first model, which of the following is the correct flow?",
+  "o": [
+   "Display from local storage → synchronize with the server when a network is available.",
+   "Fetch from the server → display → save locally.",
+   "Delete all local data when online; use it only when offline.",
+   "Do not allow users to perform actions while offline."
+  ],
+  "a": 0,
+  "e": [
+   "Offline-first = local trước, server sau: hiện ngay dữ liệu trên máy, có mạng thì đồng bộ.",
+   "Đây là online-first, mất mạng là hỏng ngay bước đầu.",
+   "Xóa local thì lần offline sau không còn gì để hiện.",
+   "Ngược mục tiêu, vì offline-first phải cho thao tác khi mất mạng."
+  ]
+ },
+ {
+  "n": 180,
+  "ch": 4,
+  "src": [
+   "251.21"
+  ],
+  "q": "Which technology makes it possible to ensure the integrity and decentralization of data today?",
+  "o": [
+   "Blockchain.",
+   "GenAI.",
+   "Big Data.",
+   "Cloud Computing."
+  ],
+  "a": 0,
+  "e": [
+   "Blockchain lưu dữ liệu phân tán trên nhiều nút và nối khối bằng hàm băm, nên phi tập trung và khó sửa đổi.",
+   "GenAI sinh nội dung.",
+   "Big Data xử lý lượng dữ liệu lớn.",
+   "Cloud thường do một nhà cung cấp quản lý, tức tập trung."
+  ],
+  "out": 1
+ },
+ {
+  "n": 181,
+  "ch": 4,
+  "src": [
+   "251.27"
+  ],
+  "q": "What is the most important advantage of local storage for mobile applications?",
+  "o": [
+   "It allows data to be shared between multiple user accounts.",
+   "Data is not lost even when the application is uninstalled.",
+   "It automatically synchronizes data with the backend.",
+   "Data is accessed faster, whether or not a network is available."
+  ],
+  "a": 3,
+  "e": [
+   "Đây là thế mạnh của server/cloud.",
+   "Gỡ app thì dữ liệu local thường mất theo.",
+   "Local không tự đồng bộ, phải viết thêm logic.",
+   "Dữ liệu ở ngay trên máy nên đọc nhanh và không cần mạng."
+  ]
+ },
+ {
+  "n": 182,
+  "ch": 4,
+  "src": [
+   "251.63"
+  ],
+  "q": "Which architecture may an application with the structure \"View → ViewModel → Repository → API\" be using?",
+  "o": [
+   "VIPER.",
+   "MVC.",
+   "MVP.",
+   "MVVM."
+  ],
+  "a": 3,
+  "e": [
+   "VIPER có View, Interactor, Presenter, Entity, Router.",
+   "MVC dùng Controller.",
+   "MVP dùng Presenter.",
+   "Có ViewModel nằm giữa View và Repository là dấu hiệu của MVVM."
+  ]
+ },
+ {
+  "n": 183,
+  "ch": 4,
+  "src": [
+   "251.69",
+   "232.69",
+   "221.50"
+  ],
+  "q": "How are MVC, MVP and MVI classified?",
+  "o": [
+   "System Architecture.",
+   "Design Patterns.",
+   "Architectural Patterns.",
+   "Architectural Styles."
+  ],
+  "a": 2,
+  "e": [
+   "System Architecture nói về cả hệ thống app, server, database.",
+   "Design Pattern ở mức class/object như Singleton, Observer.",
+   "Đây là các mẫu kiến trúc, quy định cách chia thành phần trong app.",
+   "Style là phong cách tổng quát như Client-Server."
+  ]
+ },
+ {
+  "n": 184,
+  "ch": 4,
+  "src": [
+   "242.1",
+   "231.41"
+  ],
+  "q": "What is the purpose of caching in the deployment architecture of a mobile application?",
+  "o": [
+   "To store user preferences and settings.",
+   "To improve application performance by storing frequently accessed data.",
+   "To protect users' sensitive information.",
+   "To allow offline access to application content."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là lưu cài đặt (preferences).",
+   "Cache giữ sẵn dữ liệu hay dùng để lần sau lấy nhanh, đỡ gọi mạng.",
+   "Bảo mật dùng Keychain/Keystore và mã hóa.",
+   "Là lợi ích đi kèm, không phải mục đích chính."
+  ]
+ },
+ {
+  "n": 185,
+  "ch": 4,
+  "src": [
+   "242.11"
+  ],
+  "q": "Which component in the old React Native architecture is responsible for displaying the interface on the native platforms (iOS/Android)?",
+  "o": [
+   "JavaScript Bridge.",
+   "Yoga Engine.",
+   "Main Thread.",
+   "Native Modules."
+  ],
+  "a": 2,
+  "e": [
+   "Bridge chỉ chuyển dữ liệu giữa JS và native.",
+   "Yoga tính layout, không vẽ.",
+   "Main Thread (UI thread) vẽ view native lên màn hình và nhận thao tác chạm.",
+   "Native Modules cho JS gọi API máy như camera."
+  ],
+  "out": 1
+ },
+ {
+  "n": 186,
+  "ch": 4,
+  "src": [
+   "242.20",
+   "232.24",
+   "231.52"
+  ],
+  "q": "What is the main benefit of storing data on the mobile device compared with storing it on a server/the cloud?",
+  "o": [
+   "Data access is extended to multiple devices.",
+   "Data access is faster.",
+   "A variety of multimedia content is provided.",
+   "Long-term data storage capacity is increased."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là lợi ích của cloud.",
+   "Đọc ngay trên máy, không qua mạng nên nhanh hơn.",
+   "Không phụ thuộc nơi lưu.",
+   "Bộ nhớ máy có hạn, cloud mới mở rộng được."
+  ]
+ },
+ {
+  "n": 187,
+  "ch": 4,
+  "src": [
+   "242.42",
+   "231.25"
+  ],
+  "q": "What is the main purpose of implementing Web Services based on SoC (Separation of Concerns)?",
+  "o": [
+   "Resource-based interaction.",
+   "Minimizing the impact of changes.",
+   "Reusing components.",
+   "Database management."
+  ],
+  "a": 1,
+  "e": [
+   "Đây là mục tiêu của REST.",
+   "Tách mối quan tâm thì sửa một phần ít ảnh hưởng phần khác.",
+   "Là lợi ích đi kèm, không phải mục đích chính theo key.",
+   "Không liên quan."
+  ]
+ },
+ {
+  "n": 188,
+  "ch": 4,
+  "src": [
+   "242.69",
+   "231.34"
+  ],
+  "q": "Which technology allows data to be stored and accessed remotely over the Internet?",
+  "o": [
+   "Cloud computing.",
+   "Local storage.",
+   "Blockchain.",
+   "Big data."
+  ],
+  "a": 0,
+  "e": [
+   "Cloud lưu dữ liệu trên server từ xa, truy cập qua Internet.",
+   "Lưu ngay trên máy.",
+   "Là sổ cái phân tán.",
+   "Là xử lý dữ liệu lớn."
+  ]
+ },
+ {
+  "n": 189,
+  "ch": 4,
+  "src": [
+   "242.72"
+  ],
+  "q": "What does MVP stand for (as an architecture model)?",
+  "o": [
+   "Model-View-Presenter.",
+   "Most-Valuable-Preset.",
+   "Model-View-Pattern.",
+   "Modal-View-People."
+  ],
+  "a": 0,
+  "e": [
+   "MVP = Model-View-Presenter; Presenter đứng giữa Model và View.",
+   "Không phải mô hình kiến trúc.",
+   "Không tồn tại.",
+   "Không tồn tại."
+  ]
+ },
+ {
+  "n": 190,
+  "ch": 4,
+  "src": [
+   "232.1"
+  ],
+  "q": "What is the purpose of developing Native Modules in React Native?",
+  "o": [
+   "To add access to system APIs that are not available in JavaScript.",
+   "To increase application performance on different platforms.",
+   "To provide advanced encryption that protects users' sensitive information.",
+   "To allow offline access to application content on the device."
+  ],
+  "a": 0,
+  "e": [
+   "Khi JS không có sẵn API của máy, ta viết Native Module bằng Kotlin/Swift để gọi từ JS.",
+   "Có thể nhanh hơn nhưng không phải mục đích chính.",
+   "Không phải để mã hóa.",
+   "Offline là việc của lưu trữ cục bộ."
+  ],
+  "out": 1
+ },
+ {
+  "n": 191,
+  "ch": 4,
+  "src": [
+   "232.11"
+  ],
+  "q": "Which component in the old React Native architecture is responsible for computing the layout of interface elements?",
+  "o": [
+   "JavaScript Bridge.",
+   "Yoga Engine.",
+   "Main Thread.",
+   "Native Modules."
+  ],
+  "a": 1,
+  "e": [
+   "Bridge chuyển dữ liệu.",
+   "Yoga tính vị trí, kích thước theo Flexbox.",
+   "Main Thread vẽ lên màn hình.",
+   "Native Modules gọi API máy."
+  ],
+  "out": 1
+ },
+ {
+  "n": 192,
+  "ch": 4,
+  "src": [
+   "232.21"
+  ],
+  "q": "Which technology allows important information to be mined and extracted from data?",
+  "o": [
+   "Cloud computing.",
+   "Local storage.",
+   "Blockchain.",
+   "Big data."
+  ],
+  "a": 3,
+  "e": [
+   "Là hạ tầng thuê qua mạng.",
+   "Chỉ để lưu trên máy.",
+   "Là sổ cái phân tán.",
+   "Big Data khai thác, phân tích lượng lớn dữ liệu để rút thông tin."
+  ],
+  "out": 1
+ },
+ {
+  "n": 193,
+  "ch": 4,
+  "src": [
+   "232.27",
+   "231.28"
+  ],
+  "q": "Which of the following is NOT a cloud platform for storing data?",
+  "o": [
+   "Microsoft Azure.",
+   "Amazon Web Services.",
+   "Google Cloud Platform.",
+   "Telegram."
+  ],
+  "a": 3,
+  "e": [
+   "Là nền tảng cloud.",
+   "Là nền tảng cloud.",
+   "Là nền tảng cloud.",
+   "Telegram là app nhắn tin, không phải nền tảng cloud."
+  ],
+  "out": 1
+ },
+ {
+  "n": 194,
+  "ch": 4,
+  "src": [
+   "232.63",
+   "231.30"
+  ],
+  "q": "What does MVC stand for?",
+  "o": [
+   "Model-View-Controller.",
+   "Most-Valuable-Controller.",
+   "Model-View-Counter.",
+   "Modal-View-Counter."
+  ],
+  "a": 0,
+  "e": [
+   "MVC = Model-View-Controller.",
+   "Không tồn tại.",
+   "Không tồn tại.",
+   "Không tồn tại."
+  ]
+ },
+ {
+  "n": 195,
+  "ch": 4,
+  "src": [
+   "222.1"
+  ],
+  "q": "In the MVI architecture, how is an Intent defined?",
+  "o": [
+   "All user actions on the application.",
+   "The current state of the application.",
+   "The need to display information on the application.",
+   "The user's intention when performing an action."
+  ],
+  "a": 3,
+  "e": [
+   "Không phải thao tác nào cũng là intent.",
+   "Là Model/State.",
+   "Là phần của View.",
+   "Intent trong MVI là ý định của người dùng, ví dụ muốn tải lại, muốn tìm kiếm."
+  ]
+ },
+ {
+  "n": 196,
+  "ch": 4,
+  "src": [
+   "222.19"
+  ],
+  "q": "What is the main benefit of storing data on a server/the cloud compared with storing it on the mobile device?",
+  "o": [
+   "Data access is extended.",
+   "Data access is faster.",
+   "Data security is enhanced.",
+   "Long-term data storage costs are minimized."
+  ],
+  "a": 0,
+  "e": [
+   "Dữ liệu trên cloud truy cập được từ nhiều thiết bị, mọi nơi.",
+   "Local mới nhanh hơn.",
+   "Cloud có thêm rủi ro rò rỉ.",
+   "Cloud tốn phí dài hạn."
+  ]
+ },
+ {
+  "n": 197,
+  "ch": 4,
+  "src": [
+   "222.26"
+  ],
+  "q": "How does the choice of deployment architecture for a mobile application affect the product's scalability and future growth?",
+  "o": [
+   "It provides a foundation for adding new features over time.",
+   "It determines the application's compatibility with different mobile platforms.",
+   "It ensures efficient use of system resources and memory.",
+   "It does not affect scalability and future growth."
+  ],
+  "a": 0,
+  "e": [
+   "Kiến trúc tốt là nền để thêm tính năng mới mà ít phải sửa phần cũ.",
+   "Do chọn công nghệ.",
+   "Là chuyện hiệu năng.",
+   "Sai, kiến trúc ảnh hưởng trực tiếp."
+  ]
+ },
+ {
+  "n": 198,
+  "ch": 4,
+  "src": [
+   "222.32"
+  ],
+  "q": "What does MVP stand for (as an architecture model)?",
+  "o": [
+   "Model-View-Presenter.",
+   "Most-Valuable-Player.",
+   "Model-View-Previewer.",
+   "Model-View-Processor."
+  ],
+  "a": 0,
+  "e": [
+   "MVP = Model-View-Presenter.",
+   "Là thuật ngữ thể thao.",
+   "Không tồn tại.",
+   "Không tồn tại."
+  ]
+ },
+ {
+  "n": 199,
+  "ch": 4,
+  "src": [
+   "222.54"
+  ],
+  "q": "Which of the following is a cloud platform for storing data?",
+  "o": [
+   "Microsoft 365.",
+   "Amazon Web Services.",
+   "BKAV.",
+   "Google Drive."
+  ],
+  "a": 1,
+  "e": [
+   "Là bộ ứng dụng văn phòng.",
+   "AWS là nền tảng cloud cho lập trình viên, có S3 để lưu dữ liệu.",
+   "Là công ty an ninh mạng.",
+   "Là dịch vụ lưu file cho người dùng, không phải nền tảng."
+  ],
+  "out": 1
+ },
+ {
+  "n": 200,
+  "ch": 4,
+  "src": [
+   "221.1"
+  ],
+  "q": "In the MVI architecture, which of the following behaviors can be considered an Intent?",
+  "o": [
+   "Activating a data entry frame.",
+   "Requesting data to be reloaded.",
+   "Closing the application.",
+   "Subscribing to information from a sensor."
+  ],
+  "a": 1,
+  "e": [
+   "Chỉ là thao tác UI.",
+   "Tải lại dữ liệu là ý định làm thay đổi state.",
+   "Do hệ điều hành xử lý.",
+   "Là thiết lập kỹ thuật, không phải ý định người dùng."
+  ]
+ },
+ {
+  "n": 201,
+  "ch": 4,
+  "src": [
+   "221.32"
+  ],
+  "q": "What does MVVM stand for?",
+  "o": [
+   "Model-View-View Model.",
+   "Model-View View-Model.",
+   "Model View-View Model.",
+   "Model-View-View-Model."
+  ],
+  "a": 0,
+  "e": [
+   "MVVM = Model - View - ViewModel.",
+   "Tách sai cụm từ.",
+   "Tách sai cụm từ.",
+   "ViewModel là một thành phần, không phải hai."
+  ]
+ },
+ {
+  "n": 202,
+  "ch": 4,
+  "src": [
+   "221.38"
+  ],
+  "q": "Which of the following statements is true about the layers in SoC (Separation of Concerns)?",
+  "o": [
+   "Layers are divided horizontally.",
+   "Layers are loosely coupled.",
+   "When one layer changes, it does not affect the other layers.",
+   "All of the above."
+  ],
+  "a": 3,
+  "e": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Cả ba ý đều là đặc điểm của phân lớp theo SoC."
+  ]
+ },
+ {
+  "n": 203,
+  "ch": 4,
+  "src": [
+   "221.54"
+  ],
+  "q": "What is the risk of storing data on cloud computing systems?",
+  "o": [
+   "The risk of data leakage.",
+   "The risk of power failure.",
+   "The risk of increased usage costs.",
+   "The risk of losing remote access."
+  ],
+  "a": 0,
+  "e": [
+   "Dữ liệu nằm ở bên thứ ba và đi qua Internet nên có thể bị lộ.",
+   "Nhà cung cấp có dự phòng điện.",
+   "Có thật nhưng không phải rủi ro chính về dữ liệu.",
+   "Truy cập từ xa lại là ưu điểm."
+  ]
+ },
+ {
+  "n": 204,
+  "ch": 4,
+  "src": [
+   "231.23"
+  ],
+  "q": "Which architectural pattern is commonly used to build mobile applications?",
+  "o": [
+   "Publish-Subscribe.",
+   "Model-View-Controller (MVC).",
+   "Event-Driven Design.",
+   "Representational State Transfer (REST)."
+  ],
+  "a": 1,
+  "e": [
+   "Là mẫu truyền thông điệp.",
+   "MVC là mẫu kiến trúc quen thuộc khi làm app, nhất là iOS.",
+   "Là phong cách kiến trúc theo sự kiện.",
+   "Là phong cách thiết kế API."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 205,
+  "ch": 5,
+  "src": [
+   "251.13"
+  ],
+  "q": "What does HTTP Status 201 mean?",
+  "o": [
+   "The request succeeded.",
+   "The request has been processed.",
+   "The object has been created.",
+   "The object has been found."
+  ],
+  "a": 2,
+  "e": [
+   "Đây là 200 OK.",
+   "Đây là 202 Accepted.",
+   "201 Created: đã tạo thành công tài nguyên mới, thường gặp sau POST.",
+   "Đây là 302 Found."
+  ]
+ },
+ {
+  "n": 206,
+  "ch": 5,
+  "src": [
+   "251.15"
+  ],
+  "q": "In REST API design, what is the purpose of using nouns instead of verbs in endpoints?",
+  "o": [
+   "To increase idempotency by focusing on resource state instead of actions.",
+   "The server only uses information from the Client's most recent request to process the request.",
+   "To make URIs easier to read and comply with the uniform interface principle, avoiding repetition of the action.",
+   "To integrate filtering and sorting directly into the URI without needing query parameters."
+  ],
+  "a": 2,
+  "e": [
+   "Idempotency phụ thuộc phương thức HTTP, không phải cách đặt tên.",
+   "Không liên quan đến cách đặt tên endpoint.",
+   "URI đặt tên tài nguyên (danh từ), còn hành động do phương thức HTTP thể hiện: GET /users thay vì /getUsers.",
+   "Lọc và sắp xếp vẫn dùng query parameter."
+  ]
+ },
+ {
+  "n": 207,
+  "ch": 5,
+  "src": [
+   "251.17"
+  ],
+  "q": "Why is designing APIs with a versioning mechanism (`/v1`, `/v2`) important for mobile applications?",
+  "o": [
+   "Mobile applications cannot update their JSON parser by themselves.",
+   "Because Lottie only runs on real devices.",
+   "JSON only supports reading a single schema at a time.",
+   "Mobile users often do not update their applications immediately."
+  ],
+  "a": 3,
+  "e": [
+   "Không liên quan đến JSON parser.",
+   "Lottie là thư viện animation, không liên quan API.",
+   "JSON không giới hạn một schema.",
+   "Nhiều người vẫn chạy bản app cũ, nên server phải giữ /v1 song song với /v2 để bản cũ không hỏng."
+  ]
+ },
+ {
+  "n": 208,
+  "ch": 5,
+  "src": [
+   "251.19"
+  ],
+  "q": "Which group of concepts do SOAP components such as Envelope, Header and Body belong to?",
+  "o": [
+   "UI processing mechanisms.",
+   "The application's temporary memory.",
+   "Debugging tools for developers.",
+   "A standard message format for exchanging data."
+  ],
+  "a": 3,
+  "e": [
+   "Không liên quan đến UI.",
+   "Không phải bộ nhớ.",
+   "Không phải công cụ debug.",
+   "SOAP đóng gói thông điệp XML theo khuôn chuẩn: Envelope bọc ngoài, Header chứa metadata, Body chứa nội dung."
+  ]
+ },
+ {
+  "n": 209,
+  "ch": 5,
+  "src": [
+   "251.30"
+  ],
+  "q": "What is a Provider in NestJS commonly used for?",
+  "o": [
+   "Returning the UI to the Frontend.",
+   "Managing the application's routes.",
+   "Managing the modules used by a service.",
+   "Handling business logic and being injected into a controller."
+  ],
+  "a": 3,
+  "e": [
+   "NestJS là backend, provider không trả UI.",
+   "Route do Controller khai báo.",
+   "Quản lý module là việc của @Module.",
+   "Provider (thường là service) chứa logic nghiệp vụ và được inject vào controller qua Dependency Injection."
+  ],
+  "out": 1
+ },
+ {
+  "n": 210,
+  "ch": 5,
+  "src": [
+   "251.37"
+  ],
+  "q": "A mobile application sends the correct data but the Web Service returns a 400 Bad Request error. What is the most common cause?",
+  "o": [
+   "Redux sent the wrong action type.",
+   "The Backend needs to set up HTTPS.",
+   "Swagger is failing, so the server rejects the request.",
+   "The DTO's declared validation does not match the payload."
+  ],
+  "a": 3,
+  "e": [
+   "Sai action type chỉ ảnh hưởng trong app.",
+   "Thiếu HTTPS gây lỗi kết nối, không phải 400.",
+   "Swagger chỉ là tài liệu, không chặn request.",
+   "400 là request không hợp lệ; ở NestJS thường do DTO validation không khớp với payload gửi lên."
+  ]
+ },
+ {
+  "n": 211,
+  "ch": 5,
+  "src": [
+   "251.55"
+  ],
+  "q": "Which problem do Web Services help solve in cross-platform application development?",
+  "o": [
+   "Completely eliminating the need to write Backend code.",
+   "No testing is needed because the protocol is unified.",
+   "Creating a common communication standard within the solution.",
+   "Reducing the application size to a minimum."
+  ],
+  "a": 2,
+  "e": [
+   "Vẫn phải viết backend.",
+   "Vẫn phải kiểm thử.",
+   "Mọi nền tảng đều gọi chung một API theo HTTP/JSON.",
+   "Không nhằm giảm dung lượng app."
+  ]
+ },
+ {
+  "n": 212,
+  "ch": 5,
+  "src": [
+   "251.59"
+  ],
+  "q": "In mobile applications, why do REST APIs usually use token-based auth instead of session-based auth?",
+  "o": [
+   "Sessions cannot be stored in the browser.",
+   "Mobile applications usually do not have cookies.",
+   "Creating a token is cheaper than creating a session.",
+   "Tokens usually have no expiry."
+  ],
+  "a": 1,
+  "e": [
+   "Session vẫn dùng được với trình duyệt qua cookie.",
+   "App không tự quản lý cookie như trình duyệt, nên gửi token trong header Authorization tiện hơn.",
+   "Chi phí tạo không phải lý do.",
+   "Token nên và thường có thời hạn."
+  ]
+ },
+ {
+  "n": 213,
+  "ch": 5,
+  "src": [
+   "251.71"
+  ],
+  "q": "Which HTTP method does not exist in RESTful?",
+  "o": [
+   "READ.",
+   "GET.",
+   "POST.",
+   "TRACE."
+  ],
+  "a": 0,
+  "e": [
+   "Không có phương thức HTTP nào tên READ; muốn đọc thì dùng GET.",
+   "GET để đọc.",
+   "POST để tạo.",
+   "TRACE là phương thức HTTP có thật, dù REST ít dùng."
+  ]
+ },
+ {
+  "n": 214,
+  "ch": 5,
+  "src": [
+   "251.72"
+  ],
+  "q": "Why is YAML more suitable for DevOps than for mobile applications?",
+  "o": [
+   "JSON can encrypt itself without a library.",
+   "XML cannot be parsed on mobile.",
+   "JSON is a mandatory standard of iOS and Android.",
+   "JSON is lightweight, parses quickly and reduces bandwidth."
+  ],
+  "a": 3,
+  "e": [
+   "JSON không tự mã hóa.",
+   "XML vẫn parse được trên mobile.",
+   "JSON phổ biến chứ không bắt buộc.",
+   "App cần JSON vì nhẹ và parse nhanh; YAML hợp với file cấu hình do người viết (DevOps)."
+  ],
+  "out": 1
+ },
+ {
+  "n": 215,
+  "ch": 5,
+  "src": [
+   "251.73"
+  ],
+  "q": "From which of the following perspectives is the DELETE method considered idempotent?",
+  "o": [
+   "The state of the data after we perform the request.",
+   "The user's actions on the mobile application.",
+   "The change in the database after execution.",
+   "The details of the HTTP Request Header sent to the server."
+  ],
+  "a": 0,
+  "e": [
+   "Idempotent: gọi một hay nhiều lần thì trạng thái dữ liệu cuối cùng như nhau (đã bị xóa).",
+   "Không liên quan thao tác người dùng.",
+   "Dễ nhầm: xét trạng thái cuối, không xét sự thay đổi mỗi lần (lần hai không đổi gì).",
+   "Header không quyết định."
+  ]
+ },
+ {
+  "n": 216,
+  "ch": 5,
+  "src": [
+   "251.74"
+  ],
+  "q": "What is a common weakness of REST if only HTTPS is used?",
+  "o": [
+   "It cannot be used on mobile.",
+   "It does not encrypt individual parts of the payload separately.",
+   "It does not work on weak networks.",
+   "It cannot transmit binary data."
+  ],
+  "a": 1,
+  "e": [
+   "HTTPS dùng tốt trên mobile.",
+   "HTTPS chỉ mã hóa đường truyền; tới server là dữ liệu đã giải mã, không trường nào được mã hóa riêng.",
+   "Mạng yếu vẫn chạy, chỉ chậm.",
+   "HTTP truyền được dữ liệu nhị phân."
+  ]
+ },
+ {
+  "n": 217,
+  "ch": 5,
+  "src": [
+   "251.77"
+  ],
+  "q": "What is a major disadvantage of YAML as the data structure for an API response?",
+  "o": [
+   "It does not support nested data.",
+   "It parses slowly and its syntax is error-prone.",
+   "It does not support binary data.",
+   "It cannot be used over HTTP."
+  ],
+  "a": 1,
+  "e": [
+   "YAML hỗ trợ lồng nhau tốt.",
+   "YAML parse chậm hơn JSON và phụ thuộc thụt lề nên dễ sai.",
+   "YAML có kiểu !!binary (base64); cũng không phải nhược điểm chính.",
+   "Vẫn gửi qua HTTP được."
+  ],
+  "out": 1
+ },
+ {
+  "n": 218,
+  "ch": 5,
+  "src": [
+   "251.79"
+  ],
+  "q": "In REST, what is the goal of designing data access in the form of \"resources\"?",
+  "o": [
+   "Helping the server easily log by resource type.",
+   "Ensuring that all APIs return the same JSON schema.",
+   "Allowing resources to be clearly identified by URIs, making CRUD operations consistent.",
+   "Reducing server response time and improving the mobile user experience."
+  ],
+  "a": 2,
+  "e": [
+   "Chỉ là lợi ích phụ.",
+   "Các tài nguyên có schema khác nhau.",
+   "Mỗi tài nguyên có URI riêng, thao tác bằng GET/POST/PUT/DELETE nên nhất quán.",
+   "Không trực tiếp làm nhanh hơn."
+  ]
+ },
+ {
+  "n": 219,
+  "ch": 5,
+  "src": [
+   "242.13"
+  ],
+  "q": "What does HTTP Status 200 mean?",
+  "o": [
+   "The request succeeded (OK).",
+   "The request has been accepted (Accepted).",
+   "The object has been created (Created).",
+   "The object has been found (Found)."
+  ],
+  "a": 0,
+  "e": [
+   "200 OK: yêu cầu thành công.",
+   "Là 202.",
+   "Là 201.",
+   "Là 302."
+  ]
+ },
+ {
+  "n": 220,
+  "ch": 5,
+  "src": [
+   "242.14"
+  ],
+  "q": "Which HTTP method is used to partially update the data of a resource?",
+  "o": [
+   "POST.",
+   "PUT.",
+   "PATCH.",
+   "BODY."
+  ],
+  "a": 2,
+  "e": [
+   "POST để tạo mới.",
+   "PUT thay cả tài nguyên.",
+   "PATCH chỉ gửi và sửa các trường cần đổi.",
+   "BODY không phải phương thức HTTP."
+  ]
+ },
+ {
+  "n": 221,
+  "ch": 5,
+  "src": [
+   "242.15"
+  ],
+  "q": "What does HTTP Status 403 Forbidden mean?",
+  "o": [
+   "The server cannot process the request because of incorrect syntax.",
+   "The user is required to log in when requesting the resource.",
+   "The client does not have permission to access the resource.",
+   "The requested resource was not found."
+  ],
+  "a": 2,
+  "e": [
+   "Là 400 Bad Request.",
+   "Là 401 Unauthorized.",
+   "403: server biết bạn là ai nhưng không cho phép.",
+   "Là 404 Not Found."
+  ]
+ },
+ {
+  "n": 222,
+  "ch": 5,
+  "src": [
+   "242.17"
+  ],
+  "q": "Where is the return type of the data defined when creating a REST API request?",
+  "o": [
+   "Request Header.",
+   "Request URI.",
+   "Request Body.",
+   "Request Method."
+  ],
+  "a": 0,
+  "e": [
+   "Client khai báo kiểu dữ liệu muốn nhận trong header Accept.",
+   "URI chỉ định tài nguyên.",
+   "Body chứa dữ liệu gửi đi.",
+   "Method chỉ hành động."
+  ]
+ },
+ {
+  "n": 223,
+  "ch": 5,
+  "src": [
+   "242.19"
+  ],
+  "q": "Which HTTP method is used to partially update the data of a resource?",
+  "o": [
+   "POST.",
+   "PATCH.",
+   "PUT.",
+   "CREATE."
+  ],
+  "a": 1,
+  "e": [
+   "POST để tạo.",
+   "PATCH cập nhật một phần.",
+   "PUT thay toàn bộ.",
+   "CREATE không phải phương thức HTTP."
+  ]
+ },
+ {
+  "n": 224,
+  "ch": 5,
+  "src": [
+   "242.21"
+  ],
+  "q": "On which platform is NestJS based for building Web Service applications?",
+  "o": [
+   "Node.js.",
+   "React.",
+   "Python Express.",
+   ".NET Core."
+  ],
+  "a": 0,
+  "e": [
+   "NestJS là framework chạy trên Node.js, mặc định dùng Express.",
+   "React là thư viện UI.",
+   "Express thuộc Node.js, không phải Python.",
+   "Là nền tảng của Microsoft."
+  ],
+  "out": 1
+ },
+ {
+  "n": 225,
+  "ch": 5,
+  "src": [
+   "242.29b"
+  ],
+  "q": "In which part is the return data type of an HTTP Response usually specified?",
+  "o": [
+   "Response Header.",
+   "Response Body.",
+   "Response Status.",
+   "Response URI."
+  ],
+  "a": 0,
+  "e": [
+   "Kiểu dữ liệu nằm ở header Content-Type, ví dụ application/json.",
+   "Body chứa dữ liệu, không khai báo kiểu.",
+   "Status chỉ cho biết kết quả.",
+   "Response không có URI."
+  ]
+ },
+ {
+  "n": 226,
+  "ch": 5,
+  "src": [
+   "242.55",
+   "232.55",
+   "231.18"
+  ],
+  "q": "Which of the following is NOT a RESTful constraint?",
+  "o": [
+   "Client-Server.",
+   "Cacheable.",
+   "Uniform System.",
+   "Stateless."
+  ],
+  "a": 2,
+  "e": [
+   "Là ràng buộc REST.",
+   "Là ràng buộc REST.",
+   "Ràng buộc đúng tên là Uniform Interface, không phải Uniform System.",
+   "Là ràng buộc REST."
+  ]
+ },
+ {
+  "n": 227,
+  "ch": 5,
+  "src": [
+   "242.56"
+  ],
+  "q": "Which factor do we consider when saying that the DELETE method is idempotent?",
+  "o": [
+   "The data update process on the server.",
+   "The result returned by the server.",
+   "The time the server takes to process the request.",
+   "The format of the data sent in the request."
+  ],
+  "a": 1,
+  "e": [
+   "Xét kết quả, không xét quy trình.",
+   "Theo key đề là kết quả trả về.",
+   "Thời gian không liên quan.",
+   "Định dạng không liên quan."
+  ]
+ },
+ {
+  "n": 228,
+  "ch": 5,
+  "src": [
+   "242.59",
+   "231.54"
+  ],
+  "q": "Which data format is commonly used to describe the configuration of Web services?",
+  "o": [
+   "JSON.",
+   "XML.",
+   "YAML.",
+   "AVRO."
+  ],
+  "a": 2,
+  "e": [
+   "Chủ yếu để trao đổi dữ liệu.",
+   "Dài dòng, nay ít dùng hơn.",
+   "YAML dễ đọc, có comment nên hay dùng cho cấu hình (Docker Compose, Kubernetes, CI).",
+   "Định dạng nhị phân cho Big Data."
+  ],
+  "out": 1
+ },
+ {
+  "n": 229,
+  "ch": 5,
+  "src": [
+   "242.71"
+  ],
+  "q": "What does the \"Stateless\" principle in RESTful require from the server?",
+  "o": [
+   "Storing the client's state between requests.",
+   "Only accepting requests from logged-in clients.",
+   "Processing each request independently without relying on previous requests.",
+   "Returning data in a fixed format for every request."
+  ],
+  "a": 2,
+  "e": [
+   "Là stateful, ngược lại.",
+   "Đăng nhập hay không là chuyện khác.",
+   "Server không nhớ phiên; mỗi request phải tự mang đủ thông tin, như token.",
+   "Định dạng do content negotiation, không liên quan."
+  ]
+ },
+ {
+  "n": 230,
+  "ch": 5,
+  "src": [
+   "242.73"
+  ],
+  "q": "Which of the following URIs complies with the REST convention for filtering products priced below 100?",
+  "o": [
+   "`/products?maxPrice=100`",
+   "`/products?price<100`",
+   "`/products/price:under100`",
+   "`/products/under100`"
+  ],
+  "a": 0,
+  "e": [
+   "Lọc bằng query parameter dạng key=value.",
+   "Không có dạng key=value hợp lệ, ký tự < phải mã hóa.",
+   "Dấu hai chấm trong path không phải quy ước lọc.",
+   "Path dùng để chỉ một tài nguyên cụ thể, không để lọc."
+  ]
+ },
+ {
+  "n": 231,
+  "ch": 5,
+  "src": [
+   "242.74",
+   "231.19"
+  ],
+  "q": "Where is the Status Code declared in an HTTP Response?",
+  "o": [
+   "Response Body.",
+   "Response Header.",
+   "Response Message.",
+   "Response Target."
+  ],
+  "a": 1,
+  "e": [
+   "Body chứa dữ liệu.",
+   "Theo key đề là Response Header.",
+   "Không phải tên một phần của response.",
+   "Không tồn tại trong response."
+  ]
+ },
+ {
+  "n": 232,
+  "ch": 5,
+  "src": [
+   "242.77",
+   "231.57"
+  ],
+  "q": "What is the purpose of using the XML data format in Web Services?",
+  "o": [
+   "To indicate the format of the returned data.",
+   "To provide an additional security mechanism for the transmitted data.",
+   "To handle exceptions and errors when executing requests.",
+   "To collect parameters related to efficient data transmission in the network."
+  ],
+  "a": 1,
+  "e": [
+   "Hợp lý hơn về kỹ thuật, vì XML là định dạng dữ liệu.",
+   "Theo key đề là bổ sung bảo mật, có thể do liên hệ với WS-Security của SOAP.",
+   "Là việc của status code.",
+   "Không liên quan."
+  ]
+ },
+ {
+  "n": 233,
+  "ch": 5,
+  "src": [
+   "242.79"
+  ],
+  "q": "According to the REST convention, which of the following URIs is used to filter students named Hang?",
+  "o": [
+   "`/students?hang`",
+   "`/students?name:hang`",
+   "`/students?name=hang`",
+   "`/students/hang`"
+  ],
+  "a": 2,
+  "e": [
+   "Thiếu tên trường.",
+   "Phải dùng dấu = chứ không phải dấu hai chấm.",
+   "Lọc theo trường: ?name=giá_trị.",
+   "Path thường dùng cho id, không để lọc."
+  ]
+ },
+ {
+  "n": 234,
+  "ch": 5,
+  "src": [
+   "232.13"
+  ],
+  "q": "What does HTTP Status 202 Accepted mean?",
+  "o": [
+   "The request succeeded.",
+   "The request has been processed (accepted).",
+   "The object has been created.",
+   "The object has been found."
+  ],
+  "a": 1,
+  "e": [
+   "Là 200.",
+   "202 Accepted: server đã nhận yêu cầu để xử lý.",
+   "Là 201.",
+   "Là 302."
+  ]
+ },
+ {
+  "n": 235,
+  "ch": 5,
+  "src": [
+   "232.14"
+  ],
+  "q": "What does HTTP Status 401 Unauthorized mean?",
+  "o": [
+   "The server cannot process the request because of incorrect syntax.",
+   "The user is required to log in when requesting the resource.",
+   "The client does not have permission to access the resource.",
+   "The requested resource was not found."
+  ],
+  "a": 1,
+  "e": [
+   "Là 400.",
+   "401: chưa xác thực, cần đăng nhập.",
+   "Là 403.",
+   "Là 404."
+  ]
+ },
+ {
+  "n": 236,
+  "ch": 5,
+  "src": [
+   "232.15"
+  ],
+  "q": "What does the stateless principle in RESTful mean?",
+  "o": [
+   "The client does not store any information about the state of data requests.",
+   "The server only uses information from the most recent request to process a request.",
+   "When requesting data, the client must provide complete information to the server.",
+   "The state between the client and the server must be maintained through a continuous connection."
+  ],
+  "a": 2,
+  "e": [
+   "Client vẫn được lưu; chỉ server là không.",
+   "Không dựa vào request trước đó.",
+   "Server không nhớ gì, nên mỗi request phải mang đủ thông tin.",
+   "Là stateful, ngược lại."
+  ]
+ },
+ {
+  "n": 237,
+  "ch": 5,
+  "src": [
+   "232.17"
+  ],
+  "q": "Where is the data accompanying a REST API request defined?",
+  "o": [
+   "Request Header.",
+   "Request URI.",
+   "Request Body.",
+   "Request Method."
+  ],
+  "a": 2,
+  "e": [
+   "Header chứa metadata.",
+   "URI chỉ định tài nguyên.",
+   "Dữ liệu gửi kèm (payload) nằm trong body, như JSON của POST.",
+   "Method chỉ hành động."
+  ]
+ },
+ {
+  "n": 238,
+  "ch": 5,
+  "src": [
+   "232.19"
+  ],
+  "q": "Which HTTP method is commonly used to delete the resource at a specified URI?",
+  "o": [
+   "POST.",
+   "PUT.",
+   "DELETE.",
+   "CREATE."
+  ],
+  "a": 2,
+  "e": [
+   "Để tạo.",
+   "Để thay thế.",
+   "DELETE để xóa tài nguyên.",
+   "Không phải phương thức HTTP."
+  ]
+ },
+ {
+  "n": 239,
+  "ch": 5,
+  "src": [
+   "232.59",
+   "222.51"
+  ],
+  "q": "Which data format is commonly used to exchange data with Web services?",
+  "o": [
+   "JSON.",
+   "XML.",
+   "YAML.",
+   "AVRO."
+  ],
+  "a": 0,
+  "e": [
+   "JSON nhẹ, dễ đọc, mọi ngôn ngữ đều hỗ trợ.",
+   "Dùng trong SOAP, dài hơn.",
+   "Dùng cho cấu hình.",
+   "Dùng trong Big Data."
+  ]
+ },
+ {
+  "n": 240,
+  "ch": 5,
+  "src": [
+   "232.71"
+  ],
+  "q": "Which HTTP method does not exist in RESTful?",
+  "o": [
+   "SEARCH.",
+   "GET.",
+   "POST.",
+   "HEAD."
+  ],
+  "a": 0,
+  "e": [
+   "SEARCH không phải phương thức của REST; muốn tìm thì GET kèm query.",
+   "Để đọc.",
+   "Để tạo.",
+   "HEAD giống GET nhưng chỉ lấy header."
+  ]
+ },
+ {
+  "n": 241,
+  "ch": 5,
+  "src": [
+   "232.72",
+   "221.51"
+  ],
+  "q": "What is the advantage of JSON over XML?",
+  "o": [
+   "Smaller size.",
+   "Easier to read and understand.",
+   "More widely used.",
+   "All of the above."
+  ],
+  "a": 3,
+  "e": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "JSON nhỏ hơn, dễ đọc hơn và phổ biến hơn XML."
+  ]
+ },
+ {
+  "n": 242,
+  "ch": 5,
+  "src": [
+   "232.74"
+  ],
+  "q": "Where is the return data type declared in an HTTP Response?",
+  "o": [
+   "Response Body.",
+   "Response Header.",
+   "Response Message.",
+   "Response Target."
+  ],
+  "a": 1,
+  "e": [
+   "Body chỉ chứa dữ liệu.",
+   "Header Content-Type cho biết kiểu dữ liệu.",
+   "Không phải một phần riêng của response.",
+   "Không tồn tại trong response."
+  ]
+ },
+ {
+  "n": 243,
+  "ch": 5,
+  "src": [
+   "232.77",
+   "222.17"
+  ],
+  "q": "What is the purpose of using HTTP Status Codes in Web Services?",
+  "o": [
+   "To indicate the format of the returned data.",
+   "To provide an additional security mechanism for the transmitted data.",
+   "To handle exceptions and errors when executing requests.",
+   "To collect parameters related to efficient data transmission in the network."
+  ],
+  "a": 2,
+  "e": [
+   "Là header Content-Type.",
+   "Không phải bảo mật.",
+   "Mã trạng thái cho client biết thành công hay lỗi gì để xử lý.",
+   "Không phải đo lường mạng."
+  ]
+ },
+ {
+  "n": 244,
+  "ch": 5,
+  "src": [
+   "232.79"
+  ],
+  "q": "According to the REST convention, which of the following URIs is used to filter students whose gender is female?",
+  "o": [
+   "`/students?female`",
+   "`/students?gender:female`",
+   "`/students?gender=female`",
+   "`/students/female`"
+  ],
+  "a": 2,
+  "e": [
+   "Thiếu tên trường.",
+   "Phải dùng dấu =.",
+   "Lọc bằng ?trường=giá_trị.",
+   "Path dùng để chỉ tài nguyên, không để lọc."
+  ]
+ },
+ {
+  "n": 245,
+  "ch": 5,
+  "src": [
+   "232.80"
+  ],
+  "q": "Why is the DELETE method considered idempotent?",
+  "o": [
+   "The DELETE method only deletes data without affecting the system state.",
+   "Every repeated call to DELETE behaves the same way with different payloads.",
+   "Every repeated call to DELETE behaves the same way with the same payload.",
+   "REST always guarantees that only a single DELETE call is executed."
+  ],
+  "a": 2,
+  "e": [
+   "Xóa dữ liệu là có thay đổi trạng thái hệ thống.",
+   "Payload khác nhau thì không thể đảm bảo giống nhau.",
+   "Gọi lặp lại cùng yêu cầu thì kết quả như nhau: tài nguyên vẫn bị xóa.",
+   "REST không đảm bảo chỉ gọi một lần."
+  ]
+ },
+ {
+  "n": 246,
+  "ch": 5,
+  "src": [
+   "222.16"
+  ],
+  "q": "Where is the data type declared in an HTTP Request?",
+  "o": [
+   "Request Body.",
+   "Request Header.",
+   "Request Message.",
+   "Request Target."
+  ],
+  "a": 1,
+  "e": [
+   "Body chứa dữ liệu.",
+   "Khai báo ở header Content-Type.",
+   "Là tên chung cho cả thông điệp.",
+   "Là URI đích."
+  ]
+ },
+ {
+  "n": 247,
+  "ch": 5,
+  "src": [
+   "222.18"
+  ],
+  "q": "Which HTTP method is commonly used to create a new resource at a specified URI?",
+  "o": [
+   "POST.",
+   "PUT.",
+   "DELETE.",
+   "CREATE."
+  ],
+  "a": 0,
+  "e": [
+   "POST để tạo tài nguyên mới.",
+   "PUT thay thế hoặc cập nhật; đúng là PUT cũng tạo được tại URI chỉ định nhưng key đề chọn POST.",
+   "Để xóa.",
+   "Không phải phương thức HTTP."
+  ]
+ },
+ {
+  "n": 248,
+  "ch": 5,
+  "src": [
+   "222.20"
+  ],
+  "q": "Which module serves as the Root Module in NestJS?",
+  "o": [
+   "AppModule.",
+   "MainModule.",
+   "RootModule.",
+   "NestModule."
+  ],
+  "a": 0,
+  "e": [
+   "Mặc định NestJS tạo AppModule làm module gốc, nạp trong main.ts.",
+   "Không phải tên mặc định.",
+   "Là khái niệm, không phải tên module.",
+   "Không tồn tại."
+  ],
+  "out": 1
+ },
+ {
+  "n": 249,
+  "ch": 5,
+  "src": [
+   "222.21"
+  ],
+  "q": "Which of the following data formats is based on a markup language and uses tags to define elements and attributes?",
+  "o": [
+   "JSON (JavaScript Object Notation).",
+   "XML (eXtensible Markup Language).",
+   "YAML (YAML Ain't Markup Language).",
+   "CSV (Comma-Separated Values)."
+  ],
+  "a": 1,
+  "e": [
+   "JSON dùng cặp key-value.",
+   "XML là ngôn ngữ đánh dấu, dùng thẻ như <name>.",
+   "YAML dùng thụt lề, và tên nói rõ là không phải markup.",
+   "CSV dùng dấu phẩy."
+  ]
+ },
+ {
+  "n": 250,
+  "ch": 5,
+  "src": [
+   "222.33"
+  ],
+  "q": "What is the main purpose of implementing Web Services based on REST?",
+  "o": [
+   "Resource-based interaction.",
+   "Real-time messaging.",
+   "Reusing components.",
+   "Database management."
+  ],
+  "a": 0,
+  "e": [
+   "REST xoay quanh tài nguyên, mỗi tài nguyên có URI.",
+   "Thời gian thực dùng WebSocket.",
+   "Không phải mục đích chính.",
+   "Không phải việc của REST."
+  ]
+ },
+ {
+  "n": 251,
+  "ch": 5,
+  "src": [
+   "222.60"
+  ],
+  "q": "Which type of architecture is commonly combined with REST?",
+  "o": [
+   "Client-Server.",
+   "Object-Oriented.",
+   "Service-Oriented.",
+   "Event-Driven."
+  ],
+  "a": 0,
+  "e": [
+   "REST xây trên mô hình client gửi, server trả.",
+   "Là phong cách lập trình.",
+   "Gắn với SOAP/SOA hơn.",
+   "Gắn với sự kiện, message queue."
+  ]
+ },
+ {
+  "n": 252,
+  "ch": 5,
+  "src": [
+   "221.2"
+  ],
+  "q": "In the overall architecture of a mobile application system, which component should be responsible for supporting multiple application versions (v1, v2, ...)?",
+  "o": [
+   "The mobile application.",
+   "Load Balancer/Traffic Manager.",
+   "Reverse Proxy.",
+   "Web Service/App Service."
+  ],
+  "a": 2,
+  "e": [
+   "App chỉ gọi phiên bản của nó.",
+   "Chia tải giữa các server giống nhau.",
+   "Reverse proxy đứng trước, dựa vào đường dẫn /v1, /v2 để chuyển tới đúng phiên bản backend.",
+   "Service chỉ xử lý phiên bản của mình."
+  ],
+  "out": 1
+ },
+ {
+  "n": 253,
+  "ch": 5,
+  "src": [
+   "221.16"
+  ],
+  "q": "Which of the following is mandatory when building a Web Service for the iOS platform?",
+  "o": [
+   "Tools from Apple must be used.",
+   "The HTTPS protocol must be used.",
+   "Users' personal information must not be stored.",
+   "It may only communicate with Web Services on the Internet."
+  ],
+  "a": 1,
+  "e": [
+   "Dùng công nghệ backend nào cũng được.",
+   "iOS có App Transport Security, mặc định bắt dùng HTTPS.",
+   "Được lưu nếu xin phép và bảo vệ đúng.",
+   "Không có quy định này."
+  ]
+ },
+ {
+  "n": 254,
+  "ch": 5,
+  "src": [
+   "221.17"
+  ],
+  "q": "Why is the PUT method considered idempotent?",
+  "o": [
+   "Every repeated call to PUT behaves the same way with the same payload.",
+   "Every repeated call to PUT behaves the same way with different payloads.",
+   "The PUT method only retrieves data without affecting the system state.",
+   "REST always guarantees that only a single PUT call is executed."
+  ],
+  "a": 0,
+  "e": [
+   "Gửi lại cùng dữ liệu thì kết quả vẫn vậy.",
+   "Payload khác thì kết quả khác.",
+   "Đó là GET.",
+   "REST không đảm bảo chỉ gọi một lần."
+  ]
+ },
+ {
+  "n": 255,
+  "ch": 5,
+  "src": [
+   "221.18"
+  ],
+  "q": "Which of the following URIs is used to get the information of the student whose id is 1912345?",
+  "o": [
+   "`/students?1912345`",
+   "`/students/id/1912345`",
+   "`/students?id=1912345`",
+   "`/students?id:1912345`"
+  ],
+  "a": 2,
+  "e": [
+   "Thiếu tên trường.",
+   "Thừa đoạn /id.",
+   "Theo key đề: ?id=giá_trị là cú pháp query hợp lệ. Chuẩn REST hay gặp hơn là /students/1912345.",
+   "Phải dùng dấu =."
+  ]
+ },
+ {
+  "n": 256,
+  "ch": 5,
+  "src": [
+   "221.19"
+  ],
+  "q": "Choose the methods below that help secure data when exchanging and storing it using Web Services:",
+  "o": [
+   "1 and 2.",
+   "1 and 3.",
+   "1, 3 and 4.",
+   "All of the above."
+  ],
+  "a": 2,
+  "e": [
+   "RESTful (2) là quy ước thiết kế, không phải bảo mật.",
+   "Đúng nhưng thiếu 4.",
+   "SSL bảo vệ đường truyền (1), mã hóa database (3), vá lỗ hổng (4).",
+   "Sai vì có 2."
+  ],
+  "s": [
+   "Using the SSL protocol for connections.",
+   "Applying the RESTful convention when designing APIs.",
+   "Encrypting users' personal information in the database.",
+   "Regularly updating security patches for application development tools."
+  ]
+ },
+ {
+  "n": 257,
+  "ch": 5,
+  "src": [
+   "221.20"
+  ],
+  "q": "What is the name of the tool that helps programmers generate API specification documents?",
+  "o": [
+   "Swagger.",
+   "TypeORM.",
+   "Docker.",
+   "NestJS."
+  ],
+  "a": 0,
+  "e": [
+   "Swagger (OpenAPI) sinh tài liệu API và cho gọi thử.",
+   "Là ORM làm việc với database.",
+   "Là công cụ đóng gói container.",
+   "Là framework backend."
+  ],
+  "out": 1
+ },
+ {
+  "n": 258,
+  "ch": 5,
+  "src": [
+   "221.21"
+  ],
+  "q": "Which of the following data formats is commonly exchanged via REST APIs?",
+  "o": [
+   "JSON.",
+   "XML.",
+   "JWT.",
+   "CSV."
+  ],
+  "a": 0,
+  "e": [
+   "REST API phổ biến nhất là JSON.",
+   "Dùng được nhưng ít hơn.",
+   "JWT là token xác thực, không phải định dạng dữ liệu chung.",
+   "Dùng cho bảng tính."
+  ]
+ },
+ {
+  "n": 259,
+  "ch": 5,
+  "src": [
+   "221.33"
+  ],
+  "q": "What does REST stand for?",
+  "o": [
+   "REpresentational State Transfer.",
+   "REpresentative State Transfer.",
+   "REpresentational Data Transfer.",
+   "REpresentative State Transmit."
+  ],
+  "a": 0,
+  "e": [
+   "REST = REpresentational State Transfer.",
+   "Sai từ Representative.",
+   "Phải là State, không phải Data.",
+   "Sai cả Representative lẫn Transmit."
+  ]
+ },
+ {
+  "n": 260,
+  "ch": 5,
+  "src": [
+   "221.60"
+  ],
+  "q": "Which HTTP method does not exist in RESTful?",
+  "o": [
+   "SEARCH.",
+   "POST.",
+   "GET.",
+   "DELETE."
+  ],
+  "a": 0,
+  "e": [
+   "REST dùng GET, POST, PUT, PATCH, DELETE; không có SEARCH.",
+   "Để tạo.",
+   "Để đọc.",
+   "Để xóa."
+  ]
+ },
+ {
+  "n": 261,
+  "ch": 5,
+  "src": [
+   "231.39"
+  ],
+  "q": "On which platform is NestJS based for building Web Service applications?",
+  "o": [
+   "TensorFlow.",
+   "Python Express.",
+   "Node.js.",
+   ".NET Core."
+  ],
+  "a": 2,
+  "e": [
+   "Là thư viện máy học.",
+   "Express thuộc Node.js, không phải Python.",
+   "NestJS chạy trên Node.js.",
+   "Là của Microsoft."
+  ],
+  "out": 1,
+  "guess": 1
+ },
+ {
+  "n": 262,
+  "ch": 5,
+  "src": [
+   "231.60"
+  ],
+  "q": "Which HTTP method is commonly used to update a resource at a specified URI?",
+  "o": [
+   "PUT.",
+   "DELETE.",
+   "CREATE.",
+   "POST."
+  ],
+  "a": 0,
+  "e": [
+   "PUT cập nhật (thay thế) tài nguyên tại URI.",
+   "Để xóa.",
+   "Không phải phương thức HTTP.",
+   "Để tạo mới."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 263,
+  "ch": 6,
+  "src": [
+   "251.25"
+  ],
+  "q": "What is Redux middleware mainly used for?",
+  "o": [
+   "Transforming the reducer's state.",
+   "Creating additional state inside the store.",
+   "Saving tokens to AsyncStorage.",
+   "Handling side effects before they reach the reducer."
+  ],
+  "a": 3,
+  "e": [
+   "Đổi state là việc của reducer.",
+   "Middleware không tạo thêm state.",
+   "Có thể làm được nhưng không phải mục đích chính.",
+   "Middleware đứng giữa lúc dispatch action và reducer, là nơi xử lý việc bất đồng bộ như gọi API, ghi log."
+  ]
+ },
+ {
+  "n": 264,
+  "ch": 6,
+  "src": [
+   "251.28"
+  ],
+  "q": "When does React Native re-render a component?",
+  "o": [
+   "When the app is closed and reopened.",
+   "When the component's state or props change.",
+   "When a function inside the component is called again.",
+   "When the programmer calls `render()`."
+  ],
+  "a": 1,
+  "e": [
+   "Đó là khởi động lại, không phải re-render.",
+   "State hoặc props đổi thì React render lại component để UI khớp dữ liệu.",
+   "Gọi hàm thường không gây render nếu không đổi state.",
+   "Lập trình viên không tự gọi render(), React gọi."
+  ]
+ },
+ {
+  "n": 265,
+  "ch": 6,
+  "src": [
+   "251.29"
+  ],
+  "q": "What is the main difference between Redux Toolkit (RTK) and traditional Redux?",
+  "o": [
+   "RTK provides APIs that reduce boilerplate and supports `createSlice` and `createAsyncThunk`.",
+   "RTK completely removes reducers.",
+   "RTK is optimized for React Native and should not be used for the Web.",
+   "RTK does not support immutability for the Redux state."
+  ],
+  "a": 0,
+  "e": [
+   "RTK là cách viết Redux gọn hơn, có createSlice, createAsyncThunk, configureStore.",
+   "Vẫn có reducer, do createSlice sinh ra.",
+   "Dùng được cho cả web lẫn RN.",
+   "RTK dùng Immer để giữ immutability giúp bạn."
+  ]
+ },
+ {
+  "n": 266,
+  "ch": 6,
+  "src": [
+   "251.31"
+  ],
+  "q": "What is the return value of a functional component in React Native?",
+  "o": [
+   "React Element.",
+   "React Props.",
+   "React Class.",
+   "React Node."
+  ],
+  "a": 0,
+  "e": [
+   "Function component trả về React Element, tức mô tả UI viết bằng JSX.",
+   "Props là đầu vào, không phải kết quả.",
+   "Class là cách viết component khác.",
+   "Về kỹ thuật ReactNode rộng hơn (gồm null, chuỗi), nhưng key đề chọn React Element."
+  ],
+  "out": 1
+ },
+ {
+  "n": 267,
+  "ch": 6,
+  "src": [
+   "251.49"
+  ],
+  "q": "How do components in a React Native application receive Redux's global state?",
+  "o": [
+   "By listening directly to the global state.",
+   "By subscribing to Redux to receive state information.",
+   "By dispatching a state-listening action to Redux.",
+   "By accessing the system state through global variables."
+  ],
+  "a": 1,
+  "e": [
+   "Không nghe trực tiếp mà qua cơ chế subscribe của store.",
+   "Component đăng ký (subscribe) với store, thường qua useSelector; state đổi thì được báo.",
+   "Dispatch dùng để thay đổi state, không phải để nhận.",
+   "Redux không dùng biến toàn cục."
+  ]
+ },
+ {
+  "n": 268,
+  "ch": 6,
+  "src": [
+   "251.56"
+  ],
+  "q": "Which of the following is true about the Virtual DOM in React Native?",
+  "o": [
+   "It is an in-memory model that represents the UI.",
+   "It is not used in React Native.",
+   "It is a copy of the DOM running on the native thread.",
+   "It is an OS API for rendering components."
+  ],
+  "a": 0,
+  "e": [
+   "Virtual DOM là cây mô tả UI trong bộ nhớ; React so sánh cây cũ và mới rồi chỉ cập nhật phần khác.",
+   "RN có dùng cơ chế này.",
+   "RN không có DOM, và cây này nằm bên JS.",
+   "Là cơ chế của React, không phải API hệ điều hành."
+  ],
+  "out": 1
+ },
+ {
+  "n": 269,
+  "ch": 6,
+  "src": [
+   "251.75"
+  ],
+  "q": "Which hook is used to handle side effects such as calling an API or listening to events in React Native?",
+  "o": [
+   "`useAPI`.",
+   "`useEffect`.",
+   "`useCallback`.",
+   "`useMemo`."
+  ],
+  "a": 1,
+  "e": [
+   "Hook này không có sẵn trong React.",
+   "useEffect dùng cho side effect: gọi API, đăng ký sự kiện, và dọn dẹp khi unmount.",
+   "useCallback ghi nhớ hàm.",
+   "useMemo ghi nhớ giá trị tính toán."
+  ]
+ },
+ {
+  "n": 270,
+  "ch": 6,
+  "src": [
+   "242.2"
+  ],
+  "q": "What is the return value of a React Native function (component)?",
+  "o": [
+   "React Element.",
+   "React Component.",
+   "React Class.",
+   "React Props."
+  ],
+  "a": 0,
+  "e": [
+   "Function component trả về React Element (mô tả UI bằng JSX).",
+   "Component là chính cái hàm, không phải kết quả.",
+   "Class là cách viết khác.",
+   "Props là đầu vào."
+  ],
+  "out": 1
+ },
+ {
+  "n": 271,
+  "ch": 6,
+  "src": [
+   "242.6"
+  ],
+  "q": "Why should global variables not be used in a React Native application?",
+  "o": [
+   "Because they can cause state conflicts and are hard to debug.",
+   "Because they increase the application size.",
+   "Because they are not compatible with Redux.",
+   "Because they require a continuous Internet connection."
+  ],
+  "a": 0,
+  "e": [
+   "Biến global chỗ nào cũng sửa được, khó biết ai đổi; đổi xong React cũng không render lại.",
+   "Không đáng kể về dung lượng.",
+   "Vẫn dùng cùng Redux được, chỉ là không nên.",
+   "Không liên quan Internet."
+  ]
+ },
+ {
+  "n": 272,
+  "ch": 6,
+  "src": [
+   "242.25",
+   "231.32"
+  ],
+  "q": "What does the term \"immutable state\" mean in the context of Redux?",
+  "o": [
+   "The global state cannot be changed once it has been set.",
+   "The state can only be changed when the application is reinstalled.",
+   "The state can only be updated by specific reducers.",
+   "The state can only be modified by intervening in the underlying Native layer."
+  ],
+  "a": 2,
+  "e": [
+   "Vẫn thay đổi được, bằng cách thay bản mới.",
+   "Không cần cài lại app.",
+   "Theo key đề: không sửa trực tiếp state; chỉ reducer được tạo ra state mới.",
+   "Không liên quan tầng native."
+  ]
+ },
+ {
+  "n": 273,
+  "ch": 6,
+  "src": [
+   "242.26"
+  ],
+  "q": "Which real-life example can Prop Drilling be compared to?",
+  "o": [
+   "Passing an item through many people on a production line.",
+   "Sending a message directly from one person to another.",
+   "Using a loudspeaker to announce something to everyone.",
+   "Storing information in a centralized data warehouse."
+  ],
+  "a": 0,
+  "e": [
+   "Prop drilling là truyền props qua nhiều component trung gian dù chúng không cần dùng.",
+   "Gửi thẳng thì không qua trung gian.",
+   "Giống Context, phát cho tất cả.",
+   "Giống Redux store."
+  ]
+ },
+ {
+  "n": 274,
+  "ch": 6,
+  "src": [
+   "242.32"
+  ],
+  "q": "In the Redux architecture, what is the main role of Saga?",
+  "o": [
+   "Creating events.",
+   "Handling tasks with side effects.",
+   "Storing the application's global state.",
+   "Updating the application's global state."
+  ],
+  "a": 1,
+  "e": [
+   "Là action.",
+   "Redux-Saga là middleware xử lý side effect như gọi API.",
+   "Là store.",
+   "Là reducer."
+  ],
+  "out": 1
+ },
+ {
+  "n": 275,
+  "ch": 6,
+  "src": [
+   "242.33"
+  ],
+  "q": "Which of the following actions can create an action that needs to be handled by Redux?",
+  "o": [
+   "The user enters numeric data.",
+   "The user presses the back button.",
+   "The user swipes to hide the application.",
+   "The user scrolls to the end of the list."
+  ],
+  "a": 3,
+  "e": [
+   "Chữ đang gõ thường để state cục bộ.",
+   "Do navigation xử lý.",
+   "Do hệ điều hành xử lý.",
+   "Cuộn hết danh sách thì tải thêm dữ liệu, cập nhật state toàn cục nên dispatch action."
+  ]
+ },
+ {
+  "n": 276,
+  "ch": 6,
+  "src": [
+   "242.40",
+   "231.22"
+  ],
+  "q": "What is the purpose of the `componentDidMount` method in React Native?",
+  "o": [
+   "It is called after the component has been rendered and added to the DOM.",
+   "It is called before the component is rendered and is used to fetch data.",
+   "It is called when the component receives new props from its parent component.",
+   "It is called when the component is about to be removed from the DOM."
+  ],
+  "a": 0,
+  "e": [
+   "Chạy một lần sau khi component đã hiện lên, hay dùng để gọi API.",
+   "Chạy sau chứ không trước khi hiển thị.",
+   "Gần với componentDidUpdate.",
+   "Là componentWillUnmount."
+  ]
+ },
+ {
+  "n": 277,
+  "ch": 6,
+  "src": [
+   "242.49",
+   "231.29"
+  ],
+  "q": "How do components in a React Native application access state from Redux?",
+  "o": [
+   "By modifying the global state directly.",
+   "By dispatching an action to update the state.",
+   "By subscribing to Redux to receive state updates.",
+   "By accessing the state through global variables."
+  ],
+  "a": 2,
+  "e": [
+   "Không bao giờ sửa trực tiếp.",
+   "Dispatch để thay đổi, không phải để đọc.",
+   "Subscribe với store (useSelector) để nhận state mới nhất.",
+   "Không dùng biến toàn cục."
+  ]
+ },
+ {
+  "n": 278,
+  "ch": 6,
+  "src": [
+   "242.75"
+  ],
+  "q": "Why are Class Components no longer favored in React Native?",
+  "o": [
+   "Class Components require more resources than Functional Components.",
+   "Class Components do not support modern hooks such as `useState` and `useEffect`.",
+   "Class Components cannot display complex user interfaces.",
+   "Class Components are not compatible with TypeScript."
+  ],
+  "a": 0,
+  "e": [
+   "Theo key đề: class component nặng và dài dòng hơn function component.",
+   "Câu này cũng đúng trên thực tế, đây là lý do hay được nhắc nhất.",
+   "Class vẫn làm được UI phức tạp.",
+   "Class dùng tốt với TypeScript."
+  ]
+ },
+ {
+  "n": 279,
+  "ch": 6,
+  "src": [
+   "232.2"
+  ],
+  "q": "Which function is responsible for defining the interface structure in a React Native class?",
+  "o": [
+   "`render()`.",
+   "`onLayout()`.",
+   "`componentDidMount()`.",
+   "`layout()`."
+  ],
+  "a": 0,
+  "e": [
+   "render() trả về JSX mô tả giao diện của class component.",
+   "onLayout là sự kiện báo kích thước sau khi bố trí.",
+   "Chạy sau khi đã hiện.",
+   "Không phải hàm của React class."
+  ]
+ },
+ {
+  "n": 280,
+  "ch": 6,
+  "src": [
+   "232.25",
+   "231.17"
+  ],
+  "q": "What problem does Redux solve in React Native application development?",
+  "o": [
+   "Centrally storing and managing the application's global state.",
+   "Managing navigation and routing in the application.",
+   "Handling asynchronous data access and API calls.",
+   "Providing a centralized place to store user authentication data."
+  ],
+  "a": 0,
+  "e": [
+   "Redux gom state toàn cục vào một store.",
+   "Là việc của React Navigation.",
+   "Cần thêm middleware (thunk, saga).",
+   "Chỉ là một trường hợp dùng, không phải vấn đề chính."
+  ]
+ },
+ {
+  "n": 281,
+  "ch": 6,
+  "src": [
+   "232.28",
+   "231.4"
+  ],
+  "q": "What is the effect of using \"state\" in React Native?",
+  "o": [
+   "Passing data down to child components.",
+   "Defining the state of the component.",
+   "Handling user interactions.",
+   "Defining the interface of the component."
+  ],
+  "a": 1,
+  "e": [
+   "Là props.",
+   "State là dữ liệu riêng của component; đổi state thì render lại.",
+   "Là hàm xử lý sự kiện.",
+   "Là JSX/render."
+  ]
+ },
+ {
+  "n": 282,
+  "ch": 6,
+  "src": [
+   "232.36"
+  ],
+  "q": "In the Redux architecture, what is the main role of the Store?",
+  "o": [
+   "Creating events.",
+   "Handling tasks with side effects.",
+   "Storing the application's global state.",
+   "Updating the application's global state."
+  ],
+  "a": 2,
+  "e": [
+   "Do action.",
+   "Do middleware.",
+   "Store là nơi giữ state toàn cục.",
+   "Do reducer."
+  ]
+ },
+ {
+  "n": 283,
+  "ch": 6,
+  "src": [
+   "232.37"
+  ],
+  "q": "Which of the following actions can create an action that needs to be handled by Redux?",
+  "o": [
+   "The user enters numeric data.",
+   "The user presses the back button.",
+   "The user swipes to hide the application.",
+   "The user pulls to refresh."
+  ],
+  "a": 3,
+  "e": [
+   "Thường để state cục bộ.",
+   "Do navigation xử lý.",
+   "Do hệ điều hành xử lý.",
+   "Kéo để làm mới sẽ tải lại dữ liệu chung nên cần dispatch action."
+  ]
+ },
+ {
+  "n": 284,
+  "ch": 6,
+  "src": [
+   "232.44"
+  ],
+  "q": "What is the purpose of the `componentWillUnmount()` method in React Native?",
+  "o": [
+   "It is called after the component has been rendered and added to the DOM.",
+   "It is called before the component is rendered and is used to fetch data.",
+   "It is called when the component receives new props from its parent component.",
+   "It is called when the component is about to be removed from the DOM."
+  ],
+  "a": 3,
+  "e": [
+   "Là componentDidMount.",
+   "Không đúng với hàm này.",
+   "Gần với componentDidUpdate.",
+   "Chạy ngay trước khi component bị gỡ, dùng để dọn listener, timer."
+  ]
+ },
+ {
+  "n": 285,
+  "ch": 6,
+  "src": [
+   "232.49"
+  ],
+  "q": "How do components in a React Native application change Redux's global state?",
+  "o": [
+   "By modifying the global state directly.",
+   "By dispatching an action to update the state.",
+   "By subscribing to Redux to update the state.",
+   "By accessing the state through global variables."
+  ],
+  "a": 1,
+  "e": [
+   "Vi phạm nguyên tắc immutable.",
+   "Muốn đổi state phải dispatch action, reducer tính state mới.",
+   "Subscribe để nhận, không để đổi.",
+   "Không dùng biến toàn cục."
+  ]
+ },
+ {
+  "n": 286,
+  "ch": 6,
+  "src": [
+   "232.56",
+   "222.57"
+  ],
+  "q": "What is the effect of using \"props\" in React Native?",
+  "o": [
+   "Passing data down to child components.",
+   "Defining the state of the component.",
+   "Handling user interactions.",
+   "Defining the interface of the component."
+  ],
+  "a": 0,
+  "e": [
+   "Props là dữ liệu cha truyền xuống con, con chỉ đọc.",
+   "Là state.",
+   "Là hàm xử lý sự kiện.",
+   "Là JSX/render."
+  ]
+ },
+ {
+  "n": 287,
+  "ch": 6,
+  "src": [
+   "222.23"
+  ],
+  "q": "What problem does Redux solve in React Native application development?",
+  "o": [
+   "Handling the flow of shared data across the component hierarchy.",
+   "Optimizing application performance and reducing memory usage.",
+   "Managing user authentication and authorization.",
+   "Allowing offline processing and data synchronization."
+  ],
+  "a": 0,
+  "e": [
+   "Redux giúp chia sẻ dữ liệu giữa các component mà không truyền props qua nhiều tầng.",
+   "Không phải để tối ưu bộ nhớ.",
+   "Không phải mục đích.",
+   "Không tự có, cần thư viện khác."
+  ]
+ },
+ {
+  "n": 288,
+  "ch": 6,
+  "src": [
+   "222.40"
+  ],
+  "q": "What can replace the life-cycle functions of a React Class?",
+  "o": [
+   "Hook.",
+   "Higher-Order Function.",
+   "Redux Middleware.",
+   "Higher-Order Component."
+  ],
+  "a": 0,
+  "e": [
+   "Hook như useEffect làm được việc của các hàm vòng đời.",
+   "Là khái niệm JS chung.",
+   "Xử lý side effect của Redux.",
+   "Dùng để tái sử dụng logic, không thay vòng đời."
+  ]
+ },
+ {
+  "n": 289,
+  "ch": 6,
+  "src": [
+   "221.23"
+  ],
+  "q": "What is the role of an action in Redux?",
+  "o": [
+   "Creating events corresponding to user interactions.",
+   "Selecting data to display on the interface.",
+   "Updating the application's global state.",
+   "Storing the application's global state."
+  ],
+  "a": 0,
+  "e": [
+   "Action là object mô tả chuyện vừa xảy ra, ví dụ {type: 'ADD_TODO'}.",
+   "Là selector.",
+   "Là reducer.",
+   "Là store."
+  ]
+ },
+ {
+  "n": 290,
+  "ch": 6,
+  "src": [
+   "221.40"
+  ],
+  "q": "What should be done when a component on the interface is about to be destroyed?",
+  "o": [
+   "Reload all data.",
+   "Recalculate the layout of that component.",
+   "Unregister the callbacks/listeners in use.",
+   "Delete user data."
+  ],
+  "a": 2,
+  "e": [
+   "Component sắp mất, tải lại vô ích.",
+   "Không cần tính lại.",
+   "Hủy listener, timer để tránh rò rỉ bộ nhớ.",
+   "Không được tự xóa dữ liệu người dùng."
+  ]
+ },
+ {
+  "n": 291,
+  "ch": 6,
+  "src": [
+   "221.56"
+  ],
+  "q": "Which function is NOT part of the life cycle of a React class?",
+  "o": [
+   "`componentWillRender()`.",
+   "`componentWillMount()`.",
+   "`render()`.",
+   "`componentDidUpdate()`."
+  ],
+  "a": 0,
+  "e": [
+   "React không có hàm componentWillRender().",
+   "Có thật, nay đã bị khuyến cáo không dùng.",
+   "Có thật, bắt buộc.",
+   "Có thật, chạy sau khi cập nhật."
+  ]
+ },
+ {
+  "n": 292,
+  "ch": 6,
+  "src": [
+   "221.57"
+  ],
+  "q": "Which life-cycle function of a React class can NOT be replaced by the `useEffect()` hook?",
+  "o": [
+   "`componentWillMount()`.",
+   "`componentDidMount()`.",
+   "`componentWillUnmount()`.",
+   "`componentDidUpdate()`."
+  ],
+  "a": 0,
+  "e": [
+   "useEffect chạy sau khi render nên không thay được hàm chạy trước khi mount.",
+   "Thay được với mảng phụ thuộc rỗng [].",
+   "Thay được bằng hàm cleanup trả về.",
+   "Thay được khi có mảng phụ thuộc."
+  ]
+ },
+ {
+  "n": 293,
+  "ch": 6,
+  "src": [
+   "231.45"
+  ],
+  "q": "What is the purpose of the Redux Store?",
+  "o": [
+   "Managing the screens in the application.",
+   "Managing the interface components.",
+   "Storing the application state.",
+   "Handling user authentication."
+  ],
+  "a": 2,
+  "e": [
+   "Là navigation.",
+   "Là React component.",
+   "Store giữ toàn bộ state của app.",
+   "Không phải việc của store."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 294,
+  "ch": 6,
+  "src": [
+   "232.7"
+  ],
+  "q": "Which problem may reduce the performance of the code above?",
+  "o": [
+   "The FlatList does not declare the `keyExtractor` property.",
+   "ScrollView is not used to display a large list of objects.",
+   "The `items` list is passed directly down to the FlatList.",
+   "The FlatList is re-rendered every time DetailScreen is updated."
+  ],
+  "a": 3,
+  "e": [
+   "item đã có key nên không phải vấn đề chính.",
+   "Danh sách lớn phải dùng FlatList, không phải ScrollView.",
+   "Truyền items xuống là cách dùng bình thường.",
+   "renderItem được tạo lại mỗi lần DetailScreen render nên FlatList thấy prop mới và render lại."
+  ],
+  "out": 1,
+  "ctx": "Code snippet (React Native):",
+  "code": "export DetailScreen = ({items}) => {\n  const renderItem = ({item}) => (\n    <View key={item.key}>\n      <Text>{item.title}</Text>\n    </View>\n  );\n\n  return (\n    // ...\n    <FlatList data={items} renderItem={renderItem} />;\n    // ...\n  );\n}"
+ },
+ {
+  "n": 295,
+  "ch": 6,
+  "src": [
+   "232.8"
+  ],
+  "q": "Which technique can be used to solve the performance problem above?",
+  "o": [
+   "Additionally declare the `keyExtractor` property in the FlatList.",
+   "Replace FlatList with ScrollView to display the list of objects.",
+   "Use the React Hook `useEffect` to copy the list of objects from props.",
+   "Wrap the `renderItem` function with the `useCallback` hook."
+  ],
+  "a": 3,
+  "e": [
+   "Không giải quyết việc tạo lại hàm.",
+   "ScrollView render hết một lần, còn chậm hơn.",
+   "Sao chép props chỉ gây render thêm.",
+   "useCallback giữ nguyên tham chiếu renderItem giữa các lần render nên FlatList không render thừa."
+  ],
+  "out": 1,
+  "ctx": "Code snippet (React Native):",
+  "code": "export DetailScreen = ({items}) => {\n  const renderItem = ({item}) => (\n    <View key={item.key}>\n      <Text>{item.title}</Text>\n    </View>\n  );\n\n  return (\n    // ...\n    <FlatList data={items} renderItem={renderItem} />;\n    // ...\n  );\n}"
+ },
+ {
+  "n": 296,
+  "ch": 6,
+  "src": [
+   "232.9"
+  ],
+  "q": "Which of the following properties can be used to improve the performance of the FlatList?",
+  "o": [
+   "`extraData`.",
+   "`removeClippedSubviews`.",
+   "`setItemLayout`.",
+   "`onViewableItemsChanged`."
+  ],
+  "a": 1,
+  "e": [
+   "extraData báo FlatList render lại khi dữ liệu ngoài đổi.",
+   "removeClippedSubviews gỡ view ngoài màn hình, giảm tải cho việc vẽ.",
+   "Tên đúng là getItemLayout, nên đây là bẫy.",
+   "Là callback báo mục nào đang thấy."
+  ],
+  "out": 1,
+  "ctx": "Code snippet (React Native):",
+  "code": "export DetailScreen = ({items}) => {\n  const renderItem = ({item}) => (\n    <View key={item.key}>\n      <Text>{item.title}</Text>\n    </View>\n  );\n\n  return (\n    // ...\n    <FlatList data={items} renderItem={renderItem} />;\n    // ...\n  );\n}"
+ },
+ {
+  "n": 297,
+  "ch": 7,
+  "src": [
+   "251.1"
+  ],
+  "q": "How does an \"on-change\" sensor work on a mobile device?",
+  "o": [
+   "It sends data only when the value changes significantly.",
+   "It sends data only once.",
+   "It sends data continuously at a fixed time interval.",
+   "It sends data on request from the application."
+  ],
+  "a": 0,
+  "e": [
+   "On-change chỉ báo khi giá trị đổi, ví dụ cảm biến tiệm cận, ánh sáng.",
+   "Đây là one-shot (báo một lần rồi tự tắt).",
+   "Đây là continuous, như gia tốc kế.",
+   "Đây là on-demand, app hỏi mới trả."
+  ]
+ },
+ {
+  "n": 298,
+  "ch": 7,
+  "src": [
+   "251.70"
+  ],
+  "q": "What does a sensor's \"sampling period\" mean?",
+  "o": [
+   "The time interval between two consecutive data collections.",
+   "The frequency of sending data to the server.",
+   "The longest operating time of the sensor.",
+   "The time the CPU takes to process sensor data."
+  ],
+  "a": 0,
+  "e": [
+   "Chu kỳ lấy mẫu là thời gian giữa hai lần đo; tần số = 1/chu kỳ.",
+   "Không liên quan gửi lên server.",
+   "Không phải thời gian hoạt động.",
+   "Không phải thời gian CPU xử lý."
+  ]
+ },
+ {
+  "n": 299,
+  "ch": 7,
+  "src": [
+   "251.78"
+  ],
+  "q": "How is the ambient light sensor in mobile devices mainly applied in practice to optimize the user experience in multimedia applications?",
+  "o": [
+   "Automatically adjusting the volume based on the surrounding noise level.",
+   "Detecting motion to activate an uninterrupted movie-watching mode.",
+   "Changing the screen brightness to save battery and reduce eye strain.",
+   "Balancing image colors to suit the lighting environment."
+  ],
+  "a": 2,
+  "e": [
+   "Độ ồn do micro đo.",
+   "Chuyển động do gia tốc kế.",
+   "Cảm biến ánh sáng đo độ sáng xung quanh để tự chỉnh độ sáng màn hình.",
+   "Có máy cân màu, nhưng công dụng chính vẫn là độ sáng."
+  ]
+ },
+ {
+  "n": 300,
+  "ch": 7,
+  "src": [
+   "242.43",
+   "231.8"
+  ],
+  "q": "Which sensor is commonly used to turn off the screen when there is an incoming call?",
+  "o": [
+   "Accelerometer.",
+   "Gyroscope.",
+   "Magnetic Field.",
+   "Proximity."
+  ],
+  "a": 3,
+  "e": [
+   "Đo gia tốc, chuyển động.",
+   "Đo tốc độ xoay.",
+   "Đo từ trường, làm la bàn.",
+   "Đưa máy lên tai thì cảm biến tiệm cận phát hiện vật gần và tắt màn hình."
+  ]
+ },
+ {
+  "n": 301,
+  "ch": 7,
+  "src": [
+   "242.45",
+   "231.24"
+  ],
+  "q": "What is the purpose of the accelerometer in a mobile device?",
+  "o": [
+   "Detecting nearby objects and adjusting the screen brightness.",
+   "Sensing changes in the position in which the device is held.",
+   "Monitoring the device temperature and preventing overheating.",
+   "Collecting fingerprint data for biometric authentication."
+  ],
+  "a": 1,
+  "e": [
+   "Là cảm biến tiệm cận.",
+   "Đo gia tốc, gồm cả trọng lực, nên biết máy đang nghiêng hay đổi tư thế.",
+   "Là cảm biến nhiệt độ.",
+   "Là cảm biến vân tay."
+  ]
+ },
+ {
+  "n": 302,
+  "ch": 7,
+  "src": [
+   "242.78",
+   "221.28"
+  ],
+  "q": "Which of the following services needs the user's consent before it can be used?",
+  "o": [
+   "Accessing Internet data over 4G/5G.",
+   "Displaying advertisements.",
+   "Accessing the camera.",
+   "Viewing the device's angle relative to True North."
+  ],
+  "a": 2,
+  "e": [
+   "App dùng Internet không cần hỏi.",
+   "Quảng cáo thường không cần hỏi; chỉ theo dõi cá nhân mới cần.",
+   "Camera là quyền nhạy cảm, hệ điều hành bắt buộc hỏi người dùng.",
+   "Đọc hướng la bàn thường không cần xin."
+  ]
+ },
+ {
+  "n": 303,
+  "ch": 7,
+  "src": [
+   "242.80"
+  ],
+  "q": "Which sensor in a mobile device is used to measure the distance between the device and a nearby object?",
+  "o": [
+   "Gyroscope.",
+   "Proximity.",
+   "Accelerometer.",
+   "Laser."
+  ],
+  "a": 1,
+  "e": [
+   "Đo tốc độ xoay.",
+   "Cảm biến tiệm cận đo khoảng cách (hoặc gần/xa) tới vật ở gần.",
+   "Đo gia tốc.",
+   "Laser/LiDAR chỉ có ở một số máy, không phải đáp án chuẩn."
+  ]
+ },
+ {
+  "n": 304,
+  "ch": 7,
+  "src": [
+   "232.47"
+  ],
+  "q": "Which sensor is used to determine the device's direction relative to North?",
+  "o": [
+   "Accelerometer.",
+   "Gyroscope.",
+   "Magnetic Field.",
+   "Proximity."
+  ],
+  "a": 2,
+  "e": [
+   "Đo gia tốc.",
+   "Đo tốc độ xoay.",
+   "Từ kế đo từ trường Trái Đất nên biết hướng Bắc (la bàn).",
+   "Đo vật ở gần."
+  ]
+ },
+ {
+  "n": 305,
+  "ch": 7,
+  "src": [
+   "232.70",
+   "221.34"
+  ],
+  "q": "Which of the following reporting modes is suitable for reading data from the accelerometer?",
+  "o": [
+   "Continuous.",
+   "On-demand.",
+   "On Change.",
+   "One Shot."
+  ],
+  "a": 0,
+  "e": [
+   "Gia tốc thay đổi liên tục nên phải đọc liên tục.",
+   "Chỉ hợp khi app hỏi từng lần.",
+   "Hợp với tiệm cận, ánh sáng.",
+   "Hợp với sự kiện một lần, như significant motion."
+  ]
+ },
+ {
+  "n": 306,
+  "ch": 7,
+  "src": [
+   "232.78"
+  ],
+  "q": "Which of the following services needs the user's consent before it can be used?",
+  "o": [
+   "Accessing Internet data over the mobile network.",
+   "Displaying personalized advertisements.",
+   "Saving photos to the device's storage.",
+   "Viewing information about the device's hardware."
+  ],
+  "a": 2,
+  "e": [
+   "Không phải hỏi quyền.",
+   "Dễ nhầm: theo dõi trên iOS cần hỏi, nhưng key đề chọn C.",
+   "Lưu ảnh vào thư viện máy cần quyền truy cập ảnh/bộ nhớ.",
+   "Đọc thông tin phần cứng cơ bản không cần hỏi."
+  ]
+ },
+ {
+  "n": 307,
+  "ch": 7,
+  "src": [
+   "222.25"
+  ],
+  "q": "What is an App Permission in the context of mobile applications?",
+  "o": [
+   "Access granted by the user to allow specific features and data of the device to be used.",
+   "An encryption method used to secure application data.",
+   "The process of granting the application developer administrative control over the user's device.",
+   "A legal framework governing the use of personal data by mobile applications."
+  ],
+  "a": 0,
+  "e": [
+   "Là quyền người dùng cấp để app dùng camera, vị trí, danh bạ...",
+   "Không phải mã hóa.",
+   "App không được quyền quản trị máy.",
+   "Là luật hoặc chính sách riêng tư."
+  ]
+ },
+ {
+  "n": 308,
+  "ch": 7,
+  "src": [
+   "222.28"
+  ],
+  "q": "Which action can help protect users' privacy when using mobile applications?",
+  "o": [
+   "Regularly reviewing and updating application permissions.",
+   "Freely sharing personal data with any application.",
+   "Disabling all application permissions to ensure privacy.",
+   "Allowing the application to access all available permissions for better functionality."
+  ],
+  "a": 0,
+  "e": [
+   "Định kỳ xem và gỡ quyền không cần giúp bảo vệ riêng tư.",
+   "Gây lộ dữ liệu.",
+   "Tắt hết thì app không chạy được.",
+   "Cấp hết quyền thì rủi ro cao."
+  ]
+ },
+ {
+  "n": 309,
+  "ch": 7,
+  "src": [
+   "222.34"
+  ],
+  "q": "Which sensor is commonly used for step counting and activity tracking in mobile devices?",
+  "o": [
+   "Accelerometer.",
+   "Gyroscope.",
+   "Magnetic Field.",
+   "Proximity."
+  ],
+  "a": 0,
+  "e": [
+   "Mỗi bước chân tạo dao động gia tốc lặp lại nên đếm được.",
+   "Đo xoay, chỉ hỗ trợ thêm.",
+   "Đo từ trường.",
+   "Đo vật ở gần."
+  ]
+ },
+ {
+  "n": 310,
+  "ch": 7,
+  "src": [
+   "222.35"
+  ],
+  "q": "What is the purpose of the proximity sensor in a mobile device?",
+  "o": [
+   "Detecting nearby objects and adjusting the screen brightness.",
+   "Scanning barcodes and QR codes.",
+   "Monitoring the device temperature and preventing overheating.",
+   "Collecting fingerprint data for biometric authentication."
+  ],
+  "a": 0,
+  "e": [
+   "Phát hiện vật ở gần, ví dụ tắt màn hình khi áp tai.",
+   "Là camera.",
+   "Là cảm biến nhiệt độ.",
+   "Là cảm biến vân tay."
+  ]
+ },
+ {
+  "n": 311,
+  "ch": 7,
+  "src": [
+   "221.25"
+  ],
+  "q": "Which of the following features on iOS does NOT need to request access permission from the user?",
+  "o": [
+   "Automatically suggesting an OTP from SMS messages.",
+   "Using the camera.",
+   "Creating a new event in the user's calendar.",
+   "Determining the exact location of the device."
+  ],
+  "a": 0,
+  "e": [
+   "iOS tự đọc OTP và gợi ý trên bàn phím; app không đọc được tin nhắn nên không cần quyền.",
+   "Phải xin quyền camera.",
+   "Phải xin quyền lịch.",
+   "Phải xin quyền vị trí."
+  ],
+  "out": 1
+ },
+ {
+  "n": 312,
+  "ch": 7,
+  "src": [
+   "221.35"
+  ],
+  "q": "Which of the following statements is true?",
+  "o": [
+   "Deprecated Sensor APIs do not need to be updated as long as they still work.",
+   "Current mobile devices all use a few common sensors from one manufacturer.",
+   "Continuous use of sensors can consume a lot of energy.",
+   "Values from sensors are always accurate."
+  ],
+  "a": 2,
+  "e": [
+   "API lỗi thời có thể bị gỡ ở bản OS sau.",
+   "Có rất nhiều nhà sản xuất.",
+   "Cảm biến chạy liên tục tốn pin, nên hủy đăng ký khi không dùng.",
+   "Cảm biến có nhiễu và sai số."
+  ]
+ },
+ {
+  "n": 313,
+  "ch": 7,
+  "src": [
+   "251.41"
+  ],
+  "q": "Which feature in the application above should the camera mainly serve?",
+  "o": [
+   "Recognizing the user to unlock the application.",
+   "Photographing receipts to automatically recognize expenses.",
+   "Recording the journey so that AI can calculate the number of kilometers.",
+   "Photographing scenery to suggest nearby restaurants."
+  ],
+  "a": 1,
+  "e": [
+   "Mở khóa là tính năng phụ, hệ điều hành đã có sẵn.",
+   "Chụp hóa đơn rồi nhận diện số tiền giúp nhập chi tiêu nhanh, đúng mục tiêu app.",
+   "Không thực tế và tốn pin.",
+   "Không liên quan quản lý chi phí."
+  ],
+  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip."
+ },
+ {
+  "n": 314,
+  "ch": 7,
+  "src": [
+   "242.37"
+  ],
+  "q": "Which feature in the application above can the camera serve?",
+  "o": [
+   "Creating a user profile.",
+   "Chatting online with potential companions.",
+   "Suggesting destinations based on images.",
+   "Verifying identity when registering an account."
+  ],
+  "a": 1,
+  "e": [
+   "Ảnh đại diện có thể chọn từ thư viện.",
+   "Theo key đề: camera phục vụ gọi video trò chuyện với bạn đồng hành.",
+   "Không phải tính năng được mô tả.",
+   "Hợp lý ngoài đời nhưng mô tả app không nhắc tới."
+  ],
+  "ctx": "The application \"TravelBuddy\" is a social network application that helps users find companions for trips. It allows users to create profiles and search for companions based on destination, travel interests and schedule. Users can chat, plan trips together, and share their travel experiences after the trip."
+ },
+ {
+  "n": 315,
+  "ch": 7,
+  "src": [
+   "232.41"
+  ],
+  "q": "Which feature in the application above can the camera serve?",
+  "o": [
+   "Food recognition.",
+   "Scanning payment codes.",
+   "Sharing on social networks.",
+   "Payment authentication."
+  ],
+  "a": 1,
+  "e": [
+   "Nhận diện món không cần thiết.",
+   "Quét mã QR để thanh toán là cách dùng camera thực tế nhất.",
+   "Chia sẻ không nhất thiết cần camera.",
+   "Xác thực thường dùng sinh trắc học/OTP."
+  ],
+  "ctx": "The problem of building a food ordering application."
+ },
+ {
+  "n": 316,
+  "ch": 8,
+  "src": [
+   "251.14"
+  ],
+  "q": "To publish an Android application on Google Play, which package format must developers use?",
+  "o": [
+   ".ipa",
+   ".app",
+   ".aab",
+   ".apk"
+  ],
+  "a": 2,
+  "e": [
+   ".ipa là gói của iOS.",
+   ".app là bản build iOS/macOS.",
+   "Google Play yêu cầu app mới nộp bằng .aab (Android App Bundle); Google sinh APK tối ưu cho từng máy.",
+   ".apk vẫn cài tay được nhưng không còn dùng để nộp app mới."
+  ]
+ },
+ {
+  "n": 317,
+  "ch": 8,
+  "src": [
+   "251.16"
+  ],
+  "q": "Company XYZ has deployed a customer management system and discovered that users have difficulty searching and sorting data. Which type of maintenance should be performed to solve this problem?",
+  "o": [
+   "Adaptive Maintenance.",
+   "Corrective Maintenance.",
+   "Perfective Maintenance.",
+   "Preventive Maintenance."
+  ],
+  "a": 2,
+  "e": [
+   "Adaptive là thích nghi với môi trường mới, ví dụ OS mới.",
+   "Corrective là sửa lỗi.",
+   "Phần mềm không lỗi nhưng khó dùng, sửa cho tốt hơn là bảo trì hoàn thiện (perfective).",
+   "Preventive là ngừa lỗi tương lai, ví dụ refactor."
+  ]
+ },
+ {
+  "n": 318,
+  "ch": 8,
+  "src": [
+   "251.35"
+  ],
+  "q": "Regarding the costs and benefits of deploying applications on official app stores such as the App Store and Google Play, which of the following is NOT mentioned as a main benefit?",
+  "o": [
+   "Developer support and resources from the platform.",
+   "Increased ability to reach a wide audience.",
+   "Ensured security and privacy for users.",
+   "Reduced cost of deploying the application to users."
+  ],
+  "a": 3,
+  "e": [
+   "Là lợi ích: có tài liệu, công cụ, hỗ trợ.",
+   "Là lợi ích: tiếp cận nhiều người.",
+   "Là lợi ích: app được kiểm duyệt.",
+   "Lên cửa hàng còn tốn phí (Google 25 USD, Apple 99 USD/năm, hoa hồng), nên không giúp giảm chi phí triển khai."
+  ]
+ },
+ {
+  "n": 319,
+  "ch": 8,
+  "src": [
+   "251.36"
+  ],
+  "q": "You need to use different API URLs for each environment (env). Which of the following setups is appropriate?",
+  "o": [
+   "Edit `node_modules` for each environment.",
+   "Hard-code them in the source code depending on the React Native environment variable.",
+   "Use environment variables in `app.config.js` with `extra` + EAS Secrets.",
+   "Switch according to environment data sent to a fixed web service."
+  ],
+  "a": 2,
+  "e": [
+   "node_modules bị ghi đè khi cài lại.",
+   "Hard-code dễ sai và lộ thông tin.",
+   "Cấu hình theo môi trường qua extra trong app.config.js, còn giá trị nhạy cảm để ở EAS Secrets.",
+   "Vẫn cần biết URL để gọi service đó, rối và không cần thiết."
+  ],
+  "out": 1
+ },
+ {
+  "n": 320,
+  "ch": 8,
+  "src": [
+   "251.42"
+  ],
+  "q": "Where is the configuration file for GitHub Actions usually located in a repository?",
+  "o": [
+   "`.github/workflows/*.yml`.",
+   "`ci/cd.yml`.",
+   "`.github/workflows/*.yml`.",
+   "`config/actions.yml`."
+  ],
+  "a": 2,
+  "e": [
+   "Nội dung giống hệt C, đề in trùng; key gốc tô C.",
+   "GitHub không đọc đường dẫn này.",
+   "GitHub Actions đọc file .yml trong thư mục .github/workflows/.",
+   "GitHub không đọc đường dẫn này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 321,
+  "ch": 8,
+  "src": [
+   "251.45"
+  ],
+  "q": "What are the benefits and limitations of updating a React Native application via OTA?",
+  "o": [
+   "It allows small bugs to be fixed quickly without resubmitting to the store, but applies only to the JS part.",
+   "It allows the entire application to be updated without review, but requires a continuous Internet connection.",
+   "It improves overall application performance, but may conflict with native modules.",
+   "It applies only to Android, not iOS; native changes must be resubmitted to the store for security review."
+  ],
+  "a": 0,
+  "e": [
+   "OTA đẩy thẳng JS và tài nguyên mới nên sửa lỗi nhanh, nhưng không đổi được phần native.",
+   "Không cập nhật được toàn bộ app.",
+   "OTA không nhằm tăng hiệu suất.",
+   "OTA chạy cả trên Android và iOS."
+  ]
+ },
+ {
+  "n": 322,
+  "ch": 8,
+  "src": [
+   "251.60"
+  ],
+  "q": "What is the purpose of unit tests in React Native?",
+  "o": [
+   "To check how complete the UI is.",
+   "To check the UI rendering speed.",
+   "To test each small function or component independently.",
+   "To check that the application runs on a real device."
+  ],
+  "a": 2,
+  "e": [
+   "Đây là kiểm thử giao diện.",
+   "Đây là đo hiệu năng.",
+   "Unit test kiểm tra từng đơn vị nhỏ, tách khỏi phần còn lại.",
+   "Đây là kiểm thử trên thiết bị/E2E."
+  ]
+ },
+ {
+  "n": 323,
+  "ch": 8,
+  "src": [
+   "251.64"
+  ],
+  "q": "What is Expo?",
+  "o": [
+   "A framework.",
+   "An OS for mobile devices.",
+   "A programming language.",
+   "A UI library."
+  ],
+  "a": 0,
+  "e": [
+   "Expo là framework kèm bộ công cụ xây trên React Native.",
+   "Không phải hệ điều hành.",
+   "Ngôn ngữ là JavaScript/TypeScript.",
+   "Expo rộng hơn nhiều so với thư viện UI."
+  ]
+ },
+ {
+  "n": 324,
+  "ch": 8,
+  "src": [
+   "251.76"
+  ],
+  "q": "Why must mobile application developers pay more attention to operating system update cycles than developers on other platforms such as desktop or web?",
+  "o": [
+   "The operating system's developer APIs change frequently.",
+   "The user interface often changes greatly across updates.",
+   "Users tend to update quickly to new versions of the mobile operating system.",
+   "Mobile operating system updates are usually very large."
+  ],
+  "a": 0,
+  "e": [
+   "Mỗi năm Android/iOS ra bản mới, đổi hoặc bỏ API và siết quyền, app phải cập nhật theo.",
+   "Giao diện có đổi nhưng không phải lý do chính.",
+   "Đúng với iOS nhưng Android cập nhật chậm và phân mảnh.",
+   "Dung lượng bản cập nhật không ảnh hưởng việc lập trình."
+  ]
+ },
+ {
+  "n": 325,
+  "ch": 8,
+  "src": [
+   "242.16",
+   "232.16"
+  ],
+  "q": "What is an advantage of publishing a mobile application through official stores such as the Apple App Store or Google Play Store, compared with third-party stores such as the Amazon Appstore?",
+  "o": [
+   "It allows users to be charged when downloading the application.",
+   "It supports login with accounts already available on the device, such as Apple ID or Google Account.",
+   "It combines many different payment methods in the application.",
+   "It optimizes the application for many different types of devices."
+  ],
+  "a": 3,
+  "e": [
+   "Cửa hàng thứ ba cũng cho thu phí.",
+   "Đăng nhập là do SDK, không phải do cửa hàng.",
+   "Cửa hàng chính thức thường còn hạn chế cách thanh toán.",
+   "Theo key đề: cửa hàng chính thức hỗ trợ phân phối bản phù hợp từng thiết bị (App Bundle, App Thinning)."
+  ]
+ },
+ {
+  "n": 326,
+  "ch": 8,
+  "src": [
+   "242.23",
+   "231.6"
+  ],
+  "q": "What is a limitation of deploying a React Native application through OTA updates?",
+  "o": [
+   "Limited ability to update some device features compared with the store version.",
+   "Longer update time and higher risk.",
+   "Dependence on the user's Internet connection to receive updates.",
+   "A separate version of the application is needed just for OTA updates."
+  ],
+  "a": 0,
+  "e": [
+   "OTA chỉ thay JS và tài nguyên; phần native (quyền, thư viện, tính năng máy) phải lên cửa hàng.",
+   "OTA nhanh hơn chờ duyệt.",
+   "Đúng thực tế nhưng bản từ cửa hàng cũng cần mạng, nên không phải hạn chế riêng.",
+   "Không cần bản riêng."
+  ]
+ },
+ {
+  "n": 327,
+  "ch": 8,
+  "src": [
+   "242.31"
+  ],
+  "q": "What is the application business model in which the free features are limited called?",
+  "o": [
+   "Freemium.",
+   "Premium.",
+   "Limited Access.",
+   "In-App Purchase."
+  ],
+  "a": 0,
+  "e": [
+   "Freemium = Free + Premium: dùng miễn phí bản giới hạn, trả tiền để mở hết.",
+   "Premium là trả tiền từ đầu.",
+   "Không phải tên mô hình kinh doanh.",
+   "IAP là cách thu tiền trong app, không phải tên mô hình này."
+  ],
+  "out": 1
+ },
+ {
+  "n": 328,
+  "ch": 8,
+  "src": [
+   "242.41",
+   "231.51"
+  ],
+  "q": "What is the tool provided by Google for managing the publishing of mobile applications?",
+  "o": [
+   "Google Store Studio.",
+   "Google Play Console.",
+   "Google Play Connect.",
+   "Google Play Store."
+  ],
+  "a": 1,
+  "e": [
+   "Không tồn tại.",
+   "Play Console là trang để nhà phát triển tải app lên, quản lý phát hành.",
+   "Không tồn tại; dễ nhầm với App Store Connect của Apple.",
+   "Play Store là nơi người dùng tải app."
+  ]
+ },
+ {
+  "n": 329,
+  "ch": 8,
+  "src": [
+   "242.46",
+   "231.37"
+  ],
+  "q": "What is the name of the tool commonly used to collect user behavior in React Native applications?",
+  "o": [
+   "Sentry Log.",
+   "Expo Analytics.",
+   "Firebase Storage.",
+   "Firebase Analytics."
+  ],
+  "a": 3,
+  "e": [
+   "Sentry thu thập lỗi.",
+   "Không phải công cụ phổ biến cho việc này.",
+   "Để lưu file.",
+   "Firebase Analytics ghi sự kiện, hành vi người dùng."
+  ]
+ },
+ {
+  "n": 330,
+  "ch": 8,
+  "src": [
+   "242.60",
+   "232.60",
+   "231.2"
+  ],
+  "q": "What is the name of Google's application distribution store on the Android operating system?",
+  "o": [
+   "Play Store.",
+   "App Store.",
+   "App Gallery.",
+   "Google Store."
+  ],
+  "a": 0,
+  "e": [
+   "Cửa hàng Android của Google là Play Store.",
+   "Của Apple.",
+   "Của Huawei (AppGallery).",
+   "Là nơi Google bán thiết bị."
+  ]
+ },
+ {
+  "n": 331,
+  "ch": 8,
+  "src": [
+   "232.35"
+  ],
+  "q": "Which of the following strategies serves the Freemium application business model?",
+  "o": [
+   "Only allowing registration with certain types of accounts.",
+   "Providing a limited number of application accesses per day.",
+   "Only allowing login on a single device.",
+   "Allowing advanced features to be tried for a certain period of time."
+  ],
+  "a": 3,
+  "e": [
+   "Là chính sách đăng ký.",
+   "Giới hạn lượt dùng là một dạng freemium có thật, nhưng key đề chọn dùng thử nâng cao.",
+   "Là chính sách thiết bị.",
+   "Cho dùng thử tính năng cao cấp để thuyết phục trả tiền."
+  ],
+  "out": 1
+ },
+ {
+  "n": 332,
+  "ch": 8,
+  "src": [
+   "222.5"
+  ],
+  "q": "What limitation does choosing Expo for developing a React Native application have compared with using pure React Native?",
+  "o": [
+   "Longer development and testing time.",
+   "TypeScript cannot be used.",
+   "The Android/iOS SDK must be installed on the developer's computer.",
+   "The application size is larger than the equivalent React Native application."
+  ],
+  "a": 3,
+  "e": [
+   "Expo làm nhanh hơn.",
+   "Expo hỗ trợ TypeScript.",
+   "Expo chính là để khỏi cần cài SDK.",
+   "Expo gói sẵn nhiều thư viện nên app thường to hơn."
+  ],
+  "out": 1
+ },
+ {
+  "n": 333,
+  "ch": 8,
+  "src": [
+   "222.24"
+  ],
+  "q": "Which service do we use to deploy OTA updates for Expo-based React Native applications?",
+  "o": [
+   "Expo Application Services.",
+   "Firebase OTA.",
+   "App Store Connect.",
+   "Expo CLI Update."
+  ],
+  "a": 0,
+  "e": [
+   "EAS (Expo Application Services) có EAS Update để đẩy OTA.",
+   "Không tồn tại.",
+   "Để quản lý app trên cửa hàng Apple.",
+   "Không phải tên dịch vụ."
+  ]
+ },
+ {
+  "n": 334,
+  "ch": 8,
+  "src": [
+   "222.27"
+  ],
+  "q": "What is the App Review process on app stores?",
+  "o": [
+   "Users rate and review the application after it is published.",
+   "Reviewers check and approve the application for distribution on the app store.",
+   "Marketing and promoting the application to increase its visibility.",
+   "Collecting user feedback and integrating it into application updates."
+  ],
+  "a": 1,
+  "e": [
+   "Là đánh giá của người dùng (ratings).",
+   "Cửa hàng kiểm tra app theo quy định rồi mới cho phát hành.",
+   "Là marketing/ASO.",
+   "Là thu thập phản hồi."
+  ]
+ },
+ {
+  "n": 335,
+  "ch": 8,
+  "src": [
+   "222.30"
+  ],
+  "q": "What is the tool provided by Apple for managing the publishing of mobile applications?",
+  "o": [
+   "Apple Store Studio.",
+   "Apple App Connect.",
+   "App Store Connect.",
+   "Apple App Store."
+  ],
+  "a": 2,
+  "e": [
+   "Không tồn tại.",
+   "Không tồn tại.",
+   "App Store Connect để tải app lên, quản lý phát hành trên App Store.",
+   "Là cửa hàng cho người dùng."
+  ]
+ },
+ {
+  "n": 336,
+  "ch": 8,
+  "src": [
+   "222.39"
+  ],
+  "q": "What is the name of the error collection tool commonly used in React Native applications?",
+  "o": [
+   "Sentry.",
+   "Expo Analytics.",
+   "Firebase Storage.",
+   "Google Analytics."
+  ],
+  "a": 0,
+  "e": [
+   "Sentry ghi crash và lỗi kèm stack trace.",
+   "Không phải công cụ ghi lỗi phổ biến.",
+   "Để lưu file.",
+   "Để phân tích hành vi."
+  ]
+ },
+ {
+  "n": 337,
+  "ch": 8,
+  "src": [
+   "222.52"
+  ],
+  "q": "What is the name of the application distribution store on the iOS operating system?",
+  "o": [
+   "PlayStore.",
+   "ApplePlay.",
+   "AppleStore.",
+   "AppStore."
+  ],
+  "a": 3,
+  "e": [
+   "Của Google.",
+   "Không tồn tại.",
+   "Apple Store là nơi bán thiết bị.",
+   "Cửa hàng iOS là App Store."
+  ]
+ },
+ {
+  "n": 338,
+  "ch": 8,
+  "src": [
+   "221.4"
+  ],
+  "q": "Which of the following needs special attention when providing long-term support for mobile applications?",
+  "o": [
+   "Operating system updates.",
+   "Changes in device hardware.",
+   "The cost of maintaining the application on the store.",
+   "The device's battery capacity over time."
+  ],
+  "a": 0,
+  "e": [
+   "Mỗi bản OS mới có thể đổi API, app phải cập nhật theo.",
+   "Phần cứng đổi chậm hơn và được OS che bớt.",
+   "Phí nhỏ và cố định.",
+   "Không phải việc của lập trình viên."
+  ]
+ },
+ {
+  "n": 339,
+  "ch": 8,
+  "src": [
+   "221.5"
+  ],
+  "q": "What benefit does choosing Expo for developing a React Native application bring compared with pure React Native?",
+  "o": [
+   "Support for more libraries.",
+   "TypeScript can be used.",
+   "There is no need to install the Android/iOS SDK.",
+   "Optimized application size compared with native applications."
+  ],
+  "a": 2,
+  "e": [
+   "RN thuần dùng được nhiều thư viện native hơn.",
+   "RN thuần cũng dùng được TypeScript.",
+   "Có Expo Go và build trên cloud nên không cần cài SDK.",
+   "App Expo thường to hơn."
+  ],
+  "out": 1
+ },
+ {
+  "n": 340,
+  "ch": 8,
+  "src": [
+   "221.6"
+  ],
+  "q": "What is the `app.config.js` file used for on the Expo platform?",
+  "o": [
+   "It contains the application's runtime settings, such as language and colors.",
+   "It contains the settings for launching or building the application.",
+   "It contains the settings for packaging JavaScript files into a JSBundle.",
+   "All of the above are wrong."
+  ],
+  "a": 1,
+  "e": [
+   "Cài đặt lúc chạy do app tự quản lý.",
+   "Chứa tên app, icon, quyền, bundle id... dùng khi khởi chạy và build.",
+   "Là metro.config.js.",
+   "Sai vì B đúng."
+  ],
+  "out": 1
+ },
+ {
+  "n": 341,
+  "ch": 8,
+  "src": [
+   "221.24"
+  ],
+  "q": "What is the disadvantage of updating React Native applications via OTA?",
+  "o": [
+   "Slow update speed.",
+   "Having to wait for store review.",
+   "Components related to the native layer cannot be updated.",
+   "The user's permission is required."
+  ],
+  "a": 2,
+  "e": [
+   "OTA rất nhanh.",
+   "OTA không phải chờ duyệt.",
+   "OTA chỉ thay JS và tài nguyên; phần native phải build lại và lên cửa hàng.",
+   "Thường tải ngầm, không hỏi."
+  ]
+ },
+ {
+  "n": 342,
+  "ch": 8,
+  "src": [
+   "221.27"
+  ],
+  "q": "What benefit does deploying mobile applications through official stores bring?",
+  "o": [
+   "Reducing application deployment costs.",
+   "Quickly bringing products to users.",
+   "Promoting products widely.",
+   "All of the above."
+  ],
+  "a": 2,
+  "e": [
+   "Còn tốn phí tài khoản, hoa hồng.",
+   "Phải chờ duyệt nên không nhanh.",
+   "Cửa hàng có hàng tỉ người dùng nên sản phẩm được biết rộng rãi.",
+   "Sai vì A và B không đúng."
+  ]
+ },
+ {
+  "n": 343,
+  "ch": 8,
+  "src": [
+   "221.30"
+  ],
+  "q": "What is the tool for managing the publishing of Android applications?",
+  "o": [
+   "Android Studio.",
+   "Google Play Store.",
+   "Google Play Console.",
+   "Google App Studio."
+  ],
+  "a": 2,
+  "e": [
+   "Là công cụ viết app.",
+   "Là cửa hàng cho người dùng.",
+   "Play Console để quản lý phát hành app Android.",
+   "Không tồn tại."
+  ]
+ },
+ {
+  "n": 344,
+  "ch": 8,
+  "src": [
+   "221.39"
+  ],
+  "q": "In which stage is data from analytics tools such as Firebase Analytics or Sentry exploited?",
+  "o": [
+   "Interface design.",
+   "Application implementation.",
+   "Program testing.",
+   "Application deployment."
+  ],
+  "a": 3,
+  "e": [
+   "Chưa có app.",
+   "Chỉ mới gắn SDK.",
+   "Chưa có dữ liệu người dùng thật.",
+   "Dữ liệu chỉ có khi người dùng thật dùng app, tức sau khi triển khai."
+  ]
+ },
+ {
+  "n": 345,
+  "ch": 8,
+  "src": [
+   "221.52"
+  ],
+  "q": "What is the cost of a Developer account for publishing Android applications?",
+  "o": [
+   "US$99.",
+   "US$19.",
+   "US$25.",
+   "US$59."
+  ],
+  "a": 2,
+  "e": [
+   "Là phí của Apple, mỗi năm.",
+   "Không đúng.",
+   "Google thu 25 USD, trả một lần.",
+   "Không đúng."
+  ]
+ },
+ {
+  "n": 346,
+  "ch": 8,
+  "src": [
+   "231.1"
+  ],
+  "q": "Can React Native applications be published through app stores and via OTA at the same time?",
+  "o": [
+   "Yes, both methods can be used depending on the requirements.",
+   "No, OTA updates only apply to testing and internal development.",
+   "Yes, but separate application versions need to be maintained for each method.",
+   "No, React Native applications can only be published through one of the two methods above."
+  ],
+  "a": 0,
+  "e": [
+   "Bản đầu lên cửa hàng, sau đó vá nhỏ phần JS bằng OTA; hai cách bổ sung nhau.",
+   "OTA dùng được cho người dùng thật.",
+   "Không cần tách hai bản riêng.",
+   "Dùng chung được cả hai."
+  ],
+  "guess": 1
+ },
+ {
+  "n": 347,
+  "ch": 8,
+  "src": [
+   "231.56"
+  ],
+  "q": "What is the purpose of the privacy policy in a mobile application?",
+  "o": [
+   "To prevent users from accessing certain features of the application.",
+   "To inform users about the application's data usage and collection activities.",
+   "To promote advertising targeted at users.",
+   "To comply with legal requirements and regulations."
+  ],
+  "a": 1,
+  "e": [
+   "Không nhằm chặn tính năng.",
+   "Chính sách cho người dùng biết app thu thập, dùng dữ liệu gì. Câu này có thể tranh cãi.",
+   "Không phải để quảng cáo.",
+   "Cũng đúng một phần: luật yêu cầu phải có, nhưng mục đích chính là thông báo."
+  ],
+  "guess": 1
+ }
+]
