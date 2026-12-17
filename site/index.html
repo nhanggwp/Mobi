@@ -31,6 +31,10 @@ h2:focus{outline:none}
 pre{overflow-x:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:.85rem;margin:10px 0}
 code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
 img{display:block;max-width:100%;max-height:340px;margin:0 auto 14px;border-radius:8px;background:#fff}
+figure{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+figure img{margin-bottom:8px}
+figcaption{font-size:.94rem}
+figcaption small{display:block;color:var(--mut)}
 .opt{display:flex;gap:10px;width:100%;text-align:left;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;cursor:pointer}
 .opt:disabled{cursor:default;color:inherit;opacity:1}
 .opt b{flex:none}
@@ -98,6 +102,7 @@ function draw(focus){
   const meta=el('div','meta',`Question ${q.n}`,el('span','',`Chương ${q.ch}`),el('span','',q.src.map(s=>s.replace('.','–Q')).join(', ')));
   if(q.out)meta.append(el('span','tag','Ngoài slide'));
   if(q.guess)meta.append(el('span','tag','Đáp án suy ra'));
+  if(q.fig&&S.ans[id(q)]===undefined)meta.append(el('span','','Có hình sau khi trả lời'));
   c.append(meta);
   if(q.ctx)c.append(el('div','ctx',q.ctx));
   if(q.code)c.append(el('pre','',el('code','',q.code)));
@@ -112,6 +117,7 @@ function draw(focus){
     const w=el('div','row'+(done?k===q.a?' ok':k===a?' no':'':''),b);
     if(done)w.append(el('div','why',el('strong','',k===q.a?'Vì sao đúng: ':'Không chọn: '),...rich(q.e[k])));
     c.append(w)});
+  if(done&&q.fig){const g=el('img');g.src=q.fig;g.alt=q.cap;c.append(el('figure','',g,el('figcaption','',q.cap,el('small','','Hình tự vẽ để minh họa, không có trong đề.'))))}
   if(done)r.textContent=a===q.a?'Chính xác!':`Chưa đúng. Đáp án là ${'ABCD'[q.a]}.`;
   h.after(r);
   if(focus)h.focus({preventScroll:true})}

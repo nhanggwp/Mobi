@@ -14,8 +14,11 @@ for i, q in enumerate(qs, 1):
         errors.append(f"#{i}: needs 4 options and 4 explanations")
     if q["a"] not in range(4):
         errors.append(f"#{i}: bad answer")
-    if "img" in q and not (site / q["img"]).is_file():
-        errors.append(f"#{i}: missing image {q['img']}")
+    for k in ("img", "fig"):
+        if k in q and not (site / q[k]).is_file():
+            errors.append(f"#{i}: missing image {q[k]}")
+    if "fig" in q and not q.get("cap", "").strip():
+        errors.append(f"#{i}: figure needs a caption")
 if errors:
     raise SystemExit("\n".join(errors))
 print(f"OK: {len(qs)} questions")

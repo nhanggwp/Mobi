@@ -5,6 +5,7 @@ Trang web ôn trắc nghiệm môn Phát triển Ứng dụng trên Thiết bị
 **Mở trang:** https://nhanggwp.github.io/Mobi/
 
 - `site/` – trang web (HTML tĩnh). Câu hỏi và giải thích nằm trong `site/questions.json`.
+- `scripts/figs.py` – vẽ hình minh họa cho các câu UI (`site/img/ui/`) và gắn vào câu hỏi. Hình này tự vẽ, không có trong đề.
 - `scripts/check.py` – kiểm tra dữ liệu câu hỏi.
 - `.github/workflows/pages.yml` – mỗi lần push lên `main` sẽ tự kiểm tra và đăng trang.
 

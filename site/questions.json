@@ -1296,7 +1296,9 @@
    "Wireframe rất nhẹ, không phải quá nặng.",
    "Lottie tạo animation; wireframe chỉ phác bố cục nên không cần, còn prototype mô phỏng trải nghiệm thật."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 61,
@@ -1318,7 +1320,9 @@
    "Asset là bảng hiển thị tài nguyên để kéo vào.",
    "Library là nơi quản lý và xuất bản các component dùng lại.",
    "Symbol là thuật ngữ của Sketch."
-  ]
+  ],
+  "fig": "img/ui/library.svg",
+  "cap": "Component là món dùng lại được (ví dụ nút bấm). Library là nơi gom và chia sẻ component cho nhiều dự án."
  },
  {
   "n": 62,
@@ -1339,7 +1343,9 @@
    "Không phải thành phần SWOT.",
    "Không phải thành phần SWOT.",
    "Không phải thành phần SWOT."
-  ]
+  ],
+  "fig": "img/ui/swot.svg",
+  "cap": "S và W là chuyện bên trong của mình, O và T đến từ bên ngoài."
  },
  {
   "n": 63,
@@ -1361,7 +1367,9 @@
    "Đúng nhưng chưa đủ.",
    "Đúng nhưng chưa đủ.",
    "Figma vẽ được từ wireframe, sketch đến mockup và cả prototype."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 64,
@@ -1382,7 +1390,9 @@
    "Không ảnh hưởng mục tiêu chính.",
    "Mua hàng là luồng cốt lõi, quyết định doanh thu nên phải mô phỏng kỹ nhất.",
    "Trường hợp phụ."
-  ]
+  ],
+  "fig": "img/ui/steps.svg",
+  "cap": "Việc dài được chia thành vài màn hình, mỗi màn chỉ làm một việc nên ít nhầm."
  },
  {
   "n": 65,
@@ -1403,7 +1413,9 @@
    "Animation thuộc prototype.",
    "High fidelity = đủ màu, font, hình, gần giống sản phẩm thật.",
    "Mockup là hình tĩnh, không thể hiện luồng backend."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 66,
@@ -1424,7 +1436,9 @@
    "Persona là hồ sơ người dùng mẫu, dựng từ dữ liệu và nghiên cứu.",
    "Đây là bước của user journey.",
    "Là cách thu dữ liệu; hợp lý về thực tế nhưng key đề chọn B."
-  ]
+  ],
+  "fig": "img/ui/persona.svg",
+  "cap": "Persona là hồ sơ người dùng mẫu, user story là nhu cầu viết ngắn gọn, user journey là các bước họ đi qua."
  },
  {
   "n": 67,
@@ -1467,7 +1481,9 @@
    "Asset là bảng tài nguyên.",
    "Thực tế muốn dùng chung nhiều dự án phải xuất bản qua Library; đề 251 và 232 câu 43 lại chọn Library.",
    "Symbol là của Sketch."
-  ]
+  ],
+  "fig": "img/ui/library.svg",
+  "cap": "Component là món dùng lại được (ví dụ nút bấm). Library là nơi gom và chia sẻ component cho nhiều dự án."
  },
  {
   "n": 69,
@@ -1490,7 +1506,9 @@
    "UX = User Experience, trải nghiệm người dùng.",
    "Không đúng thuật ngữ.",
    "Không đúng thuật ngữ."
-  ]
+  ],
+  "fig": "img/ui/uiux.svg",
+  "cap": "UI (User Interface) là phần nhìn thấy và bấm vào. UX (User Experience) là trải nghiệm khi dùng."
  },
  {
   "n": 70,
@@ -1513,7 +1531,9 @@
    "Không thuộc SWOT.",
    "Không thuộc SWOT.",
    "Không thuộc SWOT."
-  ]
+  ],
+  "fig": "img/ui/swot.svg",
+  "cap": "S và W là chuyện bên trong của mình, O và T đến từ bên ngoài."
  },
  {
   "n": 71,
@@ -1535,7 +1555,9 @@
    "Giao diện thân thiện là ưu điểm nội tại của app.",
    "Là yếu tố bên ngoài, tức cơ hội (Opportunity).",
    "Nói về tài chính dự án, không phải điểm mạnh của app."
-  ]
+  ],
+  "fig": "img/ui/swot.svg",
+  "cap": "S và W là chuyện bên trong của mình, O và T đến từ bên ngoài."
  },
  {
   "n": 72,
@@ -1557,7 +1579,9 @@
    "Mockup là sản phẩm thiết kế nên nằm ở bước Create.",
    "Empathize là thấu hiểu người dùng.",
    "Test là kiểm tra sau khi đã tạo."
-  ]
+  ],
+  "fig": "img/ui/process.svg",
+  "cap": "Wireframe, mockup và prototype đều được làm ở bước Create. Research là bước tìm hiểu người dùng."
  },
  {
   "n": 73,
@@ -1580,7 +1604,9 @@
    "Là hình tĩnh.",
    "Lottie làm animation, nên dùng ở mức prototype, nơi mô phỏng chuyển động."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 74,
@@ -1602,7 +1628,9 @@
    "Prototype bấm thử được nên cho thấy app hoạt động thế nào.",
    "Không liên quan marketing.",
    "Cũng là lợi ích thực tế nhưng key đề chọn B."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 75,
@@ -1644,7 +1672,9 @@
    "Là user flow hoặc use case diagram.",
    "Mẫu: \"Là..., tôi muốn..., để...\", nêu ngắn gọn nhu cầu người dùng.",
    "Là scenario."
-  ]
+  ],
+  "fig": "img/ui/persona.svg",
+  "cap": "Persona là hồ sơ người dùng mẫu, user story là nhu cầu viết ngắn gọn, user journey là các bước họ đi qua."
  },
  {
   "n": 77,
@@ -1687,7 +1717,9 @@
    "Tốt nhưng chậm hơn vẽ tay.",
    "Phác tay vài phút một bản, so sánh nhiều phương án rất nhanh.",
    "Chữ khó hình dung giao diện."
-  ]
+  ],
+  "fig": "img/ui/sketch.svg",
+  "cap": "Vẽ tay vài phương án trên giấy chỉ mất ít phút nên so sánh và đổi ý rất nhanh."
  },
  {
   "n": 79,
@@ -1708,7 +1740,9 @@
    "Là cách dựng persona.",
    "Theo key đề: journey là chuỗi bước người dùng đi qua nên phải xác định các bước đó.",
    "Là cách thu dữ liệu nghiên cứu."
-  ]
+  ],
+  "fig": "img/ui/persona.svg",
+  "cap": "Persona là hồ sơ người dùng mẫu, user story là nhu cầu viết ngắn gọn, user journey là các bước họ đi qua."
  },
  {
   "n": 80,
@@ -1729,7 +1763,9 @@
    "Là prototype.",
    "Wireframe chốt bố cục và nội dung, kiểm tra đúng yêu cầu trước khi thiết kế chi tiết.",
    "Chủ yếu ở bước thử prototype."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 81,
@@ -1750,7 +1786,9 @@
    "Không thay cho kiểm thử.",
    "Không phải mục đích trực tiếp.",
    "Không phải mục đích chính."
-  ]
+  ],
+  "fig": "img/ui/process.svg",
+  "cap": "Wireframe, mockup và prototype đều được làm ở bước Create. Research là bước tìm hiểu người dùng."
  },
  {
   "n": 82,
@@ -1772,7 +1810,9 @@
    "Mockup cần màu sắc chi tiết, dùng Figma.",
    "Không chuyên cho prototype."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 83,
@@ -1793,7 +1833,9 @@
    "Để đo lường.",
    "Experience Map ghi lại cảm xúc người dùng ở từng bước.",
    "Để ai cũng dùng được."
-  ]
+  ],
+  "fig": "img/ui/journey.svg",
+  "cap": "Experience map vẽ cảm xúc của người dùng lên xuống qua từng bước, nhờ đó biết chỗ nào làm họ khó chịu."
  },
  {
   "n": 84,
@@ -1814,7 +1856,9 @@
    "Không thuộc SWOT.",
    "Không thuộc SWOT.",
    "Không thuộc SWOT."
-  ]
+  ],
+  "fig": "img/ui/swot.svg",
+  "cap": "S và W là chuyện bên trong của mình, O và T đến từ bên ngoài."
  },
  {
   "n": 85,
@@ -1835,7 +1879,9 @@
    "Prototype để người dùng thật thử, phát hiện vấn đề sớm.",
    "Là tài liệu bàn giao/design system.",
    "Có ích nhưng không phải mục đích chính."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 86,
@@ -1856,7 +1902,9 @@
    "Prototype được làm ra ở bước Create, rồi mới đem đi Test.",
    "Là thấu hiểu người dùng.",
    "Test dùng prototype, không tạo ra nó."
-  ]
+  ],
+  "fig": "img/ui/process.svg",
+  "cap": "Wireframe, mockup và prototype đều được làm ở bước Create. Research là bước tìm hiểu người dùng."
  },
  {
   "n": 87,
@@ -1877,7 +1925,9 @@
    "Là việc của prototype.",
    "Wireframe giúp soát xem đủ tính năng, đúng bố cục chưa.",
    "Sai vì A và B không đúng."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 88,
@@ -1961,7 +2011,9 @@
    "Không đúng thuật ngữ.",
    "UI = User Interface, giao diện người dùng.",
    "Không đúng thuật ngữ."
-  ]
+  ],
+  "fig": "img/ui/uiux.svg",
+  "cap": "UI (User Interface) là phần nhìn thấy và bấm vào. UX (User Experience) là trải nghiệm khi dùng."
  },
  {
   "n": 92,
@@ -1983,7 +2035,9 @@
    "Cũng gây tranh cãi, vì prototype thường chỉ cần luồng chính; key đề chọn C.",
    "Sai vì lập trình viên nên tham gia để đánh giá tính khả thi.",
    "Đúng."
-  ]
+  ],
+  "fig": "img/ui/levels.svg",
+  "cap": "Wireframe là khung trắng đen, mockup có màu và nội dung như thật, prototype bấm được và chuyển màn hình."
  },
  {
   "n": 93,
@@ -2004,7 +2058,9 @@
    "Không thuộc SWOT.",
    "S = Strengths, điểm mạnh.",
    "Không thuộc SWOT."
-  ]
+  ],
+  "fig": "img/ui/swot.svg",
+  "cap": "S và W là chuyện bên trong của mình, O và T đến từ bên ngoài."
  },
  {
   "n": 94,
@@ -2025,7 +2081,9 @@
    "Là nghiên cứu.",
    "Là thấu hiểu người dùng.",
    "Là kiểm thử."
-  ]
+  ],
+  "fig": "img/ui/process.svg",
+  "cap": "Wireframe, mockup và prototype đều được làm ở bước Create. Research là bước tìm hiểu người dùng."
  },
  {
   "n": 95,
@@ -2113,7 +2171,9 @@
    "Nhập càng nhanh, càng ít thao tác thì người dùng càng chịu ghi đủ.",
    "Thưởng cho việc truy cập chứ không giúp việc ghi dễ hơn."
   ],
-  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip."
+  "ctx": "The application \"TravelSaver\" helps users manage travel expenses, record each transaction, categorize spending, set limits and track the total cost of each trip.",
+  "fig": "img/ui/quickadd.svg",
+  "cap": "Nhập nhanh trong vài chạm và có gợi ý sẵn thì người dùng mới chịu ghi đều."
  },
  {
   "n": 99,
@@ -2382,7 +2442,9 @@
    "Kéo giãn ngang làm méo ảnh.",
    "Bo góc bằng nửa chiều rộng (hoặc số rất lớn) thì ảnh vuông thành hình tròn ở mọi kích thước."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/avatar.svg",
+  "cap": "Ảnh vuông có borderRadius bằng nửa chiều rộng (hoặc số rất lớn) thì thành hình tròn."
  },
  {
   "n": 111,
@@ -2404,7 +2466,9 @@
    "Prop này không tồn tại.",
    "Prop này không tồn tại; muốn dính đầu dùng stickyHeaderIndices."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/header.svg",
+  "cap": "ListHeaderComponent hiện phần tử ở đầu danh sách, phía trên các item."
  },
  {
   "n": 112,
@@ -2425,7 +2489,9 @@
    "Giọng nói có dùng nhưng không phổ biến bằng.",
    "Nút vật lý nay chỉ còn vài nút như nguồn, âm lượng.",
    "Đây là kiểu tương tác của máy tính."
-  ]
+  ],
+  "fig": "img/ui/gesture.svg",
+  "cap": "Trên điện thoại, thao tác chính là cử chỉ ngón tay trên màn hình cảm ứng."
  },
  {
   "n": 113,
@@ -2446,7 +2512,9 @@
    "Đen là màu chữ hoặc nền bình thường.",
    "Màu xám, nhạt là quy ước cho nút không bấm được.",
    "Đỏ thường báo lỗi hoặc hành động nguy hiểm."
-  ]
+  ],
+  "fig": "img/ui/disabled.svg",
+  "cap": "Nút bị vô hiệu hóa thường có màu xám để người dùng biết là chưa bấm được."
  },
  {
   "n": 114,
@@ -2467,7 +2535,9 @@
    "Cử chỉ vuốt đã quen thuộc, tự nhiên và không chiếm chỗ trên màn hình.",
    "Cửa hàng không bắt buộc.",
    "Điện thoại vẫn có nút refresh được."
-  ]
+  ],
+  "fig": "img/ui/pull.svg",
+  "cap": "Pull-to-refresh: kéo danh sách xuống rồi thả, app tải lại nội dung mới."
  },
  {
   "n": 115,
@@ -2489,7 +2559,9 @@
    "FF ở cặp cuối là xanh dương.",
    "FF ở cặp giữa là xanh lá."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/hex.svg",
+  "cap": "Mã #RRGGBB: 2 số đầu là đỏ, 2 số giữa là xanh lá, 2 số cuối là xanh dương. FF là nhiều nhất, 00 là không có."
  },
  {
   "n": 116,
@@ -2511,7 +2583,9 @@
    "React Native mặc định xếp theo cột (column), khác với web.",
    "Không có giá trị này."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/flex.svg",
+  "cap": "React Native mặc định xếp dọc (column), khác với web mặc định là row."
  },
  {
   "n": 117,
@@ -2533,7 +2607,9 @@
    "Form có số phần tử ít và cố định, nên render hết một lần bằng ScrollView là hợp lý.",
    "Cần virtualization thì phải dùng FlatList."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/scroll.svg",
+  "cap": "ScrollView vẽ hết mọi thứ một lần, hợp với form. FlatList chỉ vẽ phần gần màn hình, hợp với danh sách dài."
  },
  {
   "n": 118,
@@ -2554,7 +2630,9 @@
    "Nhiều hiệu ứng nổi bật lại phá phân cấp.",
    "Dùng kích thước, màu, vị trí để mắt nhìn vào phần quan trọng trước.",
    "Không liên quan số layer khi thiết kế."
-  ]
+  ],
+  "fig": "img/ui/hierarchy.svg",
+  "cap": "Chữ to, đậm và màu nổi dẫn mắt người dùng tới nội dung quan trọng nhất trước."
  },
  {
   "n": 119,
@@ -2577,7 +2655,9 @@
    "Không phải vấn đề bản quyền.",
    "Dùng mẫu quen thuộc thì người dùng không phải học lại cách dùng.",
    "Không phải mục đích chính."
-  ]
+  ],
+  "fig": "img/ui/convention.svg",
+  "cap": "Ai cũng quen các biểu tượng này, nên dùng đúng quy ước thì khỏi phải học lại."
  },
  {
   "n": 120,
@@ -2598,7 +2678,9 @@
    "Đẩy nội dung lên (KeyboardAvoidingView trong RN) để ô đang nhập luôn thấy được.",
    "Chia bước không giải quyết việc bị che.",
    "Thu nhỏ làm khó đọc, khó bấm."
-  ]
+  ],
+  "fig": "img/ui/keyboard.svg",
+  "cap": "Khi bàn phím hiện lên, nội dung được đẩy lên để ô đang nhập không bị che."
  },
  {
   "n": 121,
@@ -2619,7 +2701,9 @@
    "Nhiều mục, thiếu chỗ là lý do dùng hamburger.",
    "Có 3 đến 5 chức năng chính cần truy cập nhanh thì nên dùng bottom navigation.",
    "Muốn gọn tối đa là lý do dùng hamburger."
-  ]
+  ],
+  "fig": "img/ui/nav.svg",
+  "cap": "Hamburger giấu được nhiều mục phụ. Bottom navigation luôn hiện, hợp với 3 đến 5 mục chính cần bấm nhanh."
  },
  {
   "n": 122,
@@ -2640,7 +2724,9 @@
    "Nhồi hết như desktop sẽ rất chật.",
    "AI không biết chắc người dùng muốn tìm gì.",
    "Ép xoay màn hình gây khó chịu."
-  ]
+  ],
+  "fig": "img/ui/sheet.svg",
+  "cap": "Bộ lọc nằm trong bottom sheet, bấm mới trượt lên nên kết quả vẫn đủ chỗ hiển thị."
  },
  {
   "n": 123,
@@ -2661,7 +2747,9 @@
    "Chip hiện nay đủ sức.",
    "Màn hình nhỏ, chia nhiều cửa sổ thì rất khó theo dõi.",
    "Đa nhiệm không phải bad practice, chỉ là thiếu chỗ."
-  ]
+  ],
+  "fig": "img/ui/desktop.svg",
+  "cap": "Máy tính đủ rộng để mở nhiều cửa sổ và có chuột, bàn phím. Điện thoại nhỏ nên thường xem một màn hình mỗi lúc."
  },
  {
   "n": 124,
@@ -2683,7 +2771,9 @@
    "Ít phổ biến hơn.",
    "Chỉ còn vài nút vật lý.",
    "Bàn phím ảo chỉ dùng khi nhập chữ."
-  ]
+  ],
+  "fig": "img/ui/gesture.svg",
+  "cap": "Trên điện thoại, thao tác chính là cử chỉ ngón tay trên màn hình cảm ứng."
  },
  {
   "n": 125,
@@ -2705,7 +2795,9 @@
    "Xanh dương là #0000FF.",
    "Đỏ là #FF0000."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/hex.svg",
+  "cap": "Mã #RRGGBB: 2 số đầu là đỏ, 2 số giữa là xanh lá, 2 số cuối là xanh dương. FF là nhiều nhất, 00 là không có."
  },
  {
   "n": 126,
@@ -2727,7 +2819,9 @@
    "Tùy biến giao diện phổ biến hơn ở desktop.",
    "Quan trọng như nhau ở cả hai.",
    "Thiết bị ngoại vi gắn với desktop nhiều hơn."
-  ]
+  ],
+  "fig": "img/ui/responsive.svg",
+  "cap": "Cùng một nội dung phải tự co giãn theo kích thước và độ phân giải của từng màn hình."
  },
  {
   "n": 127,
@@ -2749,7 +2843,9 @@
    "Phải là HSLA mới có alpha.",
    "Tên màu như \"red\" luôn đục."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/alpha.svg",
+  "cap": "Hai số cuối của #RRGGBBAA là kênh alpha, dùng để chỉnh độ trong suốt."
  },
  {
   "n": 128,
@@ -2771,7 +2867,9 @@
    "FF ở cặp đầu là đỏ.",
    "Xanh lơ (cyan)."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/hex.svg",
+  "cap": "Mã #RRGGBB: 2 số đầu là đỏ, 2 số giữa là xanh lá, 2 số cuối là xanh dương. FF là nhiều nhất, 00 là không có."
  },
  {
   "n": 129,
@@ -2792,7 +2890,9 @@
    "Cho vào dùng ngay giúp người mới trải nghiệm nhanh, đỡ bỏ app ở màn hình đăng nhập.",
    "Không đăng nhập không làm tăng bảo mật.",
    "Vẫn có thể lưu dữ liệu trên máy."
-  ]
+  ],
+  "fig": "img/ui/guest.svg",
+  "cap": "Cho xem trước không cần đăng nhập, chỉ hỏi khi tính năng thật sự cần tài khoản."
  },
  {
   "n": 130,
@@ -2815,7 +2915,9 @@
    "TextInput là component nhập chữ có sẵn của React Native.",
    "Không tồn tại."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/textinput.svg",
+  "cap": "TextInput là ô để gõ chữ. Thêm secureTextEntry={true} thì chữ gõ vào bị che."
  },
  {
   "n": 131,
@@ -2836,7 +2938,9 @@
    "Không nói về thứ tự sắp xếp.",
    "Tách bước thanh toán sang màn hình riêng là chia nhỏ tác vụ.",
    "Không nói về làm nổi bật nút."
-  ]
+  ],
+  "fig": "img/ui/steps.svg",
+  "cap": "Việc dài được chia thành vài màn hình, mỗi màn chỉ làm một việc nên ít nhầm."
  },
  {
   "n": 132,
@@ -2857,7 +2961,9 @@
    "Nhiều chữ khó đọc trên màn hình nhỏ.",
    "Nhiều nút gây rối, dễ bấm nhầm.",
    "Chỗ ít nên chỉ hiện thông tin chính, chi tiết để màn hình sau."
-  ]
+  ],
+  "fig": "img/ui/declutter.svg",
+  "cap": "Màn hình nhỏ nên chỉ giữ thông tin chính và ít nút. Phần phụ ẩn đi, bấm vào mới hiện."
  },
  {
   "n": 133,
@@ -2879,7 +2985,9 @@
    "Mạng có thể yếu hoặc mất, UX phải tính đến loading, lỗi, offline.",
    "Thuộc về tối ưu kỹ thuật hơn.",
    "Ít ảnh hưởng UX chung."
-  ]
+  ],
+  "fig": "img/ui/offline.svg",
+  "cap": "Mạng di động hay chập chờn, nên phải thiết kế cả lúc mất mạng: báo rõ, cho xem dữ liệu đã lưu, có nút thử lại."
  },
  {
   "n": 134,
@@ -2901,7 +3009,9 @@
    "Có ở laptop.",
    "Gần như không còn dùng để nhập chữ.",
    "Điện thoại hiện bàn phím ảo trên màn hình khi nhập."
-  ]
+  ],
+  "fig": "img/ui/inputs.svg",
+  "cap": "Bàn phím ảo đổi theo loại dữ liệu: ô email có sẵn phím @, ô số chỉ hiện các phím số."
  },
  {
   "n": 135,
@@ -2923,7 +3033,9 @@
    "keyboardType không có giá trị này, và chỉ đổi loại bàn phím.",
    "Prop này không tồn tại."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/textinput.svg",
+  "cap": "TextInput là ô để gõ chữ. Thêm secureTextEntry={true} thì chữ gõ vào bị che."
  },
  {
   "n": 136,
@@ -2944,7 +3056,9 @@
    "Ít dùng.",
    "Quá chung, không phải kiểu tương tác chính.",
    "Máy tính dùng chuột và bàn phím là chính."
-  ]
+  ],
+  "fig": "img/ui/desktop.svg",
+  "cap": "Máy tính đủ rộng để mở nhiều cửa sổ và có chuột, bàn phím. Điện thoại nhỏ nên thường xem một màn hình mỗi lúc."
  },
  {
   "n": 137,
@@ -2966,7 +3080,9 @@
    "Xanh dương là #0000FF.",
    "Đỏ là #FF0000."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/hex.svg",
+  "cap": "Mã #RRGGBB: 2 số đầu là đỏ, 2 số giữa là xanh lá, 2 số cuối là xanh dương. FF là nhiều nhất, 00 là không có."
  },
  {
   "n": 138,
@@ -2989,7 +3105,9 @@
    "Không còn chủ yếu dùng nút.",
    "Hai loại có cách nhập khác nhau."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/wearable.svg",
+  "cap": "Điện thoại nhập chủ yếu bằng chạm. Đồng hồ màn hình nhỏ nên kết hợp thêm nút xoay và giọng nói."
  },
  {
   "n": 139,
@@ -3011,7 +3129,9 @@
    "Để đo lường.",
    "Để hiểu cảm xúc, hành trình người dùng.",
    "Accessibility: làm app dùng được cho cả người khuyết tật, tức mọi người."
-  ]
+  ],
+  "fig": "img/ui/a11y.svg",
+  "cap": "Chữ lớn, màu tương phản, nút to và nhãn cho trình đọc màn hình giúp người khuyết tật dùng được app."
  },
  {
   "n": 140,
@@ -3033,7 +3153,9 @@
    "Ẩn bớt thứ phụ là decluttering, dọn giao diện.",
    "Nói về việc nhập liệu.",
    "Nói về chia bước."
-  ]
+  ],
+  "fig": "img/ui/declutter.svg",
+  "cap": "Màn hình nhỏ nên chỉ giữ thông tin chính và ít nút. Phần phụ ẩn đi, bấm vào mới hiện."
  },
  {
   "n": 141,
@@ -3055,7 +3177,9 @@
    "Thường chỉ sửa vài trường.",
    "Hệ thống tự tính.",
    "Hồ sơ doanh nghiệp có nhiều trường nên chia bước cho đỡ ngợp."
-  ]
+  ],
+  "fig": "img/ui/steps.svg",
+  "cap": "Việc dài được chia thành vài màn hình, mỗi màn chỉ làm một việc nên ít nhầm."
  },
  {
   "n": 142,
@@ -3078,7 +3202,9 @@
    "Flexbox là cơ chế bố cục, không phải component.",
    "Không có component này."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/view.svg",
+  "cap": "View là khối cơ bản để dựng bố cục và lồng nhau được. Chữ phải nằm trong Text."
  },
  {
   "n": 143,
@@ -3100,7 +3226,9 @@
    "Đỏ.",
    "Xanh lơ (cyan)."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/hex.svg",
+  "cap": "Mã #RRGGBB: 2 số đầu là đỏ, 2 số giữa là xanh lá, 2 số cuối là xanh dương. FF là nhiều nhất, 00 là không có."
  },
  {
   "n": 144,
@@ -3121,7 +3249,9 @@
    "Xem tin, xem sản phẩm thì không cần biết bạn là ai.",
    "Không phải lý do chính về trải nghiệm.",
    "Không trực tiếp tăng gói trả phí."
-  ]
+  ],
+  "fig": "img/ui/guest.svg",
+  "cap": "Cho xem trước không cần đăng nhập, chỉ hỏi khi tính năng thật sự cần tài khoản."
  },
  {
   "n": 145,
@@ -3142,7 +3272,9 @@
    "Nhiều chữ khó đọc.",
    "Ít nút thì đỡ rối, đỡ bấm nhầm trên màn hình nhỏ.",
    "Hiện chi tiết gây quá tải."
-  ]
+  ],
+  "fig": "img/ui/declutter.svg",
+  "cap": "Màn hình nhỏ nên chỉ giữ thông tin chính và ít nút. Phần phụ ẩn đi, bấm vào mới hiện."
  },
  {
   "n": 146,
@@ -3163,7 +3295,9 @@
    "Thuộc tối ưu kỹ thuật hơn.",
    "Mạng chập chờn nên UX phải tính đến loading và offline.",
    "Ít ảnh hưởng UX chung."
-  ]
+  ],
+  "fig": "img/ui/offline.svg",
+  "cap": "Mạng di động hay chập chờn, nên phải thiết kế cả lúc mất mạng: báo rõ, cho xem dữ liệu đã lưu, có nút thử lại."
  },
  {
   "n": 147,
@@ -3185,7 +3319,9 @@
    "Không có sẵn trong RN.",
    "Không có sẵn."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 148,
@@ -3206,7 +3342,9 @@
    "Là máy tính.",
    "Màn hình điện thoại không lớn.",
    "Điện thoại có màn hình nhỏ và dùng cảm ứng."
-  ]
+  ],
+  "fig": "img/ui/gesture.svg",
+  "cap": "Trên điện thoại, thao tác chính là cử chỉ ngón tay trên màn hình cảm ứng."
  },
  {
   "n": 149,
@@ -3227,7 +3365,9 @@
    "Có ở laptop.",
    "Dùng để xác thực.",
    "Chạm, vuốt thay cho phím mũi tên."
-  ]
+  ],
+  "fig": "img/ui/gesture.svg",
+  "cap": "Trên điện thoại, thao tác chính là cử chỉ ngón tay trên màn hình cảm ứng."
  },
  {
   "n": 150,
@@ -3248,7 +3388,9 @@
    "Đúng nhưng chưa đủ.",
    "Đúng nhưng chưa đủ.",
    "Cả ba ý đều là khác biệt, theo key đề."
-  ]
+  ],
+  "fig": "img/ui/desktop.svg",
+  "cap": "Máy tính đủ rộng để mở nhiều cửa sổ và có chuột, bàn phím. Điện thoại nhỏ nên thường xem một màn hình mỗi lúc."
  },
  {
   "n": 151,
@@ -3269,7 +3411,9 @@
    "Di động có split view, dù hạn chế.",
    "Đa điểm là thế mạnh của di động.",
    "Phím tắt như Ctrl+C cần bàn phím vật lý."
-  ]
+  ],
+  "fig": "img/ui/desktop.svg",
+  "cap": "Máy tính đủ rộng để mở nhiều cửa sổ và có chuột, bàn phím. Điện thoại nhỏ nên thường xem một màn hình mỗi lúc."
  },
  {
   "n": 152,
@@ -3290,7 +3434,9 @@
    "Ảnh hưởng UX hơn là UI.",
    "Là vấn đề hiệu năng.",
    "Không quyết định bố cục."
-  ]
+  ],
+  "fig": "img/ui/responsive.svg",
+  "cap": "Cùng một nội dung phải tự co giãn theo kích thước và độ phân giải của từng màn hình."
  },
  {
   "n": 153,
@@ -3312,7 +3458,9 @@
    "Là của HTML.",
    "View là khối cơ bản để dựng giao diện."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/view.svg",
+  "cap": "View là khối cơ bản để dựng bố cục và lồng nhau được. Chữ phải nằm trong Text."
  },
  {
   "n": 154,
@@ -3334,7 +3482,9 @@
    "RN không có class CSS mặc định.",
    "Không hỗ trợ mặc định."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/style.svg",
+  "cap": "Trong React Native, style là một object JavaScript truyền qua prop style, không dùng file CSS."
  },
  {
   "n": 155,
@@ -3356,7 +3506,9 @@
    "Lồng quá sâu có ảnh hưởng hiệu năng, nhưng key đề chọn A.",
    "View lồng trong View bình thường."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/view.svg",
+  "cap": "View là khối cơ bản để dựng bố cục và lồng nhau được. Chữ phải nằm trong Text."
  },
  {
   "n": 156,
@@ -3378,7 +3530,9 @@
    "FlatList hiện danh sách cuộn, chỉ render phần đang thấy.",
    "Không phải component."
   ],
-  "out": 1
+  "out": 1,
+  "fig": "img/ui/scroll.svg",
+  "cap": "ScrollView vẽ hết mọi thứ một lần, hợp với form. FlatList chỉ vẽ phần gần màn hình, hợp với danh sách dài."
  },
  {
   "n": 157,
@@ -3399,7 +3553,9 @@
    "Dễ nhầm, nhưng ở đây nói riêng về trường nhập liệu.",
    "Bỏ trường thừa để người dùng nhập ít hơn.",
    "Là chia bước."
-  ]
+  ],
+  "fig": "img/ui/shortform.svg",
+  "cap": "Bỏ các ô không cần khi đăng ký thì người dùng gõ ít hơn và ít bỏ cuộc hơn."
  },
  {
   "n": 158,
@@ -3448,7 +3604,9 @@
    "Là của máy tính.",
    "Màn hình di động vốn nhỏ.",
    "Đơn giản, trực quan thì dùng được ngay."
-  ]
+  ],
+  "fig": "img/ui/declutter.svg",
+  "cap": "Màn hình nhỏ nên chỉ giữ thông tin chính và ít nút. Phần phụ ẩn đi, bấm vào mới hiện."
  },
  {
   "n": 160,
@@ -3470,7 +3628,9 @@
    "Swiper là khung vuốt ngang các slide.",
    "Check Box là ô vuông có dấu tích."
   ],
-  "img": "img/hk222-q47.png"
+  "img": "img/hk222-q47.png",
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 161,
@@ -3491,7 +3651,9 @@
    "Nên giữ ngắn gọn, theo key đề.",
    "Chỉ một nút.",
    "Chỉ một ô tìm."
-  ]
+  ],
+  "fig": "img/ui/steps.svg",
+  "cap": "Việc dài được chia thành vài màn hình, mỗi màn chỉ làm một việc nên ít nhầm."
  },
  {
   "n": 162,
@@ -3512,7 +3674,9 @@
    "Có khác nhưng key đề không chọn.",
    "Quy trình thiết kế giống nhau.",
    "Theo key đề: cả ba ý không phải khác biệt lớn; khác biệt chính là cách tương tác và ngữ cảnh dùng."
-  ]
+  ],
+  "fig": "img/ui/desktop.svg",
+  "cap": "Máy tính đủ rộng để mở nhiều cửa sổ và có chuột, bàn phím. Điện thoại nhỏ nên thường xem một màn hình mỗi lúc."
  },
  {
   "n": 163,
@@ -3533,7 +3697,9 @@
    "Làm nhiều màn hình còn tốn công hơn.",
    "Nhiều bước không hẳn nhanh hơn.",
    "Sai vì B và C không đúng."
-  ]
+  ],
+  "fig": "img/ui/steps.svg",
+  "cap": "Việc dài được chia thành vài màn hình, mỗi màn chỉ làm một việc nên ít nhầm."
  },
  {
   "n": 164,
@@ -3554,7 +3720,9 @@
    "Bàn phím email có sẵn phím @ và dấu chấm.",
    "Hình ảnh không gõ phím.",
    "Danh sách thì chọn, không gõ."
-  ]
+  ],
+  "fig": "img/ui/inputs.svg",
+  "cap": "Bàn phím ảo đổi theo loại dữ liệu: ô email có sẵn phím @, ô số chỉ hiện các phím số."
  },
  {
   "n": 165,
@@ -3575,7 +3743,9 @@
    "Không phải khác biệt bản chất.",
    "Không thuộc về tương tác.",
    "Theo key đề: phím, chuột có cảm giác bấm thật; màn hình cảm ứng thì không, phải nhờ rung."
-  ]
+  ],
+  "fig": "img/ui/gesture.svg",
+  "cap": "Trên điện thoại, thao tác chính là cử chỉ ngón tay trên màn hình cảm ứng."
  },
  {
   "n": 166,
@@ -3596,7 +3766,9 @@
    "Cũng cần xử lý (loading, empty state).",
    "Cũng cần xử lý (onboarding).",
    "Hợp lý hơn trên thực tế, nhưng key đề chọn A."
-  ]
+  ],
+  "fig": "img/ui/offline.svg",
+  "cap": "Mạng di động hay chập chờn, nên phải thiết kế cả lúc mất mạng: báo rõ, cho xem dữ liệu đã lưu, có nút thử lại."
  },
  {
   "n": 167,
@@ -3617,7 +3789,9 @@
    "Không phải ưu điểm chính.",
    "Ảnh cũng đồng bộ được nếu thiết kế tốt.",
    "Theo key đề: font vector nhẹ, nạp một lần nên hiện nhanh."
-  ]
+  ],
+  "fig": "img/ui/vector.svg",
+  "cap": "Icon vector font chỉ lưu nét vẽ nên nhẹ, phóng to không vỡ. Ảnh JPEG/PNG lưu từng điểm ảnh."
  },
  {
   "n": 168,
@@ -3638,7 +3812,9 @@
    "Cuộn vô hạn mượt và tự nhiên hơn.",
    "Cuộn vô hạn hiện được nhiều hơn.",
    "Tìm và lọc là chức năng khác."
-  ]
+  ],
+  "fig": "img/ui/paging.svg",
+  "cap": "Phân trang chỉ tải và giữ một trang nên nhẹ. Cuộn vô hạn tải thêm khi tới cuối, danh sách càng lúc càng dài."
  },
  {
   "n": 169,
@@ -3659,7 +3835,9 @@
    "Như card, accordion.",
    "CheckBox nhận lựa chọn của người dùng nên là Input Control.",
    "Như thông báo, thanh tiến trình."
-  ]
+  ],
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 170,
@@ -3680,7 +3858,9 @@
    "Là chia bước hoặc decluttering.",
    "Onboarding chỉ thấy sau khi đã cài.",
    "Không liên quan hiệu năng."
-  ]
+  ],
+  "fig": "img/ui/onboarding.svg",
+  "cap": "Vài màn hình giới thiệu ngắn lúc mở app lần đầu giúp người dùng nắm tính năng chính."
  },
  {
   "n": 171,
@@ -3730,7 +3910,9 @@
    "Không phải tên chuẩn.",
    "Không phải tên chuẩn."
   ],
-  "img": "img/hk221-q47.png"
+  "img": "img/hk221-q47.png",
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 173,
@@ -3751,7 +3933,9 @@
    "Nên dùng Date Picker.",
    "Mỗi đơn mỗi khác.",
    "Ngắn, tự gõ nhanh."
-  ]
+  ],
+  "fig": "img/ui/suggest.svg",
+  "cap": "Địa chỉ vừa dài vừa dễ gõ sai, nên gợi ý để người dùng chọn."
  },
  {
   "n": 174,
@@ -3774,7 +3958,9 @@
    "Trong RN mọi chữ phải nằm trong component Text."
   ],
   "out": 1,
-  "guess": 1
+  "guess": 1,
+  "fig": "img/ui/view.svg",
+  "cap": "View là khối cơ bản để dựng bố cục và lồng nhau được. Chữ phải nằm trong Text."
  },
  {
   "n": 175,
@@ -3797,7 +3983,9 @@
    "Lồng trong ScrollView khác vẫn được."
   ],
   "out": 1,
-  "guess": 1
+  "guess": 1,
+  "fig": "img/ui/nested.svg",
+  "cap": "Lồng ScrollView vẫn chạy nhưng tốn hiệu năng và dễ rối thao tác cuộn, nên không khuyến khích."
  },
  {
   "n": 176,
@@ -3849,7 +4037,9 @@
    "Ô vuông, chọn được nhiều."
   ],
   "guess": 1,
-  "img": "img/hk231-q48.png"
+  "img": "img/hk231-q48.png",
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 178,
@@ -3871,7 +4061,9 @@
    "Chỉ dùng cho giá trị liên tục như âm lượng.",
    "Gắn với desktop hơn."
   ],
-  "guess": 1
+  "guess": 1,
+  "fig": "img/ui/controls.svg",
+  "cap": "Các thành phần giao diện hay gặp. Check box chọn được nhiều, radio chỉ chọn một, toggle để bật/tắt."
  },
  {
   "n": 179,
@@ -5955,7 +6147,9 @@
    "Do navigation xử lý.",
    "Do hệ điều hành xử lý.",
    "Cuộn hết danh sách thì tải thêm dữ liệu, cập nhật state toàn cục nên dispatch action."
-  ]
+  ],
+  "fig": "img/ui/paging.svg",
+  "cap": "Phân trang chỉ tải và giữ một trang nên nhẹ. Cuộn vô hạn tải thêm khi tới cuối, danh sách càng lúc càng dài."
  },
  {
   "n": 276,
@@ -6127,7 +6321,9 @@
    "Do navigation xử lý.",
    "Do hệ điều hành xử lý.",
    "Kéo để làm mới sẽ tải lại dữ liệu chung nên cần dispatch action."
-  ]
+  ],
+  "fig": "img/ui/pull.svg",
+  "cap": "Pull-to-refresh: kéo danh sách xuống rồi thả, app tải lại nội dung mới."
  },
  {
   "n": 284,
